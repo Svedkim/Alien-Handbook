@@ -1,6 +1,6 @@
 # Alien Handbook
 
-**[Start with the introduction](01_HANDBOOK/00-Introduction.md)** · [Browse all 40 cases](03_CASE_RESEARCH/README.md#reviewed-cases) · [Read the conclusions](01_HANDBOOK/12-Conclusions-Where-Are-the-Aliens.md)
+**[Start with the introduction](01_HANDBOOK/00-Introduction.md)** · [Browse all 40 cases](03_CASE_RESEARCH/README.md#reviewed-cases) · [Read the conclusions](01_HANDBOOK/12-Conclusions-Where-Are-the-Aliens.md) · [Future research](https://github.com/Svedkim/Alien-Handbook/issues/1)
 
 How much of another civilisation could our telescopes miss? If one of its machines reached us, how would we recognise it?
 
