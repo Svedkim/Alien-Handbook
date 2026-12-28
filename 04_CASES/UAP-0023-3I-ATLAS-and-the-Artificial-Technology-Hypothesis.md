@@ -4,6 +4,8 @@
 
 Solar System passage · Discovered 1 July 2025 · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 The ATLAS survey in Chile detected 3I on an unbound orbit from interstellar space. On 6 August 2025, Webb saw water vapour, carbon monoxide, water ice, dust and an exceptionally high carbon dioxide to water ratio of 7.6 ± 0.3. In November, the Juice spacecraft measured gas production consistent with solar heating. [1, 2]
 
 ## Did it aim for Jupiter?

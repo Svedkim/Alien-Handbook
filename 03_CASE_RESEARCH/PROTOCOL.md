@@ -1,6 +1,6 @@
 # UAP Case Review Protocol v2.1
 
-27 December 2026 · [Previous version 2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · [Chapter 7](../01_HANDBOOK/07-Evidence-Tiers.md)
+27 December 2026 · Grade A clarified 28 December 2026 · [Previous version 2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · [Chapter 7](../01_HANDBOOK/07-Evidence-Tiers.md)
 
 ## The question
 
@@ -24,7 +24,7 @@ Each review covers one selected case in a single report.
 
 | Grade | Meaning |
 |---|---|
-| **A** | Ordinary cause established. Witnesses, records or physical evidence identify the kind of source, even if the exact lamp, aircraft or person isn't proven. |
+| **A** | Ordinary cause or specific historical fact established. For a question about cause, witnesses, records or physical evidence identify the kind of source, even if the exact lamp, aircraft or person remains unknown. For a question about a specific historical fact, A establishes only that fact. |
 | **B** | Ordinary cause favoured. An ordinary explanation fits the main features better than its strongest rival. Record lesser mismatches and their significance. They need not block the grade. |
 | **C–I** | Insufficient data. An essential observation or link is missing, even if other parts of the case are well documented. A lone account without independent support belongs here. Never count this as an anomaly. |
 | **C–U** | Unresolved. Solid, independently corroborated observations survive scrutiny. No ordinary explanation adequately fits and no candidate leads. Identify the observations, explain where each account falls short and name the tied alternatives. |

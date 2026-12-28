@@ -2,6 +2,8 @@
 
 **Current verdict · Rendlesham Forest · 28 December 2026**
 
+[All 40 reviews](../../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../../README.md#chapters)
+
 A navigation beacon accounts for the first patrol’s distant rotating light. A fireball is a tentative explanation for the initial alert. The farmhouse glow and the impression of a nearby object both lack enough evidence to identify a source.
 
 [**1 A · 6 B · 8 C–I**](../../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) · **No positive evidence of non-human technology.**

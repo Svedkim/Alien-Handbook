@@ -4,6 +4,8 @@
 
 United States · First reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Revised 28 December 2026 under [v2.1](../03_CASE_RESEARCH/PROTOCOL.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## Could secrecy have stalled the work?
 
 **Pines’s Big Tech hypothesis.** If a recovery programme exists, secrecy could keep its researchers from sharing results or recruiting the people who could make sense of them. In November 2024, Pines and Jesse Michels discussed a hypothetical Lockheed engineer who sees only a fragment of a project while friends at Palantir earn twice as much. They also discussed using AI to connect findings and the possibility that government teams already led in some specialised uses. The transcript does not identify which speaker raised that possibility. In April 2025 Pines named Palantir, Anduril and SpaceX as possible beneficiaries of a shift in who does secret research. Pines is reasoning as an analyst. The pay comparison is illustrative. [1–2]

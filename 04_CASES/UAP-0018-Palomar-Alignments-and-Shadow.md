@@ -4,6 +4,8 @@
 
 Palomar Observatory, California · 1949–57 · First reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · [Photographic evidence](UAP-0017-Palomar-Photographic-Transients.md) · Revised 28 December 2026 under [v2.1](../03_CASE_RESEARCH/PROTOCOL.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## Do the marks trace moving objects?
 
 A tumbling reflector could leave a row of glints during one long exposure. If sunlight powers the flashes, they should become scarce where Earth blocks the Sun. Both predictions are testable. Neither requires the reflector to be artificial.
@@ -62,6 +64,8 @@ The VASCO team argues that comparing each plate with itself can hide genuine gli
 **Review limits** · Our calculations check published numbers against public tables. We did not rerun the simulations or the mapping analysis. Davis’s full paper was unavailable.
 
 ## Verdicts
+
+The [wider geographic map](#where-would-the-reflectors-be) provides context for the questions below. We gave it no separate grade.
 
 | Question | Grade | Best explanation | Confidence | Strongest alternative | Reason |
 |---|---|---|---|---|---|

@@ -2,6 +2,8 @@
 
 **Current verdict · Socorro · 28 December 2026**
 
+[All 40 reviews](../../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../../README.md#chapters)
+
 Local burning explains the scorched vegetation. The depressions favour mechanical pressure. Zamora reported the encounter promptly. No independent observation identifies what he saw or connects it to the marks.
 
 [**1 A · 1 B · 2 C–I**](../../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) · **No positive evidence of non-human technology.**

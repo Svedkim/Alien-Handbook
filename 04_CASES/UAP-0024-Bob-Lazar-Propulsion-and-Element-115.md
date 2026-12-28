@@ -4,6 +4,8 @@
 
 Nevada and New Mexico · Claims public in 1989 · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the evidence supports
 
 In 1989 Bob Lazar said he had worked on a disc’s propulsion system at S-4 near Papoose Lake. He described feeling a repulsive field above a reactor. George Knapp identified the object shown during the television explanation as a model made by a friend. [1]

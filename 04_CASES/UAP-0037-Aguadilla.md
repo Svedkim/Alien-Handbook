@@ -4,6 +4,8 @@
 
 Puerto Rico · 25 April 2013, 21:22 local (26 April, 01:22 UTC) · Reviewed 27 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## Three observations, one target?
 
 As a US Customs and Border Protection Dash 8 circled Rafael Hernández Airport, its infrared camera followed a dark spot that appeared to race across the airport, vanish against the sea and emerge as two. The roughly three-minute sequence is the strongest evidence. [1]

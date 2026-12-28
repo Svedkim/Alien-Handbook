@@ -4,6 +4,8 @@
 
 Inner Solar System · Observations 14 October 2017 to 2 January 2018 · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What did the telescopes see?
 
 Pan-STARRS discovered ʻOumuamua on 19 October, after its closest approach to the Sun. Earlier images extended the record back five days. Its incoming speed relative to the Sun before solar gravity sped it up was about 26.4 km/s. It passed about 24 million km from Earth. Its closest approach to the Sun, orbital tilt and eccentricity all fit survey predictions published eight months before discovery. [1–3]

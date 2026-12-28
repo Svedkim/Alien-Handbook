@@ -24,7 +24,16 @@ How often could an expedition fail before the whole enterprise died out? Conside
 
 Suppose each site launches twice and each expedition has a 60 per cent chance of success. A site then leaves an average of 1.2 successors. Yet a single founder’s lineage has a **4/9 chance of dying out** and a 5/9 chance of surviving indefinitely. Two launches can both fail, and even descendants of a successful launch can leave no successors. With two attempts per site, reducing the chance of success to 50 per cent or less makes eventual extinction certain.
 
-Now give each site three attempts, each with only a 40 per cent chance of success. We now expect most expeditions to fail. Yet the mean is again 1.2 successful sites per parent, so the lineage can still grow. Equal averages need not imply equal chances of extinction.
+Now give each site three attempts, each with a 40 per cent chance of success. The average is still 1.2 successors per site. The difference shows up in the very first generation. The chance that every expedition fails rises from 16 per cent to 21.6 per cent. Over the whole life of the lineage, the chance of extinction rises from **44.4 per cent to 55.7 per cent**.
+
+<details>
+<summary>How do we get the extinction probabilities?</summary>
+
+Let $q$ be the chance that a lineage has died out by a given generation. Start with $q = 0$ because the founder is alive. In the three-attempt example, an expedition can fail outright (probability $0.6$) or establish a new site whose line dies out within that many generations (probability $0.4q$). For the founder’s line to be extinct by the next generation, all three attempts must end in one of those ways.
+
+Replace $q$ with $(0.6 + 0.4q)^3$ for each additional generation. The result approaches 0.5572. For two attempts at 60 per cent, use $(0.4 + 0.6q)^2$ instead. The result approaches 4/9.
+
+</details>
 
 These figures illustrate a property of the model. We have no measured success rate for such expeditions. In a real fleet, several founders could offer protection against bad luck, but a software defect or dependence on a scarce material might disable many branches at once. Varied designs and independent production could reduce that risk.
 

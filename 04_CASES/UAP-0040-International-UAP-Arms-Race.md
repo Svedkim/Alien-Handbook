@@ -4,6 +4,8 @@
 
 United States, USSR/Russia and China · Reviewed 27 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Extends [case 0028](UAP-0028-David-Grusch.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What did Grusch claim?
 
 In June 2023 David Grusch described decades of competition to locate crashes and landings, retrieve material and gain a military advantage. Karl Nell endorsed an arms race dating back roughly 80 years. Both worked on the same task force. Their underlying sources may overlap. At the July House hearing Grusch said he had been told of a recovery programme. Asked whether non-human beings were **cooperating** with foreign governments, he said he lacked data. Independent attempts by rival states to recover wreckage are a different claim. [1]

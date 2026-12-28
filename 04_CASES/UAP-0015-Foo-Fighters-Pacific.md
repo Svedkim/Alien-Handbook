@@ -4,6 +4,8 @@
 
 Pacific theatre, 1944–45 · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the crews saw
 
 In August 1944 two B-29 crews over Nagasaki reported a green flare followed by an orange flash. By April 1945, XXI Bomber Command counted up to **302 sightings by 140 crews** under “balls of fire”. Some lights rose, others drifted down and some followed bombers. The analysts suspected several causes. [1, 4]

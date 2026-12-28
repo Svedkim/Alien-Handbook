@@ -4,6 +4,8 @@
 
 Palomar Observatory, California · First Palomar Observatory Sky Survey · First reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Revised 28 December 2026 under [v2.1](../03_CASE_RESEARCH/PROTOCOL.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the photographs establish
 
 **Nine marks, night of 12–13 April 1950 (XE325).** Eight points and a possibly elongated ninth appeared in a 10 × 10 arcminute patch on a 45-minute red exposure. They were absent on the earlier blue plate and a red plate six nights later. That second red plate had over 100 similar detections of its own across the overlap, each absent on the first. [1, 2, 4]

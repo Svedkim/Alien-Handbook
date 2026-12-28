@@ -4,6 +4,8 @@
 
 Kecksburg, Pennsylvania · 9 December 1965 · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What appeared to fall?
 
 At about 4:43 pm Eastern time by astronomer Von Del Chamberlain’s account, a bright fireball crossed the sky in seconds. Lowell Wright and Richard Champine photographed the lingering trail from two Michigan locations. Astronomers surveyed both viewpoints and triangulated the end of the luminous path about 14 miles above southwestern Ontario. Reports from directly below and delayed booms near Detroit agreed. Wind could shift the trail between exposures. The photographs cannot locate fragments after they stopped glowing. [1]

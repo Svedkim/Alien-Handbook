@@ -4,6 +4,8 @@
 
 New Mexico, United States · June–July 1947 · First reviewed 27 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Revised 28 December 2026 under [v2.1](../03_CASE_RESEARCH/PROTOCOL.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What fell on the ranch?
 
 Nobody in the original ranch account saw a crash. W. W. Brazel told reporters on 8 July that he and his son found debris on the Foster ranch near Corona on **14 June**. His family collected some on 4 July. He first heard the flying-disc stories the next day. The Army’s initial release put the landing in the previous week. Brazel was there and distinguished finding the wreckage from collecting it. We use his date. [1–2]

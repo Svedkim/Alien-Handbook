@@ -43,11 +43,18 @@ Olum (1998) showed that a superluminal advance violates the weak energy conditio
 
 Changing the geometry changes the test. Huey (2024) reports a superluminal model that satisfies the weak energy condition. Its thin membranes extend indefinitely. The outer ones follow spacelike paths, beyond the reach of ordinary matter, and violate the stronger dominant energy condition. The model leaves open how to confine the energy and stresses to those membranes.
 
-What if we give up the demand to beat light? Fuchs and colleagues (2024) propose a shell carrying passengers at a constant speed below $c$. They start by assuming equal pressure in all directions. They explicitly reject that assumption at the shell’s inner surface, smooth the initial pressure and density profiles and calculate the stresses for a new geometry. The resulting shell is *anisotropic*. Its radial and tangential pressures differ. Their numerical tests found no violation of the energy conditions within the limits of sampling and precision. Even in their calculation a beam of light took longer to cross the shell than to cover the same distance in flat spacetime. How to accelerate the shell remains open.
+Even if we settle for a slower trip, how do we get the ship up to speed? Fuchs and colleagues (2024) propose a shell carrying passengers at a constant speed below $c$. Their model leaves open how to accelerate the shell. In their calculation a beam of light took longer to cross the shell than to cover the same distance in flat spacetime.
+
+<details>
+<summary>What holds the shell together, and how do we know the passengers are moving?</summary>
+
+Fuchs and colleagues start by assuming equal pressure in all directions. They explicitly reject that assumption at the shell’s inner surface, smooth the initial pressure and density profiles and calculate the stresses for a new geometry. The resulting shell is *anisotropic*. Its radial and tangential pressures differ. Their numerical tests found no violation of the energy conditions within the limits of sampling and precision.
 
 Barzegar and colleagues (2026) challenge both the equilibrium of the initial shell and the authors’ interpretation of motion. They argue that Fuchs and colleagues misidentify the coordinate velocity in the equations they use to explain how the passengers move. That objection matters even if the shell can support itself.
 
 Le (2026b) shows why the pressure assumption matters. Consider a static, spherical shell of positive density with both surfaces free and vacuum on either side. Non-negative pressure acting equally in all directions cannot support such a shell. Tangential elastic stresses can do so in weak gravity. This result does not test the final metric of Fuchs and colleagues. In a separate model Le (2026a) steers a shell by recoil as it emits light. The shell travels below light speed.
+
+</details>
 
 Who steers a superluminal bubble? In Alcubierre’s geometry, once the bubble travels faster than light, signals from the cockpit cannot reach parts of its front wall. Any instructions needed there would have to arrive by some other route or be in place already (Clark et al., 1999).
 
@@ -91,7 +98,7 @@ A rule requiring every transmission to go forwards in one common time would bloc
 
 ## What Fermi looks like with and without FTL
 
-[Chapter 4](04-Self-Replicating-Probes.md) showed how a population of probes could spread over large distances despite a finite speed and many failed missions. Slower-than-light travel alone cannot explain the quiet sky.
+The light-speed limit alone leaves room for widespread expansion. [Chapter 4](04-Self-Replicating-Probes.md) showed how a population of probes could spread over large distances even if many missions failed.
 
 How much would a shortcut change? Imagine that a probe spends most of its time surveying a new system and building a factory to make the next generation. Even instantaneous travel saves little time. If the voyage takes most of the time, the same shortcut could put working factories around many more stars by the date we observe them.
 

@@ -112,9 +112,11 @@ To match the surviving tracks with known orbits, the researchers needed the time
 
 The team went back to the survey’s internal records of the opening and closing of the shutter. They published those times wherever they could assign a track to a particular exposure. Six streaks could not be assigned.
 
-Of the 527 streaks in the final sample, **475 had a proposed orbital match**. The team used a second service, SatChecker, to check a random sample of 180 of the 468 matches made with Space-Track records. Fourteen crossings predated SatChecker’s archive. For **161 of the 166** it could check, SatChecker picked the same object.
+Of the 527 streaks in the final sample, **475 had a proposed orbital match**. The team found 468 matches using Space-Track records and seven more using a second service, SatChecker.
 
-That agreement supports the identifications in the sample. A separate check of the full list exposed a difficulty. Five proposed orbits put the objects in Earth’s full shadow at the time of the crossing. If those paths were right, what lit the objects? Direct sunlight could not have reached them.
+Would both services pick the same satellite? The team asked SatChecker to identify a random sample of 180 Space-Track matches. Fourteen crossings predated its archive. SatChecker picked the same object in **161 of the 166** remaining cases. The two services disagreed on five.
+
+For each of the 475 proposed matches, the team also checked whether sunlight could reach the satellite as it crossed the field. In five cases the orbit put the satellite in Earth’s full shadow, where it could not have reflected direct sunlight. The researchers took this as a warning that they had matched those streaks to the wrong satellites. The paper does not say whether any of these five were among the five disagreements with SatChecker.
 
 The researchers also combined the spectra of the 52 unmatched streaks. The dark absorption lines of the Sun stood out. Reflected sunlight was a good explanation for the group, though the combined spectrum could hardly identify each member.
 

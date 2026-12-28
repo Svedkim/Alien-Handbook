@@ -4,6 +4,8 @@
 
 Off Manus Island, Papua New Guinea · Fireball 8 January 2014 UTC · Recovery 14–28 June 2023 · First reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Revised 28 December 2026 under [v2.1](../03_CASE_RESEARCH/PROTOCOL.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## Can we connect a grain to the fireball?
 
 [IM1 was a natural fireball](UAP-0020-IM1-Trajectory-and-Origin.md). Nine years later, a magnetic sled recovered about 850 particles, including shards, in 26 runs over 0.06 km². The top centimetre of sediment held a mixture of familiar cosmic spherules and terrestrial material. No sampled layer was dated to the fall. [1–4]

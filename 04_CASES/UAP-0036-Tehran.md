@@ -4,6 +4,8 @@
 
 Iran · Night of 18–19 September 1976 · Reviewed 27 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Local time (UTC+3:30) · NM = nautical miles
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the crews reported
 
 Around 00:30 the Iranian Air Force command post received four calls from Shemiran. The deputy commander looked outside and saw an unusually bright, star-like light. Two F-4s scrambled. The first crew reportedly lost instruments and communications at an estimated 25 NM and regained them on turning away. The report gives no method for that range estimate. [1]

@@ -13,6 +13,7 @@ The chapter dates describe the literature covered. The revision dates identify l
 | 26 December 2026 | [Protocol v2.0](Protocol-v2.0.md) introduced the shorter single-file assessments used for cases 0007–0040. Compare the [first Nimitz report](Nimitz-26-Dec.md) and the [revised review](../04_CASES/UAP-0007-Nimitz.md). |
 | 27 December 2026 | The [first synthesis](../06_CROSS_CASE_ANALYSIS/SYNTHESIS-0001-0039.md) covered 39 reviews. [Protocol v2.1](../03_CASE_RESEARCH/PROTOCOL.md) explicitly required a D finding for either positive rating. The [current instructions](../00_GOVERNANCE/Project-Instructions.md) and [Chapter 7](../01_HANDBOOK/07-Evidence-Tiers.md) use that standard. |
 | 28 December 2026 | Six grades changed in the first pass and four in the second. Confidence in one Minot judgement also changed. See the [forty-case review](../02_EVIDENCE/08-Evidence-for-Visitation-Review.md#what-changed-on-28-december). The [information network study](../06_CROSS_CASE_ANALYSIS/UFO_INFORMATION_NETWORK/README.md) examines dependence between accounts. It adds no case to the count. |
+| 28 December 2026 | The final reading clarified the scope of grade A, the accounts of Fravor and Grusch, the competing explanations at Minot and the satellite checks in Chapter 10. All forty reviews now link to the grading rules and the case list. These clarifications left the grades and confidence levels unchanged. |
 
 ## Early case reviews
 

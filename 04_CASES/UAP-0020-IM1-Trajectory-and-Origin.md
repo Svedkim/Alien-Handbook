@@ -4,6 +4,8 @@
 
 Off Papua New Guinea · 8 January 2014 UTC · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What does the trajectory tell us?
 
 US satellites recorded a bright fireball. Three infrasound stations detected the airburst. Their best location estimate lies about 170 km from the satellite estimate, but their 90% uncertainty region includes it. Those bearings cannot independently tell us how fast the object was moving. The proposed seismic confirmation on Manus Island probably came from road traffic. [1, 7, 8]

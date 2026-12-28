@@ -4,6 +4,8 @@
 
 Europe, 1942–45 · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the crews reported
 
 On 23–24 December 1944, a US night-fighter crew saw a red glow shoot upwards. As it turned, they could see an aircraft rolling into a dive. The US 415th Night Fighter Squadron included that observation alongside reports of distant flames, stationary lights and apparent pursuit. Its 30 January summary contains **14 entries across ten nights**. [2]

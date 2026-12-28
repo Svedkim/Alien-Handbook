@@ -4,6 +4,8 @@
 
 Palomar Observatory, California · 19 November 1949 to 28 April 1957 · First reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Revised 28 December 2026 under [v2.1](../03_CASE_RESEARCH/PROTOCOL.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## Did more marks appear near nuclear tests?
 
 **Days with at least one mark.** We rebuilt the windows covering each of 124 US, Soviet and British test dates and the days immediately before and after. The published 45% increase compares **54/347** dates inside the windows with **255/2,371** outside. That calculation counts nights without photographs as zeroes. Table 1 and the public file contain 309 positive dates. The text says 310. The daily series contains 107,862 marks. The full catalogue has another 13 on two plates dated 20 December 1957 in Universal Time (UT), after Sputnik and outside the study period. [1, 2, 9]
@@ -65,6 +67,8 @@ Bruehl and Villarroel’s 8.5% increase per extra UFOCAT report comes from a mod
 **Review limits** · Daily counts, date matches, plate totals and exposure order are internal checks. The weighted results, geographic significance test and simulations come from the cited analyses. Daily totals cannot match individual witness reports to individual marks.
 
 ## Verdicts
+
+The [comparison with the test regions](#did-the-positions-match-the-test-regions) provides context for the questions below. We gave it no separate grade.
 
 | Question | Grade | Best explanation | Confidence | Strongest alternative | Reason |
 |---|---|---|---|---|---|

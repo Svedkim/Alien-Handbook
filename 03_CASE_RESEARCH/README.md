@@ -8,16 +8,16 @@ The [historical synthesis](../06_CROSS_CASE_ANALYSIS/SYNTHESIS-0001-0039.md) pre
 
 ## Reviewed cases
 
-Each line counts **questions within one review**. A identifies an established ordinary explanation or fact. B favours an ordinary explanation. C–I means insufficient data, C–U means unresolved and D means positive evidence of non-human technology. The first six links open the shared [Phase A verdicts](../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md). The remaining links open the individual reviews, including their sources.
+Each line counts **questions within one review**. A identifies an established ordinary explanation or fact. B favours an ordinary explanation. C–I means insufficient data, C–U means unresolved and D means positive evidence of non-human technology. Each case title opens its own review. The first six start with a current summary and link to the shared [Phase A verdicts](../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) for the grades on each question.
 
 | Case | Questions | A | B | C–I | C–U | D |
 |---|---:|---:|---:|---:|---:|---:|
-| [0001 · Delphos (1971)](../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) | 5 | 0 | 1 | 4 | 0 | 0 |
-| [0002 · Trans-en-Provence (1981)](../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) | 6 | 0 | 2 | 4 | 0 | 0 |
-| [0003 · Ubatuba (1957)](../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) | 4 | 0 | 1 | 3 | 0 | 0 |
-| [0004 · Falcon Lake (1967)](../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) | 7 | 1 | 1 | 5 | 0 | 0 |
-| [0005 · Socorro (1964)](../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) | 4 | 1 | 1 | 2 | 0 | 0 |
-| [0006 · Rendlesham Forest (1980)](../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) | 15 | 1 | 6 | 8 | 0 | 0 |
+| [0001 · Delphos (1971)](../04_CASES/UAP-0001/README.md) | 5 | 0 | 1 | 4 | 0 | 0 |
+| [0002 · Trans-en-Provence (1981)](../04_CASES/UAP-0002/README.md) | 6 | 0 | 2 | 4 | 0 | 0 |
+| [0003 · Ubatuba (1957)](../04_CASES/UAP-0003/README.md) | 4 | 0 | 1 | 3 | 0 | 0 |
+| [0004 · Falcon Lake (1967)](../04_CASES/UAP-0004/README.md) | 7 | 1 | 1 | 5 | 0 | 0 |
+| [0005 · Socorro (1964)](../04_CASES/UAP-0005/README.md) | 4 | 1 | 1 | 2 | 0 | 0 |
+| [0006 · Rendlesham Forest (1980)](../04_CASES/UAP-0006/README.md) | 15 | 1 | 6 | 8 | 0 | 0 |
 | [0007 · Nimitz encounters and FLIR1 (2004)](../04_CASES/UAP-0007-Nimitz.md) | 8 | 0 | 4 | 4 | 0 | 0 |
 | [0008 · GIMBAL](../04_CASES/UAP-0008-GIMBAL.md) | 4 | 0 | 2 | 2 | 0 | 0 |
 | [0009 · GOFAST](../04_CASES/UAP-0009-GOFAST.md) | 4 | 2 | 2 | 0 | 0 | 0 |

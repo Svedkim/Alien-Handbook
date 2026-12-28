@@ -2,6 +2,8 @@
 
 **Current verdict · Falcon Lake · 28 December 2026**
 
+[All 40 reviews](../../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../../README.md#chapters)
+
 Heat damaged the clothing. The silver specimens favour ordinary metalworking. The vehicles, injury mechanism, disturbed ground, radioactive patch and connection between the recovered material and the encounter lack essential evidence.
 
 [**1 A · 1 B · 5 C–I**](../../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) · **No positive evidence of non-human technology.**

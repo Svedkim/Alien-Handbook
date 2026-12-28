@@ -4,6 +4,8 @@
 
 South Island, New Zealand · December 1978 · Reviewed 27 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Local time (NZDT, UTC+13) · NM = nautical miles
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## The first flights
 
 The Air Force and government scientists (DSIR) give 20–21 December for the first night. The Randle and Powell interview summaries give 22 December. Near the Clarence River, one Argosy crew saw low sweeping beams. A second crew sent to check Wellington radar returns saw nothing there. Later, around 03:30, that crew saw a bright reddish light turn white to the east. Its bearing roughly matched a radar echo. They could not establish a common distance. [1–2]

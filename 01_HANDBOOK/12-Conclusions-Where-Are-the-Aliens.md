@@ -64,7 +64,9 @@ Distance also changes the risks of making contact. Send a radio message to a wor
 
 ## Have they been here?
 
-**None of the [242 questions across forty reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) yielded positive evidence of non-human technology.** The evidence established an ordinary source or a specific fact in 40, favoured an ordinary explanation in 123 and left essential information missing in 78.
+**No observation or pattern met [our standard](07-Evidence-Tiers.md#recording-a-finding) for attributing technology to a non-human maker or operator.** An observation can be well documented, open to independent testing and hard to explain. What about it points specifically to non-human technology?
+
+We asked [242 questions across forty reviews](../03_CASE_RESEARCH/README.md#reviewed-cases). The evidence established an ordinary source or a specific fact in 40 and favoured an ordinary explanation in 123. Essential information was missing for 78 questions across 29 reviews.
 
 One question met our stricter definition of *unresolved*. It concerns the early hours of 24 October 1968 in North Dakota.
 
@@ -78,7 +80,7 @@ Would a discovery in North Dakota contradict the quiet sky? Suppose the photogra
 
 Very little. A survey could challenge an account of a visit if the account predicted a signal the survey should have detected. A probe could reach us without its builders ever sending such a signal. Equally, all the places we have yet to search add nothing to the evidence in those photographs.
 
-Our answer to [the question we set ourselves](07-Evidence-Tiers.md#recording-a-finding) is clear. **Nothing in these cases gives us good reason to believe that visitors have been here.** We chose the cases for their interest and influence. They give us no estimate of how often a visit could pass unnoticed.
+**Nothing in these cases gives us good reason to believe that visitors have been here.** We chose the cases for their interest and influence. They give us no estimate of how often a visit could pass unnoticed.
 
 ## What would change the answer?
 

@@ -4,6 +4,8 @@
 
 Johnston Island, Pacific · 25 October 1962 local (26 October UTC) · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What fell below the fireball?
 
 At 23:59 local time, the fourth Bluegill attempt succeeded. A Thor missile carried the **Bluegill Triple Prime** nuclear device and three instrument pods aloft during Operation Fishbowl. In two film clips a bright object appears to tumble out of the glare, trailing smoke. A separate view shows a large white triangle obscuring part of the scene. Geoff Cruickshank argues that the blast brought down a craft and that someone masked the film to hide it. [3–5]

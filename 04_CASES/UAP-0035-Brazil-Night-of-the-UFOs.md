@@ -4,6 +4,8 @@
 
 São José dos Campos, Santa Cruz and Anápolis · Night of 19–20 May 1986 · Reviewed 27 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Reassessed 28 December 2026 under [v2.1](../03_CASE_RESEARCH/PROTOCOL.md) · Brasília time (UTC−3) · NM = nautical miles
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What did the five fighters find?
 
 Two F-5 pilots saw lights. One Mirage pilot acquired radar contacts without seeing anything. The other two found nothing visually or on their own radar. Brazil’s Air Defence Command concluded that the phenomena were solid and showed signs of intelligence. It cited simultaneous ground radar, airborne radar and visual observations. No surviving sequence reviewed here lets us verify all three on one target at the same instant. [1–5]

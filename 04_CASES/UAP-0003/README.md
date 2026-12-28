@@ -2,6 +2,8 @@
 
 **Current verdict · Ubatuba · 28 December 2026**
 
+[All 40 reviews](../../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../../README.md#chapters)
+
 If the two portions examined came from the same loan, their grain structure and chemistry together favour conventional magnesium casting. The account of the breakup and recovery, the maker and use of the metal and the history of the other pieces lack essential evidence.
 
 [**1 B · 3 C–I**](../../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) · **No positive evidence of non-human technology.**

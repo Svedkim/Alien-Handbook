@@ -4,6 +4,8 @@
 
 March 1967 · Malmstrom Air Force Base, Montana · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What happened at Echo Flight?
 
 On 16 March, all ten Echo missiles dropped off strategic alert within ten seconds. All returned to alert. The wing recorded no other simultaneous flight outage. In two units examined, investigators traced the disturbance to something “external” to the guidance equipment. That could include other parts of the missile system. [1]

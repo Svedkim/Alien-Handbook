@@ -4,6 +4,8 @@
 
 Lower Silesia, now Poland · Alleged events in 1944–45 · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What was actually reported?
 
 **The claim.** The SS allegedly tested a bell-shaped machine in a mine in Lower Silesia. Did it achieve propulsion, and is there any reason to attribute the design to someone other than its supposed German builders?

@@ -4,6 +4,8 @@
 
 12 July 2022 · Middle East · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the camera recorded
 
 A small, round, silvery object crosses the view of a US MQ-9 Reaper. The camera turns to follow it and intermittently loses sight of it. At the Senate hearing, Sean Kirkpatrick explained that this visible-light recording was essentially all the evidence for the encounter. NASA later illustrated its report with the same recording. The Pentagon’s All-domain Anomaly Resolution Office (AARO) kept the object unidentified in its 2025 briefing and reported no anomalous performance. [1–3, 5, 8]

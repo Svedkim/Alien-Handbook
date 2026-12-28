@@ -4,6 +4,8 @@
 
 July 2019 · Off Southern California · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the crew recorded
 
 In the widely circulated night-vision clip, a blinking light moves past fainter lights. Several lights share a triangular outline. When a camera is out of focus, a point of light can take the shape of an opening in the optical system. Photographers call this effect *bokeh*. Tests with night-vision equipment reproduced the triangles with stars and a passing plane. The longer Navy release provides a check in the footage itself. A light matching the position of Altair also appears triangular. [1, 5, 7]

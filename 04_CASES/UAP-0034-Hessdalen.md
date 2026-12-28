@@ -4,6 +4,8 @@
 
 Trøndelag, Norway · Selected observations, 1981–2026 · First reviewed 27 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Local time unless marked UTC · Revised 28 December 2026 under [v2.1](../03_CASE_RESEARCH/PROTOCOL.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the 1984 field team recorded
 
 Reports surged in December 1981. Witnesses described white or yellow lights that hovered, travelled slowly or flashed past, often below the ridgeline. From 21 January to 26 February 1984 the project logged 188 reports, including 86 aircraft reports. The team selected **53 candidates** using subjective ratings. Only four scored at least 9/10 for difficulty of identification and 7/10 for detail. [1]

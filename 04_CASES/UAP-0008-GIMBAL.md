@@ -4,6 +4,8 @@
 
 January 2015 · Off Jacksonville, Florida · First reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md) · Revised 28 December 2026 under [v2.1](../03_CASE_RESEARCH/PROTOCOL.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the crew recorded
 
 During a night exercise, a US Navy F/A-18F crew tracked a heat source above clouds. In the 34-second clip the crew discuss several contacts on their tactical display, the wind and the apparent rotation of the image. The recording shows one target. A later account by the weapons systems officer describes a stable track, a formation and a change of heading back east. Two Navy documents repeat the same account, so it counts once. [1–3]

@@ -4,6 +4,8 @@
 
 January 2015 · Atlantic off Florida · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the recording shows
 
 A US Navy F/A-18F crew tracked a small pale oval with an infrared camera. Once the camera held the object near the centre of the frame, the ocean seemed to race past behind it. The display places the target roughly halfway between the jet and the sea. As the jet moved, the camera had to keep turning to follow the nearer object. Its line of sight swept across the more distant water. That is motion parallax. [1, 6, 8]

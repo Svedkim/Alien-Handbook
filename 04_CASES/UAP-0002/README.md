@@ -2,6 +2,8 @@
 
 **Current verdict · Trans-en-Provence · 28 December 2026**
 
+[All 40 reviews](../../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../../README.md#chapters)
+
 Sliding abrasion best fits the marks. Uneven collection and drying could account for the January plant results. The descent, the maker and date of the marks, the February differences and a common cause lack essential evidence.
 
 [**2 B · 4 C–I**](../../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) · **No positive evidence of non-human technology.**

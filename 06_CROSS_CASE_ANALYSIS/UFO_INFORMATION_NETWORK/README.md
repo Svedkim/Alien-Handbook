@@ -50,7 +50,7 @@ BAASS documented an agreement for access to MUFON cases. It also outlined public
 
 ### What we can trace about David Grusch
 
-Grusch credited the 2017 reporting with drawing his attention. Eric Davis says he and Puthoff briefed Grusch in 2020 and that he gave him names. A July 2021 inspector general record shows Grusch referring an Air Force lead to investigators. The name is redacted. We cannot match it to Davis’s list. [23](https://www.paradigm.news/p/reality-shock-a-beginners-guide-to) [24](https://documents2.theblackvault.com/documents/dod/DODOIG-2023-001013.pdf) [25](https://www.uaprw.com/books/grusch-david/page/2023-11-16-tucker-carlson-david-grusch)
+Grusch credited the 2017 reporting with drawing his attention. Eric Davis told journalist Ben Schreckinger that he and Hal Puthoff briefed Grusch in March 2020 and that Davis supplied names. A second source told Schreckinger that Grusch did not rely on either man as a core witness. A July 2021 inspector general record shows Grusch referring an Air Force lead to investigators. The name is redacted. We cannot match it to Davis’s list. [23](https://www.paradigm.news/p/reality-shock-a-beginners-guide-to) [24](https://documents2.theblackvault.com/documents/dod/DODOIG-2023-001013.pdf) [25](https://www.uaprw.com/books/grusch-david/page/2023-11-16-tucker-carlson-david-grusch)
 
 In June 2023, *The Debrief* and NewsNation published the allegations. That July, Grusch discussed over 40 interviews and attributed the biological identification to people he interviewed. The record also includes the NewsNation account. His later description of seeing imagery gives no public access to the underlying recording or its custody. [26](https://thedebrief.org/uap/intelligence-officials-say-u-s-has-retrieved-non-human-craft) [28](https://docs.house.gov/meetings/GO/GO06/20230726/116282/HHRG-118-GO06-20230726-SD006.pdf#page=4) [29](https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/pdf/CHRG-118hhrg53022.pdf#page=44) [30](https://ulisten.ai/channels/joe-rogan/joe-rogan-experience-2560-david-grusch_dYPXINFcvmI/transcript) [65](../../04_CASES/UAP-0028-David-Grusch.md)
 
@@ -71,6 +71,8 @@ We selected 120 annotated routes connecting 114 named entries. A route may conta
 | **Total** | **120** | **83** | **57** |
 
 The core covers Bigelow, Knapp, the ranch, NIDS, BAASS and seven associated records or productions. The wider set adds Kelleher, Lacatski, Stratton, Puthoff, Davis, Corbell, TTSA, *Unidentified* and the Kean meeting. The explorer lists the exact labels under “How the removal test works”. It keeps the pre-sale interviews in both tests.
+
+In [R047](data/routes.csv), To The Stars Academy (TTSA) supplied specimen A1 to the US Army. The Army made it available to AARO and Oak Ridge for analysis. Removing TTSA in the wider test hides both links. The laboratory findings still stand.
 
 A chain split into three rows contributes more to the total than the same chain entered once. The surviving rows measure visibility in this map. Historical dependence could persist, and publicity itself may have helped bring about an official release. These counts cannot measure independent witnesses, audience share or the proportion of worldwide UFO stories originating with a group.
 

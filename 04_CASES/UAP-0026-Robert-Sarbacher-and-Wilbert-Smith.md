@@ -4,6 +4,8 @@
 
 Canada and United States · 1950–1984 · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What Smith recorded in 1950
 
 Wilbert Smith’s notes dated 15 September describe an interview with American scientist Robert Sarbacher through Lt Col Bremner of the Canadian Embassy. Smith wrote from memory. Whether Bremner arranged the conversation or relayed the questions is unclear. Smith asked about Frank Scully’s book. He recorded Sarbacher broadly endorsing it, judging an earthly origin unlikely and ranking saucer secrecy above the hydrogen bomb. The notes identify no crash site or recovery witness. Vannevar Bush’s name is absent. [1]

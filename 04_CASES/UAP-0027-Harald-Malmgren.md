@@ -4,6 +4,8 @@
 
 United States · Claims about 1962–63 made public in 2024–25 · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the records establish
 
 Harald Malmgren worked at the Institute for Defense Analyses (IDA) in 1962. The FBI recorded a Navy Top Secret clearance effective 9 July. He later became a senior trade negotiator. I found no contemporary record assigning him to investigate a UFO recovery for Defence Secretary Robert McNamara or President Kennedy. [1–3]

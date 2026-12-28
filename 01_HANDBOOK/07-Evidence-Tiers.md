@@ -94,7 +94,7 @@ A sighting, marks on the ground, a sample in a laboratory and the proposed conne
 
 | Grade | Finding | What justifies it? |
 | --- | --- | --- |
-| **A** | Established | Witnesses, records or physical evidence identify the ordinary source class or process. The exact lamp, flight or maker may remain unknown. |
+| **A** | Established | Witnesses, records or physical evidence establish an ordinary cause or a specific historical fact. We may know the kind of source without identifying the exact lamp, flight or maker. |
 | **B** | Ordinary cause favoured | The explanation fits the main features better than its strongest rival. Lesser mismatches matter in proportion to what they would change. |
 | **C–I** | Insufficient data | An essential observation or link is missing. A lone account without independent support belongs here. |
 | **C–U** | Unresolved | Independently corroborated observations survive scrutiny. No ordinary explanation adequately fits and the leading candidates remain tied. |

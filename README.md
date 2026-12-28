@@ -2,9 +2,13 @@
 
 **[Start with the introduction](01_HANDBOOK/00-Introduction.md)** · [Browse all 40 cases](03_CASE_RESEARCH/README.md#reviewed-cases) · [Read the conclusions](01_HANDBOOK/12-Conclusions-Where-Are-the-Aliens.md)
 
+How much of another civilisation could our telescopes miss? If one of its machines reached us, how would we recognise it?
+
 ## Bottom line
 
-**We found no positive evidence of non-human technology in 40 reviews.** Neither the individual observations nor the patterns across cases identify a non-human maker or operator.
+**Across 40 selected reviews, we found no observation or pattern that met [our standard](01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) for attributing technology to a non-human maker or operator.** To count, a feature had to be corroborated and open to independent testing. It also had to resist ordinary explanations and point specifically to non-human technology.
+
+We chose these cases for their interest and influence. The table counts questions within the reviews. Because several reviews draw on the same witnesses and records, the 242 answers are not independent trials.
 
 | [242 questions assessed](03_CASE_RESEARCH/README.md#reviewed-cases) | Count |
 | --- | ---: |
@@ -14,7 +18,7 @@
 | C–U · Unresolved under the review criteria | 1 |
 | D · Positive evidence of non-human technology | 0 |
 
-The one unresolved question concerns the cause of a [recurring radar echo at Minot](01_HANDBOOK/08-Evidence-for-Visitation.md#seven-sweeps-at-minot). The photographs show what appeared on the display. The source of the echo remains unknown.
+Essential evidence was missing for **78 questions across 29 reviews**. One further question met our stricter definition of *unresolved*. At [Minot](01_HANDBOOK/08-Evidence-for-Visitation.md#seven-sweeps-at-minot), a crew watched a recurring echo on a radar display while a camera photographed the same screen. What produced the echo remains open.
 
 [Chapter 8](01_HANDBOOK/08-Evidence-for-Visitation.md#what-would-change-the-answer) sets aside all 24 low-confidence B judgements. Even if the crews tracked real objects and some flashes came from orbit, what about them points specifically to a non-human builder? We found no such feature. These selected records cannot tell us how often a visit might escape notice.
 
@@ -52,7 +56,7 @@ The introduction shares [Chapter 1’s references](01_HANDBOOK/01-Great-Silence.
 
 **[Current assessment · 40 reviews](01_HANDBOOK/08-Evidence-for-Visitation.md#what-would-change-the-answer)** · [Case list (CSV)](03_CASE_RESEARCH/CASES.csv) · [Historical synthesis · 39 reviews](06_CROSS_CASE_ANALYSIS/SYNTHESIS-0001-0039.md)
 
-The [case index](03_CASE_RESEARCH/README.md#reviewed-cases) counts each question once, including eight in the review of the [alleged international reverse-engineering arms race](04_CASES/UAP-0040-International-UAP-Arms-Race.md). Several reviews draw on the same witnesses and records.
+The [case index](03_CASE_RESEARCH/README.md#reviewed-cases) counts each question once, including eight in the review of the [alleged international reverse-engineering arms race](04_CASES/UAP-0040-International-UAP-Arms-Race.md).
 
 [Protocol v2.1](03_CASE_RESEARCH/PROTOCOL.md) · [Sources and earlier work](03_CASE_RESEARCH/README.md#phase-a-research) · [Phase A verdicts](06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) · [Original audit and dissent](06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/) · [How to reproduce the historical audit](06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/METHOD.md#reproduction)
 

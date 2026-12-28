@@ -2,6 +2,8 @@
 
 **Current verdict · Delphos · 28 December 2026**
 
+[All 40 reviews](../../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../../README.md#chapters)
+
 A fungal coating is the leading explanation for the water-repellent soil. Evidence is insufficient to identify the light, explain the reported glow and numbness or connect the light to the ring.
 
 [**1 B · 4 C–I**](../../06_CROSS_CASE_ANALYSIS/PHASE_A_BC_AUDIT/VERDICTS.md) · **No positive evidence of non-human technology.**

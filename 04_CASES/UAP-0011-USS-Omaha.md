@@ -4,6 +4,8 @@
 
 15 July 2019 local · Off Southern California · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## What the crew recorded
 
 At about 11 p.m. the crew of USS Omaha watched a round dark spot descend and fade from the infrared display. The released video skips 6 minutes 21 seconds earlier in the sequence. The final approach is visible. At 0:28 a sailor asks for a bearing and range if the object splashes. At 0:42 the crew reports white water and six-foot swells. At 0:56 someone calls out “it splashed!” The order to mark the position follows. The clip ends without giving the measurements. [1, 6]

@@ -4,6 +4,8 @@
 
 United States · Documents surfaced from the 1980s onward · Reviewed 26 December 2026 under [Protocol v2.0](../07_EDITION_HISTORY/Protocol-v2.0.md)
 
+[All 40 reviews](../03_CASE_RESEARCH/README.md#reviewed-cases) · [How grades work](../01_HANDBOOK/07-Evidence-Tiers.md#recording-a-finding) · [Handbook](../README.md#chapters)
+
 ## Where the claims came from
 
 **One roll of film.** In 1987 William Moore described how Jaime Shandera had received anonymous film in December 1984. It showed a purported 18 November 1952 briefing for President-elect Eisenhower and a 24 September 1947 memo from Truman to Defence Secretary Forrestal. The briefing describes the recovery of wreckage and four bodies near Roswell. The memo names Operation Majestic Twelve but says nothing about craft or bodies. Both reached the public together in 1987. [1–2]
