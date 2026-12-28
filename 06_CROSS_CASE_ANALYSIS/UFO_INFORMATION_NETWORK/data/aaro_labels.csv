@@ -1,0 +1,14 @@
+label,repeated_claims,paranormal_work,crash_sample,expanded_remit
+P1,1,1,0,0
+P2,1,0,0,0
+P3,1,1,0,0
+P4,1,0,0,1
+P5,1,0,1,0
+P7,0,0,0,1
+P8,0,0,0,1
+I1,1,1,0,1
+I3,1,1,1,1
+I9,1,0,1,0
+I12,1,1,0,0
+I13,1,0,0,1
+I14,1,0,1,0

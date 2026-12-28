@@ -1,0 +1,1202 @@
+{
+  "case_id": "UAP-0003",
+  "protocol": "1.0",
+  "cutoff": "2026-12-26",
+  "claims": [
+    {
+      "id": "UAP-0003-C001",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "Published accounts transmit a noon breakup story attributed to a letter.",
+      "rationale": "The account is traceable in print.",
+      "gap": "The original issue and mail are unverified.",
+      "reopen": "Dated unedited column and envelope.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C002",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "An aerial object broke up near Ubatuba at noon as described.",
+      "rationale": "One unverified source for the alleged flight.",
+      "gap": "No synchronized time or confirmed independent witness.",
+      "reopen": "Contemporary independent observer with date and sight line.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C003",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "Fontes reported receiving three pieces from the columnist.",
+      "rationale": "His account describes appearance and division.",
+      "gap": "No independent receipt inspected.",
+      "reopen": "Dated handoff record.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C004",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The mailed metal came from that breakup.",
+      "rationale": "The writer alone supplies the critical link.",
+      "gap": "No documented retrieval or sealed shipment.",
+      "reopen": "Independent recovery linked to enclosure.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C005",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "Magnesium was the principal metal in the reported Brazilian analysis and the Colorado assay.",
+      "rationale": "Both series identify Mg.",
+      "gap": "This does not establish a common piece.",
+      "reopen": "Original spectra and specimen codes.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C006",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "Sample 1 was chemically pure beyond terrestrial capability.",
+      "rationale": "Spectral non-detection cannot establish this purity.",
+      "gap": "Quantitative limits and intact piece unknown.",
+      "reopen": "Secure residual chip, original film and calibration records.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C007",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "Sample 1 had intrinsically anomalous bulk density.",
+      "rationale": "A single reported central chip value is high.",
+      "gap": "No mass data or quantified inclusions.",
+      "reopen": "Calibrated repeat on linked material with volume controls.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C008",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "APRO identified Colorado’s loan as Sample 3.",
+      "rationale": "The lending organization explicitly named the number.",
+      "gap": "Full laboratory split map missing.",
+      "reopen": "Original loan card and accession log.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C009",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The later Sturrock collection can be mapped unambiguously to the original numbers.",
+      "rationale": "Sturrock reports the crosswalk lost.",
+      "gap": "No authenticated reconstruction.",
+      "reopen": "Dated cuts, photographs and return ledger.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C010",
+      "kind": "physical",
+      "disposition": "contradicted",
+      "proposition": "Colorado’s assayed chip was at least 99.99% Mg by mass.",
+      "rationale": "Even the summed low extremes of detections exceed the 100 ppm impurity budget.",
+      "gap": "No inference to Sample 1.",
+      "reopen": "Corrected laboratory record with blanks.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C011",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "Intentional use of strontium in magnesium formulations was documented before 1957.",
+      "rationale": "A 1939 filing published in 1940 specifies the combination.",
+      "gap": "No delivery evidence.",
+      "reopen": "Patent amendment or corrected publication history.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C012",
+      "kind": "physical",
+      "disposition": "contradicted",
+      "proposition": "The Colorado chip fits claim 1 of US2221254A as assayed.",
+      "rationale": "Minimum Mn is 1000 ppm against 35 ± 5 ppm.",
+      "gap": "Other recipes remain possible.",
+      "reopen": "Revised composition or corrected specification.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C013",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "A specific 1940 Dow batch was the source.",
+      "rationale": "Nominal Sr similarity does not identify a lot.",
+      "gap": "No full formulation or route to Brazil.",
+      "reopen": "Batch ledger and documented transfer.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C014",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "Strontium was deliberately added to the Colorado material.",
+      "rationale": "Several forms of incorporation fit the observations.",
+      "gap": "No process or charge records.",
+      "reopen": "Production record and calibrated phase mapping.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C015",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "The pieces exhibit an advanced manufacturing process unavailable in 1957.",
+      "rationale": "Directional growth alone cannot date manufacture.",
+      "gap": "No calibrated performance curves or contemporary process comparison.",
+      "reopen": "Matched period castings and original micrographs.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C016",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "All pieces have a bulk purity of 99.88% Mg.",
+      "rationale": "A rounded remainder from one assay cannot characterize the collection.",
+      "gap": "Depth, method and identity confounded.",
+      "reopen": "Independent mapped interior repeats.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C017",
+      "kind": "physical",
+      "disposition": "contradicted",
+      "proposition": "The magnesium tested in the 2017–18 study was nearly pure Mg-26.",
+      "rationale": "Both labs report about 11% Mg-26 and predominantly Mg-24.",
+      "gap": "No transfer of this conclusion to Sample 1.",
+      "reopen": "Calibrated analysis of retained digest and original chip.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C018",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "The modern tests establish a reproducible nonterrestrial isotope signature.",
+      "rationale": "Both Mg-24 values high but other isotope shifts disagree.",
+      "gap": "No independent preparations or full error model.",
+      "reopen": "Blinded split-core tests with traceable isotope controls.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C019",
+      "kind": "record",
+      "disposition": "insufficient",
+      "proposition": "The Colorado activation record establishes normal Mg-26 abundance.",
+      "rationale": "The later account disputes the summary and input mass.",
+      "gap": "Underlying worksheet unavailable.",
+      "reopen": "Original count, weight and calibration sheets.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C020",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The object in the noon letter was a manufactured flying vehicle that supplied the metal.",
+      "rationale": "Casting is compatible with many uses.",
+      "gap": "No verified vehicle or matching structure.",
+      "reopen": "Authenticated component and contemporaneous recovery.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C021",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "A non-human manufacturer produced the reported flight hardware.",
+      "rationale": "No qualifying engineering or agency evidence.",
+      "gap": "Material measurements cannot establish the maker.",
+      "reopen": "Traceable device with diagnostic non-human engineering.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C022",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "The alleged non-human hardware originated beyond Earth.",
+      "rationale": "No discriminating geographic or astronomical provenance.",
+      "gap": "No verified trajectory or diagnostic origin.",
+      "reopen": "Independently verified off-world provenance linked to the device.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C023",
+      "kind": "intent",
+      "disposition": "insufficient",
+      "proposition": "Someone deliberately staged the submission.",
+      "rationale": "Obscure authorship does not establish deception.",
+      "gap": "No identifiable act and intent.",
+      "reopen": "Attributable evidence of deliberate misrepresentation.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C024",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "Both modern Mg-24 point estimates exceed the cited CIAAW upper bound.",
+      "rationale": "79.31 and 79.28 both exceed 79.05 in percent.",
+      "gap": "A shared preparation and uncertain normalization prevent an origin inference.",
+      "reopen": "Raw normalization rules, certified matched standards and independent core preparations.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C025",
+      "kind": "record",
+      "disposition": "contradicted",
+      "proposition": "The printed Sr-84 offsets from nominal have the same sign in both laboratories.",
+      "rationale": "Austin 0.74 and Cleveland 0.53 straddle 0.56 percent.",
+      "gap": "Accuracy of each reading remains unresolved.",
+      "reopen": "Original corrected abundances with uncertainties.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C026",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "All later specimens share one reproducible zinc to strontium ratio with the Colorado chip.",
+      "rationale": "Nominal ratio differs roughly 33 fold between the activation and laser measurements.",
+      "gap": "Sampling depths, method effects and parent identities unresolved.",
+      "reopen": "Matched assays on mapped interiors with archive controls.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C027",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A precise original casting function can be assigned to the Colorado material.",
+      "rationale": "Elongated grains and apparent low working are consistent with cast stock or a finished casting.",
+      "gap": "No diagnostic geometric feature or documented part.",
+      "reopen": "Matched tool marks, production drawings or connected part.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0003-C028",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "The Colorado metal came from conventional human processing.",
+      "rationale": "Favoured by as-solidified texture, distributed minor constituents and period alloying capability. No unique identification.",
+      "gap": "Combination of Sr and Ba remains unexplained and exact probe location unknown.",
+      "reopen": "Matched chemical and structural tests on authenticated splits with a verified source history.",
+      "assessed_on": "2026-12-26"
+    }
+  ],
+  "assessments": [
+    {
+      "claim_id": "UAP-0003-C001",
+      "evidence_id": "EV-0088",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Book author reproduces the account.",
+      "independence": "shared",
+      "scope": "Published accounts transmit a noon breakup story attributed to a letter."
+    },
+    {
+      "claim_id": "UAP-0003-C001",
+      "evidence_id": "EV-0087",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same text through transcription.",
+      "independence": "shared",
+      "scope": "Published accounts transmit a noon breakup story attributed to a letter."
+    },
+    {
+      "claim_id": "UAP-0003-C001",
+      "evidence_id": "EV-0127",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Another translation of the same story.",
+      "independence": "shared",
+      "scope": "Published accounts transmit a noon breakup story attributed to a letter."
+    },
+    {
+      "claim_id": "UAP-0003-C002",
+      "evidence_id": "EV-0087",
+      "basis": "T0",
+      "effect": "supports",
+      "reason": "Unidentified source only.",
+      "independence": "unknown",
+      "scope": "An aerial object broke up near Ubatuba at noon as described."
+    },
+    {
+      "claim_id": "UAP-0003-C002",
+      "evidence_id": "EV-0096",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Search and visitor hearsay lack coverage.",
+      "independence": "unknown",
+      "scope": "An aerial object broke up near Ubatuba at noon as described."
+    },
+    {
+      "claim_id": "UAP-0003-C002",
+      "evidence_id": "EV-0097",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Other times do not identify this event.",
+      "independence": "unknown",
+      "scope": "An aerial object broke up near Ubatuba at noon as described."
+    },
+    {
+      "claim_id": "UAP-0003-C003",
+      "evidence_id": "EV-0089",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Firsthand account after publication.",
+      "independence": "shared",
+      "scope": "Fontes reported receiving three pieces from the columnist."
+    },
+    {
+      "claim_id": "UAP-0003-C003",
+      "evidence_id": "EV-0095",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later history shares same labels.",
+      "independence": "shared",
+      "scope": "Fontes reported receiving three pieces from the columnist."
+    },
+    {
+      "claim_id": "UAP-0003-C004",
+      "evidence_id": "EV-0087",
+      "basis": "T0",
+      "effect": "supports",
+      "reason": "Anonymous writer asserts collection.",
+      "independence": "unknown",
+      "scope": "The mailed metal came from that breakup."
+    },
+    {
+      "claim_id": "UAP-0003-C004",
+      "evidence_id": "EV-0089",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Possession begins later.",
+      "independence": "shared",
+      "scope": "The mailed metal came from that breakup."
+    },
+    {
+      "claim_id": "UAP-0003-C004",
+      "evidence_id": "EV-0098",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Conflicting retrospective routes.",
+      "independence": "unknown",
+      "scope": "The mailed metal came from that breakup."
+    },
+    {
+      "claim_id": "UAP-0003-C004",
+      "evidence_id": "EV-0127",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Same underlying writer.",
+      "independence": "shared",
+      "scope": "The mailed metal came from that breakup."
+    },
+    {
+      "claim_id": "UAP-0003-C005",
+      "evidence_id": "EV-0090",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "First account of spectroscopy.",
+      "independence": "shared",
+      "scope": "Magnesium was the principal metal in the reported Brazilian analysis and the Colorado assay."
+    },
+    {
+      "claim_id": "UAP-0003-C005",
+      "evidence_id": "EV-0091",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Same Brazilian series.",
+      "independence": "shared",
+      "scope": "Magnesium was the principal metal in the reported Brazilian analysis and the Colorado assay."
+    },
+    {
+      "claim_id": "UAP-0003-C005",
+      "evidence_id": "EV-0092",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Reported Mg diffraction.",
+      "independence": "shared",
+      "scope": "Magnesium was the principal metal in the reported Brazilian analysis and the Colorado assay."
+    },
+    {
+      "claim_id": "UAP-0003-C005",
+      "evidence_id": "EV-0103",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Later loan is separately assayed.",
+      "independence": "unknown",
+      "scope": "Magnesium was the principal metal in the reported Brazilian analysis and the Colorado assay."
+    },
+    {
+      "claim_id": "UAP-0003-C006",
+      "evidence_id": "EV-0090",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Analyst acknowledges limits.",
+      "independence": "shared",
+      "scope": "Sample 1 was chemically pure beyond terrestrial capability."
+    },
+    {
+      "claim_id": "UAP-0003-C006",
+      "evidence_id": "EV-0091",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Quantitative step omitted.",
+      "independence": "shared",
+      "scope": "Sample 1 was chemically pure beyond terrestrial capability."
+    },
+    {
+      "claim_id": "UAP-0003-C006",
+      "evidence_id": "EV-0092",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Associated hydroxide complicates whole-fragment purity.",
+      "independence": "shared",
+      "scope": "Sample 1 was chemically pure beyond terrestrial capability."
+    },
+    {
+      "claim_id": "UAP-0003-C006",
+      "evidence_id": "EV-0101",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Historical purification report supplies context only.",
+      "independence": "unknown",
+      "scope": "Sample 1 was chemically pure beyond terrestrial capability."
+    },
+    {
+      "claim_id": "UAP-0003-C006",
+      "evidence_id": "EV-0109",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Purity conjecture unverified.",
+      "independence": "shared",
+      "scope": "Sample 1 was chemically pure beyond terrestrial capability."
+    },
+    {
+      "claim_id": "UAP-0003-C007",
+      "evidence_id": "EV-0093",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Reported repeated weighing of one chip.",
+      "independence": "shared",
+      "scope": "Sample 1 had intrinsically anomalous bulk density."
+    },
+    {
+      "claim_id": "UAP-0003-C007",
+      "evidence_id": "EV-0092",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same series allows inclusions.",
+      "independence": "shared",
+      "scope": "Sample 1 had intrinsically anomalous bulk density."
+    },
+    {
+      "claim_id": "UAP-0003-C007",
+      "evidence_id": "EV-0110",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Different material and method.",
+      "independence": "unknown",
+      "scope": "Sample 1 had intrinsically anomalous bulk density."
+    },
+    {
+      "claim_id": "UAP-0003-C008",
+      "evidence_id": "EV-0099",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Lender identifies No. 3.",
+      "independence": "shared",
+      "scope": "APRO identified Colorado’s loan as Sample 3."
+    },
+    {
+      "claim_id": "UAP-0003-C008",
+      "evidence_id": "EV-0102",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Project confirms loan but adds no number.",
+      "independence": "shared",
+      "scope": "APRO identified Colorado’s loan as Sample 3."
+    },
+    {
+      "claim_id": "UAP-0003-C009",
+      "evidence_id": "EV-0095",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Early allocations disputed.",
+      "independence": "shared",
+      "scope": "The later Sturrock collection can be mapped unambiguously to the original numbers."
+    },
+    {
+      "claim_id": "UAP-0003-C009",
+      "evidence_id": "EV-0094",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Another destination for last piece.",
+      "independence": "shared",
+      "scope": "The later Sturrock collection can be mapped unambiguously to the original numbers."
+    },
+    {
+      "claim_id": "UAP-0003-C009",
+      "evidence_id": "EV-0113",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Custodian explicitly reports lost numbering.",
+      "independence": "shared",
+      "scope": "The later Sturrock collection can be mapped unambiguously to the original numbers."
+    },
+    {
+      "claim_id": "UAP-0003-C009",
+      "evidence_id": "EV-0119",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Later handoff lacks original number.",
+      "independence": "shared",
+      "scope": "The later Sturrock collection can be mapped unambiguously to the original numbers."
+    },
+    {
+      "claim_id": "UAP-0003-C010",
+      "evidence_id": "EV-0102",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Prepared chip defines the comparison.",
+      "independence": "shared",
+      "scope": "Colorado’s assayed chip was at least 99.99% Mg by mass."
+    },
+    {
+      "claim_id": "UAP-0003-C010",
+      "evidence_id": "EV-0103",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Zinc alone exceeds the budget in same run.",
+      "independence": "shared",
+      "scope": "Colorado’s assayed chip was at least 99.99% Mg by mass."
+    },
+    {
+      "claim_id": "UAP-0003-C010",
+      "evidence_id": "EV-0104",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Repeated assay.",
+      "independence": "shared",
+      "scope": "Colorado’s assayed chip was at least 99.99% Mg by mass."
+    },
+    {
+      "claim_id": "UAP-0003-C011",
+      "evidence_id": "EV-0107",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Dated patent independent of incident.",
+      "independence": "independent",
+      "scope": "Intentional use of strontium in magnesium formulations was documented before 1957."
+    },
+    {
+      "claim_id": "UAP-0003-C011",
+      "evidence_id": "EV-0106",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Secondary account of experimental batches.",
+      "independence": "unknown",
+      "scope": "Intentional use of strontium in magnesium formulations was documented before 1957."
+    },
+    {
+      "claim_id": "UAP-0003-C012",
+      "evidence_id": "EV-0107",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Patent supplies compatible Sr threshold and required Mn.",
+      "independence": "independent",
+      "scope": "The Colorado chip fits claim 1 of US2221254A as assayed."
+    },
+    {
+      "claim_id": "UAP-0003-C012",
+      "evidence_id": "EV-0103",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Separate laboratory Mn result conflicts with required minimum.",
+      "independence": "independent",
+      "scope": "The Colorado chip fits claim 1 of US2221254A as assayed."
+    },
+    {
+      "claim_id": "UAP-0003-C013",
+      "evidence_id": "EV-0106",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Reported range and nominal match require reconciliation.",
+      "independence": "shared",
+      "scope": "A specific 1940 Dow batch was the source."
+    },
+    {
+      "claim_id": "UAP-0003-C013",
+      "evidence_id": "EV-0103",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same Sr value informed comparison.",
+      "independence": "shared",
+      "scope": "A specific 1940 Dow batch was the source."
+    },
+    {
+      "claim_id": "UAP-0003-C013",
+      "evidence_id": "EV-0107",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Patent concerns a different proposition.",
+      "independence": "independent",
+      "scope": "A specific 1940 Dow batch was the source."
+    },
+    {
+      "claim_id": "UAP-0003-C014",
+      "evidence_id": "EV-0103",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Presence supplies no motive.",
+      "independence": "shared",
+      "scope": "Strontium was deliberately added to the Colorado material."
+    },
+    {
+      "claim_id": "UAP-0003-C014",
+      "evidence_id": "EV-0105",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Dispersion allows multiple mechanisms.",
+      "independence": "shared",
+      "scope": "Strontium was deliberately added to the Colorado material."
+    },
+    {
+      "claim_id": "UAP-0003-C014",
+      "evidence_id": "EV-0106",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Use in experiments does not identify this material.",
+      "independence": "shared",
+      "scope": "Strontium was deliberately added to the Colorado material."
+    },
+    {
+      "claim_id": "UAP-0003-C014",
+      "evidence_id": "EV-0126",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Author inference reuses earlier results.",
+      "independence": "shared",
+      "scope": "Strontium was deliberately added to the Colorado material."
+    },
+    {
+      "claim_id": "UAP-0003-C015",
+      "evidence_id": "EV-0108",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Investigators suggest special performance.",
+      "independence": "shared",
+      "scope": "The pieces exhibit an advanced manufacturing process unavailable in 1957."
+    },
+    {
+      "claim_id": "UAP-0003-C015",
+      "evidence_id": "EV-0105",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "As-cast texture on loan establishes no unique process.",
+      "independence": "shared",
+      "scope": "The pieces exhibit an advanced manufacturing process unavailable in 1957."
+    },
+    {
+      "claim_id": "UAP-0003-C015",
+      "evidence_id": "EV-0109",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later qualifications by overlapping investigators.",
+      "independence": "shared",
+      "scope": "The pieces exhibit an advanced manufacturing process unavailable in 1957."
+    },
+    {
+      "claim_id": "UAP-0003-C015",
+      "evidence_id": "EV-0128",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Opinion on loaned material.",
+      "independence": "unknown",
+      "scope": "The pieces exhibit an advanced manufacturing process unavailable in 1957."
+    },
+    {
+      "claim_id": "UAP-0003-C016",
+      "evidence_id": "EV-0103",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Detected totals permit this rounded figure for one chip.",
+      "independence": "shared",
+      "scope": "All pieces have a bulk purity of 99.88% Mg."
+    },
+    {
+      "claim_id": "UAP-0003-C016",
+      "evidence_id": "EV-0116",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Recorded concentrations including Ca exceed its impurity budget if representative.",
+      "independence": "shared",
+      "scope": "All pieces have a bulk purity of 99.88% Mg."
+    },
+    {
+      "claim_id": "UAP-0003-C016",
+      "evidence_id": "EV-0115",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Surface variability can distort comparison.",
+      "independence": "shared",
+      "scope": "All pieces have a bulk purity of 99.88% Mg."
+    },
+    {
+      "claim_id": "UAP-0003-C016",
+      "evidence_id": "EV-0126",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Summary recycles results.",
+      "independence": "shared",
+      "scope": "All pieces have a bulk purity of 99.88% Mg."
+    },
+    {
+      "claim_id": "UAP-0003-C017",
+      "evidence_id": "EV-0119",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Common prepared material.",
+      "independence": "shared",
+      "scope": "The magnesium tested in the 2017–18 study was nearly pure Mg-26."
+    },
+    {
+      "claim_id": "UAP-0003-C017",
+      "evidence_id": "EV-0120",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Austin measured 10.58 percent.",
+      "independence": "shared",
+      "scope": "The magnesium tested in the 2017–18 study was nearly pure Mg-26."
+    },
+    {
+      "claim_id": "UAP-0003-C017",
+      "evidence_id": "EV-0121",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Cleveland measured 10.85 percent on same preparation.",
+      "independence": "shared",
+      "scope": "The magnesium tested in the 2017–18 study was nearly pure Mg-26."
+    },
+    {
+      "claim_id": "UAP-0003-C018",
+      "evidence_id": "EV-0120",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Austin Mg-24 high but source unresolved.",
+      "independence": "shared",
+      "scope": "The modern tests establish a reproducible nonterrestrial isotope signature."
+    },
+    {
+      "claim_id": "UAP-0003-C018",
+      "evidence_id": "EV-0121",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Cleveland also high on same digest.",
+      "independence": "shared",
+      "scope": "The modern tests establish a reproducible nonterrestrial isotope signature."
+    },
+    {
+      "claim_id": "UAP-0003-C018",
+      "evidence_id": "EV-0122",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Austin Sr and Zn directions define comparison.",
+      "independence": "shared",
+      "scope": "The modern tests establish a reproducible nonterrestrial isotope signature."
+    },
+    {
+      "claim_id": "UAP-0003-C018",
+      "evidence_id": "EV-0123",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Trace shifts differ on shared solution.",
+      "independence": "shared",
+      "scope": "The modern tests establish a reproducible nonterrestrial isotope signature."
+    },
+    {
+      "claim_id": "UAP-0003-C018",
+      "evidence_id": "EV-0124",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "External material interval supplies scale.",
+      "independence": "independent",
+      "scope": "The modern tests establish a reproducible nonterrestrial isotope signature."
+    },
+    {
+      "claim_id": "UAP-0003-C018",
+      "evidence_id": "EV-0125",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Independent reference includes Zn-70.",
+      "independence": "independent",
+      "scope": "The modern tests establish a reproducible nonterrestrial isotope signature."
+    },
+    {
+      "claim_id": "UAP-0003-C019",
+      "evidence_id": "EV-0111",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Project summary of its own test.",
+      "independence": "shared",
+      "scope": "The Colorado activation record establishes normal Mg-26 abundance."
+    },
+    {
+      "claim_id": "UAP-0003-C019",
+      "evidence_id": "EV-0112",
+      "basis": "T1b",
+      "effect": "T-1",
+      "reason": "Later account of same test gives conflicting estimate.",
+      "independence": "shared",
+      "scope": "The Colorado activation record establishes normal Mg-26 abundance."
+    },
+    {
+      "claim_id": "UAP-0003-C019",
+      "evidence_id": "EV-0114",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Other analyses do not resolve this one.",
+      "independence": "unknown",
+      "scope": "The Colorado activation record establishes normal Mg-26 abundance."
+    },
+    {
+      "claim_id": "UAP-0003-C019",
+      "evidence_id": "EV-0118",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Different later data.",
+      "independence": "unknown",
+      "scope": "The Colorado activation record establishes normal Mg-26 abundance."
+    },
+    {
+      "claim_id": "UAP-0003-C020",
+      "evidence_id": "EV-0087",
+      "basis": "T0",
+      "effect": "supports",
+      "reason": "Letter supplies the claimed form.",
+      "independence": "unknown",
+      "scope": "The object in the noon letter was a manufactured flying vehicle that supplied the metal."
+    },
+    {
+      "claim_id": "UAP-0003-C020",
+      "evidence_id": "EV-0105",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Cast structure alone does not identify use.",
+      "independence": "shared",
+      "scope": "The object in the noon letter was a manufactured flying vehicle that supplied the metal."
+    },
+    {
+      "claim_id": "UAP-0003-C020",
+      "evidence_id": "EV-0108",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Suggested casting properties not diagnostic.",
+      "independence": "shared",
+      "scope": "The object in the noon letter was a manufactured flying vehicle that supplied the metal."
+    },
+    {
+      "claim_id": "UAP-0003-C020",
+      "evidence_id": "EV-0128",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Speculation about human flight hardware.",
+      "independence": "unknown",
+      "scope": "The object in the noon letter was a manufactured flying vehicle that supplied the metal."
+    },
+    {
+      "claim_id": "UAP-0003-C021",
+      "evidence_id": "EV-0108",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Unverified performance interpretation.",
+      "independence": "shared",
+      "scope": "A non-human manufacturer produced the reported flight hardware."
+    },
+    {
+      "claim_id": "UAP-0003-C021",
+      "evidence_id": "EV-0116",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Recurring metals do not identify an agent.",
+      "independence": "shared",
+      "scope": "A non-human manufacturer produced the reported flight hardware."
+    },
+    {
+      "claim_id": "UAP-0003-C021",
+      "evidence_id": "EV-0120",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same preparation as later measurement.",
+      "independence": "shared",
+      "scope": "A non-human manufacturer produced the reported flight hardware."
+    },
+    {
+      "claim_id": "UAP-0003-C021",
+      "evidence_id": "EV-0121",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "No diagnostic engineering measurement.",
+      "independence": "shared",
+      "scope": "A non-human manufacturer produced the reported flight hardware."
+    },
+    {
+      "claim_id": "UAP-0003-C021",
+      "evidence_id": "EV-0117",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "SIMS compatible with ordinary processing.",
+      "independence": "shared",
+      "scope": "A non-human manufacturer produced the reported flight hardware."
+    },
+    {
+      "claim_id": "UAP-0003-C022",
+      "evidence_id": "EV-0087",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "No traceable trajectory.",
+      "independence": "unknown",
+      "scope": "The alleged non-human hardware originated beyond Earth."
+    },
+    {
+      "claim_id": "UAP-0003-C022",
+      "evidence_id": "EV-0114",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Earlier reports compatible with normal processing.",
+      "independence": "unknown",
+      "scope": "The alleged non-human hardware originated beyond Earth."
+    },
+    {
+      "claim_id": "UAP-0003-C022",
+      "evidence_id": "EV-0123",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "No replicated distinguishing signature.",
+      "independence": "shared",
+      "scope": "The alleged non-human hardware originated beyond Earth."
+    },
+    {
+      "claim_id": "UAP-0003-C023",
+      "evidence_id": "EV-0087",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Unverified author.",
+      "independence": "unknown",
+      "scope": "Someone deliberately staged the submission."
+    },
+    {
+      "claim_id": "UAP-0003-C023",
+      "evidence_id": "EV-0089",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Possession alone.",
+      "independence": "shared",
+      "scope": "Someone deliberately staged the submission."
+    },
+    {
+      "claim_id": "UAP-0003-C023",
+      "evidence_id": "EV-0096",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Inquiry cannot establish intent.",
+      "independence": "unknown",
+      "scope": "Someone deliberately staged the submission."
+    },
+    {
+      "claim_id": "UAP-0003-C024",
+      "evidence_id": "EV-0120",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Austin measured high on shared preparation.",
+      "independence": "shared",
+      "scope": "Both modern Mg-24 point estimates exceed the cited CIAAW upper bound."
+    },
+    {
+      "claim_id": "UAP-0003-C024",
+      "evidence_id": "EV-0121",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Cleveland also high on that preparation.",
+      "independence": "shared",
+      "scope": "Both modern Mg-24 point estimates exceed the cited CIAAW upper bound."
+    },
+    {
+      "claim_id": "UAP-0003-C024",
+      "evidence_id": "EV-0124",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Independent CIAAW normal reference.",
+      "independence": "independent",
+      "scope": "Both modern Mg-24 point estimates exceed the cited CIAAW upper bound."
+    },
+    {
+      "claim_id": "UAP-0003-C025",
+      "evidence_id": "EV-0122",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Austin defines positive offset.",
+      "independence": "shared",
+      "scope": "The printed Sr-84 offsets from nominal have the same sign in both laboratories."
+    },
+    {
+      "claim_id": "UAP-0003-C025",
+      "evidence_id": "EV-0123",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Cleveland reports opposite direction on shared preparation.",
+      "independence": "shared",
+      "scope": "The printed Sr-84 offsets from nominal have the same sign in both laboratories."
+    },
+    {
+      "claim_id": "UAP-0003-C026",
+      "evidence_id": "EV-0103",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Activation value sets reference.",
+      "independence": "shared",
+      "scope": "All later specimens share one reproducible zinc to strontium ratio with the Colorado chip."
+    },
+    {
+      "claim_id": "UAP-0003-C026",
+      "evidence_id": "EV-0116",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Both laser ratios differ from activation envelope.",
+      "independence": "shared",
+      "scope": "All later specimens share one reproducible zinc to strontium ratio with the Colorado chip."
+    },
+    {
+      "claim_id": "UAP-0003-C026",
+      "evidence_id": "EV-0113",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "No complete original number mapping.",
+      "independence": "shared",
+      "scope": "All later specimens share one reproducible zinc to strontium ratio with the Colorado chip."
+    },
+    {
+      "claim_id": "UAP-0003-C026",
+      "evidence_id": "EV-0100",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Older different method lacks matching sensitivity.",
+      "independence": "unknown",
+      "scope": "All later specimens share one reproducible zinc to strontium ratio with the Colorado chip."
+    },
+    {
+      "claim_id": "UAP-0003-C027",
+      "evidence_id": "EV-0105",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Metallography has uncertain connection to activation chip.",
+      "independence": "shared",
+      "scope": "A precise original casting function can be assigned to the Colorado material."
+    },
+    {
+      "claim_id": "UAP-0003-C027",
+      "evidence_id": "EV-0108",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Directional growth interpretation cannot name application.",
+      "independence": "shared",
+      "scope": "A precise original casting function can be assigned to the Colorado material."
+    },
+    {
+      "claim_id": "UAP-0003-C027",
+      "evidence_id": "EV-0128",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later specimen opinion does not establish use.",
+      "independence": "unknown",
+      "scope": "A precise original casting function can be assigned to the Colorado material."
+    },
+    {
+      "claim_id": "UAP-0003-C028",
+      "evidence_id": "EV-0102",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Loan sets scope.",
+      "independence": "shared",
+      "scope": "The Colorado metal came from conventional human processing."
+    },
+    {
+      "claim_id": "UAP-0003-C028",
+      "evidence_id": "EV-0103",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Cleaned chip carries measurable impurities consistent with processed metal.",
+      "independence": "shared",
+      "scope": "The Colorado metal came from conventional human processing."
+    },
+    {
+      "claim_id": "UAP-0003-C028",
+      "evidence_id": "EV-0105",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Microprobe and grain descriptions favour solidification in same loan series.",
+      "independence": "shared",
+      "scope": "The Colorado metal came from conventional human processing."
+    },
+    {
+      "claim_id": "UAP-0003-C028",
+      "evidence_id": "EV-0107",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Contemporary patent shows deliberate Sr incorporation at this scale.",
+      "independence": "independent",
+      "scope": "The Colorado metal came from conventional human processing."
+    },
+    {
+      "claim_id": "UAP-0003-C028",
+      "evidence_id": "EV-0101",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Period purification cited through the project.",
+      "independence": "unknown",
+      "scope": "The Colorado metal came from conventional human processing."
+    },
+    {
+      "claim_id": "UAP-0003-C028",
+      "evidence_id": "EV-0106",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Experimental batch account uncertain.",
+      "independence": "unknown",
+      "scope": "The Colorado metal came from conventional human processing."
+    },
+    {
+      "claim_id": "UAP-0003-C028",
+      "evidence_id": "EV-0108",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Special casting claim does not distinguish maker.",
+      "independence": "shared",
+      "scope": "The Colorado metal came from conventional human processing."
+    }
+  ],
+  "dependencies": [
+    {
+      "claim_id": "UAP-0003-C004",
+      "requires": "UAP-0003-C002",
+      "reason": "This recovery requires the described event."
+    },
+    {
+      "claim_id": "UAP-0003-C020",
+      "requires": "UAP-0003-C004",
+      "reason": "The proposed vehicle is the one in the letter."
+    },
+    {
+      "claim_id": "UAP-0003-C021",
+      "requires": "UAP-0003-C020",
+      "reason": "The claim concerns the alleged manufactured flight hardware."
+    },
+    {
+      "claim_id": "UAP-0003-C022",
+      "requires": "UAP-0003-C021",
+      "reason": "This claim is specifically about non-human hardware."
+    }
+  ]
+}

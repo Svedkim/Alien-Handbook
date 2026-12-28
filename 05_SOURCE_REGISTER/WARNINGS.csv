@@ -1,0 +1,50 @@
+warning_id,source_id,affected_claim,documenting_source,locator,defect,reassessment
+WRN-0001,SRC-0004,UAP-0001-C013,SRC-0003,F33 vs F37,Opposite vertical directions for one transmitted report,Find signed original or dispatch log
+WRN-0002,SRC-0002,UAP-0001-C006,SRC-0006,F24 S2 vs Swords p130,Dry excavation equated with wetting response,Locate matched depth tests
+WRN-0003,SRC-0002,UAP-0001-C009,SRC-0006,F24 S6 vs Swords p125,Fourfold potassium does not follow from printed values,Recover original worksheet
+WRN-0004,SRC-0002,UAP-0001-C011,SRC-0006,F12 and F23–24 vs Swords p128,Short emission account omits temperature and visibility constraints from longer extract,Recover complete Battelle file
+WRN-0005,SRC-0001,UAP-0001-C005,SRC-0001,B13 table and commentary,Mean subtraction does not exceed one percent,Check gravimetric worksheets and denominator
+WRN-0006,SRC-0001,UAP-0001-C008,SRC-0001,B15–16 and B20,Extract C/N direction reversed in text and identical C-3 and C-8 ion rows require checking,Audit underlying CHN and IC exports
+WRN-0007,SRC-0002,UAP-0001-C020,SRC-0003,F23 and F81 vs F31,Later physician detail conflicts with early narrative,Obtain dated primary record
+WRN-0008,SRC-0022,UAP-0002-C003,SRC-0022,PDF 1 vs 6,Dispatch and testimony differ on clearance and dust,Recover full interview and transmission trail
+WRN-0009,SRC-0019,UAP-0002-C003,SRC-0019,§3.1 vs §3.3.1,Observer movement placed differently relative to apparent stop,Recover reconstruction notes
+WRN-0010,SRC-0019,UAP-0002-C010,SRC-0023,§7.2 vs manuscript p 2,First plant date differs by three days,Check field and intake receipts
+WRN-0011,SRC-0020,UAP-0002-C010,SRC-0020,pp 2–3 and Table 1,Initial prose groups collections by day four despite later B,Recover original dated log
+WRN-0012,SRC-0020,UAP-0002-C013,SRC-0020,Table 1 vs p 4 and Fig 1,Later controls labelled both day 370 and 730,Check dated vouchers
+WRN-0013,SRC-0020,UAP-0002-C013,SRC-0020,Tables 2–7 vs p 15,Unclear nine control pairs and exposed coefficient differs from means,Obtain original paired readings
+WRN-0014,SRC-0032,UAP-0002-C008,SRC-0025,January passage vs S p 3,Lower estimate changes from 250 to 300 with uncertain oxide history,Trace temperature argument and phases
+WRN-0015,SRC-0020,UAP-0002-C011,SRC-0023,Tables 3 and 6 vs manuscript p 4,One far column despite two lots,Recover assay map
+WRN-0016,SRC-0020,UAP-0002-C013,SRC-0020,Table 3 and p 5,Nominal pigment test probabilities differ under simple t reconstruction,Check method and unrounded values
+WRN-0017,SRC-0036,UAP-0003-C006,SRC-0037,History pp 40–41 vs book Physical Evidence Figs 1–2,November summary differs from September bulletin and October follow-up,Inspect original laboratory register
+WRN-0018,SRC-0040,UAP-0003-C009,SRC-0037,pp 73–74 vs Navy passage after Fig 2,APRO remainder conflicts with last piece going to Navy,Obtain cut and transfer ledger
+WRN-0019,SRC-0035,UAP-0003-C013,SRC-0038,III ch 3 and Q p 394,Nominal 500 ppm Sr match below stated experimental range,Obtain original 25 March 1940 batch sheet
+WRN-0020,SRC-0035,UAP-0003-C019,SRC-0036,C p 142 vs J pp 41–42,Normality summary conflicts with later numerical account and disputed specimen weight,Rebuild calculation from original files
+WRN-0021,SRC-0036,UAP-0003-C016,SRC-0035,J p 41 summary vs C p 141,General Zn below 100 ppm excludes reported 500 ppm on Colorado material,Map each figure to its specimen
+WRN-0022,SRC-0036,UAP-0003-C016,SRC-0040,J conclusion vs S Table 3,Invariant purity requires explicit calcium and surface exclusions,Compare individual depth resolved assays
+WRN-0023,SRC-0036,UAP-0003-C018,SRC-0036,Tables 1 and 4,SU-H and Cleveland sums exceed ordinary rounding tolerance under normalization,Obtain full precision and denominator rules
+WRN-0024,SRC-0036,UAP-0003-C018,SRC-0045,Table 5 vs CIAAW Zn,Four listed isotopes omit Zn-70 and totals differ,Reconcile isotope mask and correction procedures
+WRN-0025,SRC-0036,UAP-0003-C016,SRC-0040,J p 41 vs S §3,March versus September 1997 laser chronology,Obtain dated run reports
+WRN-0026,SRC-0035,UAP-0003-C010,SRC-0038,C p 141 vs Q pp 393–394,Dow comparator Cr uncertainty differs by a factor of ten between transcriptions,Check original plate before using uncertainty
+WRN-0027,SRC-0061,UAP-0004-C004,SRC-0060,Scott paras 1–3 vs September letter,Injury dated one day later in letter,Dated emergency intake
+WRN-0028,SRC-0062,UAP-0004-C004,SRC-0052,Summary vs Davis treatment and release,Duration of initial admission conflicts,Separate admission records by date
+WRN-0029,SRC-0063,UAP-0004-C011,SRC-0056,Book pp 30–33 vs July 27 survey,Two July 2 visits and inconsistent official visit date,Dated field notebook or film log
+WRN-0030,SRC-0063,UAP-0004-C005,SRC-0052,Book caption vs Davis para 7,Recovered undershirt caption conflicts with retained undershirt,Garment exhibit numbers and recovery images
+WRN-0031,SRC-0069,UAP-0004-C008,SRC-0064,Fig 4 vs Follow Up para 1a,Unverified date of photograph associated with later marks,Authenticate negative and caption history
+WRN-0032,SRC-0056,UAP-0004-C014,SRC-0058,Hunt introduction in two extractions,Unit glyph unreliable in one rendering,Check original typescript and measurement sheet
+WRN-0033,SRC-0069,UAP-0004-C014,SRC-0071,Radiation opening vs July HQ memo reading notes,Tenfold discrepancy in rendered soil figures,Original signed values with sample identifiers
+WRN-0034,SRC-0070,UAP-0004-C021,SRC-0072,Mayo citation and catalogue reading notes,Derivative attribution with unresolved lesion date and scope,Complete authenticated report and separate proof of intent
+WRN-0035,SRC-0071,UAP-0004-C003,SRC-0068,Davis index direction vs Craig p 491,Numeric bearing available here through index only. Craig confirms broad directional disagreement.,Survey original and establish direction convention
+WRN-0036,SRC-0080,UAP-0005-C004,SRC-0080,"AP headline, dateline and story",Headline and opening assert exit beyond the detailed sequence. Host date disagrees with April dateline.,Recover full issue and wire copy
+WRN-0037,SRC-0078,UAP-0005-C006,SRC-0076,P departure narrative vs F pp 8–9,Three-minute departure exceeds approximate close sequence through radio. Landmark is not a range fix.,Check dispatch times and sight lines
+WRN-0038,SRC-0082,UAP-0005-C003,SRC-0076,Y marking vs F p 7,Retelling changes estimated marking scale from feet to inches.,Compare dated original drawings
+WRN-0039,SRC-0081,UAP-0005-C010,SRC-0077,Revisited p 7 vs K PDF 38,Exact crossing overstates literal measurements. Circle argument depends on which points are meant.,"Recover survey definition, errors and original computation"
+WRN-0040,SRC-0088,UAP-0005-C018,SRC-0091,Colgate passage vs Pauling letter heading,1965 in discussion conflicts with June 1968 letter. Reply not independently dated.,Verify archived original and reply chronology
+WRN-0041,SRC-0079,UAP-0005-C011,SRC-0076,Trip report four prongs vs F pp 4 and 10,Later count follows exposure to four marks. First glimpse mentions two possible legs.,Recover pre-inspection description
+WRN-0042,SRC-0094,UAP-0006-C001,SRC-0097,H para 1 and J PDF 1,27 December conflicts with station record and corresponding patrol statements.,Match two mornings of dispatch logs
+WRN-0043,SRC-0097,UAP-0006-C010,SRC-0097,J PDF 2 handwriting and typed location,Woodbridge and Bentwaters gate descriptions differ.,Recover scene sketch and original coordinates
+WRN-0044,SRC-0104,UAP-0006-C007,SRC-0092,P surface inspection vs C closest approach,Touch conflicts with about 50 metres if attributed record complete.,Authenticate unedited statement and early photographs
+WRN-0045,SRC-0096,UAP-0006-C012,SRC-0096,2130 timeline vs party narrative,Editorial date adjustment and anticipation versus renewed alert.,Recover dated duty records
+WRN-0046,SRC-0094,UAP-0006-C016,SRC-0093,H para 2 vs T 0125 and perimeter,Peaks and unit wording cannot be mapped reliably to changing spoken readings.,"Meter card, range settings and count logs"
+WRN-0047,SRC-0103,UAP-0006-C022,SRC-0093,A paras 8–9 vs T 0315–0400,Precise endpoint and overhead passage go beyond timed transcript.,Independent simultaneous endpoint record
+WRN-0048,SRC-0107,UAP-0006-C016,SRC-0107,V opening and September update,Instrument identification and later peak uncertain.,"Locate serial, calibration, setting and original field record"
+WRN-0049,SRC-0093,UAP-0006-C018,SRC-0093,First repeat cue and transcript editorial note,A single speech interval cannot establish optical periodicity.,Multiple cycles on timed optical record

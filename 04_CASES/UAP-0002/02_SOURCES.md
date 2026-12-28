@@ -1,0 +1,10 @@
+# Recovering the record
+
+[Catalogue](../../05_SOURCE_REGISTER/SOURCES.csv) provides URLs, dates, inspected scope and access for each code. [Links](../../06_CROSS_CASE_ANALYSIS/LINKS.csv) identify common inputs. PDF page numbers count covers from 1 unless printed pagination is specified.
+
+- **P 22** is the police file. The mirrored redacted scan contains message 49/2, a February cover, the police report, a statement page and photographic plates. The message is a summary. The statement page lacks the full question sequence. **N 19** §§1–5 reproduces more of the statement, quotes police, describes an intervening private report and adds GEPAN's February investigation. **G 30** is an investigator's later article. They share a witness and field history. **A 27 and M 28** are separate replies with regional coverage.
+- **S 25, D 21 and F 26** are separate analytical records. N §6 combines them with other tests, including ion work known here through N. **R 32** gives a firmer temperature range. **V 29** adds a later test on retained material. The instruments do not supply new event witnesses or fresh controls from January.
+- **L 24 and I 23** preserve correspondence and the analyst's own early account. **N** §7 and **J 20** share those collections. Use J's printed tables for quantitative checks. **W 33** is a different plant study. **K 31** challenges geometry, access history and experimental design. Its reconstructions remain secondary.
+- In French, *posé sur le sol* means resting on the ground as seen by the observer. *Ripage* describes sideways scraping or skidding. The dispatch adds *de pneumatiques*, a comparison to tyres. *Témoin* in lab passages means comparison material. The *couronne* is a band in plan view. A presumed centre does not locate an emitter.
+
+No original file hashes are inferred from text or rendered pages. Browser text extraction can lose decimals, units and dates. Use the scans and original page references when resolving disputed readings. No public reproduction of the private address or reports here.

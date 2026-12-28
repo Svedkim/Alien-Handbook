@@ -1,0 +1,3 @@
+## Conventional review · L2 · 26 December 2026
+
+EV-0050 adds a second reporter of numbness. Stewart’s three-day complaint after digging a year later makes a persistent contact effect worth considering under both fungal and applied-material accounts. Neither predicts that symptom specifically. Prior publicity, unknown exposure and lack of clinical assessment limit the inference. A genuine soil effect could still predate the sighting. EV-0051 isolates the undersheriff’s custody statement already in EV-0005. It adds no independent confirmation or link to later specimens. My provisional preference for H1/H7 remains unchanged, with recurrent reported numbness a stronger unresolved objection.

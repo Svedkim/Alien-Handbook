@@ -1,0 +1,1081 @@
+{
+  "case_id": "UAP-0004",
+  "protocol": "1.0",
+  "cutoff": "2026-12-26",
+  "claims": [
+    {
+      "id": "UAP-0004-C001",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "Michalak reported contact and heat to a patrol officer that afternoon.",
+      "rationale": "The officer records hearing both elements by roughly 3 pm.",
+      "gap": "Exact wording and composition time uncertain.",
+      "reopen": "Original notebook or dated dispatch.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C002",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "Two physical vehicles approached the reported site.",
+      "rationale": "One account with differing landing descriptions.",
+      "gap": "No measured path or verified second view.",
+      "reopen": "Time-matched track and independent location.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C003",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "The alleged flight had the stated speed and geometry.",
+      "rationale": "Eyewitness speed comparisons lack timing. Bearings disagree across descriptions.",
+      "gap": "No reference frame, acceleration or range series.",
+      "reopen": "Calibrated imagery and surveyed path.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C004",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "Visible injury was documented soon after the report.",
+      "rationale": "Evening physician account and later police observation support visible marks.",
+      "gap": "Initial chart absent. Precise onset unknown.",
+      "reopen": "Authenticated chart or timed photographs.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C005",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "The cap and undershirt showed heat damage.",
+      "rationale": "Melted cap and scorched fabric appear across inspections.",
+      "gap": "Exact times and cause uncertain.",
+      "reopen": "Authenticated exhibits and textile analysis.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C006",
+      "kind": "record",
+      "disposition": "contradicted",
+      "proposition": "Scott and Davis each describe the initial skin marks as a regular grid.",
+      "rationale": "They describe irregular and blotchy marks. Early grid wording concerns fabric.",
+      "gap": "No inference that a grid was impossible.",
+      "reopen": "Contemporaneous chart specifying rows and spacing.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C007",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "A single frontal discharge transferred the specific high back pattern Craig described through a normally worn undershirt to the abdomen.",
+      "rationale": "High back and abdomen conflict for fixed frontal transfer. Regional correspondence could involve other front damage.",
+      "gap": "Wear geometry and original marks unresolved.",
+      "reopen": "Blind comparison of dated, scaled images of both garment faces and skin.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C008",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The January photograph reproduces the same skin pattern present on May 20.",
+      "rationale": "Later recurrence claimed. Forwarding record associates picture with recent episode.",
+      "gap": "Publication does not date first appearance.",
+      "reopen": "Authenticated negatives from both episodes.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C009",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The reported craft caused the injury and clothing damage.",
+      "rationale": "Prompt report and injury are compatible with contact. No source-specific match.",
+      "gap": "Exposure and location unverified.",
+      "reopen": "Independent timed record of discharge and damage.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C010",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "An ionising exposure in the encounter caused the symptoms.",
+      "rationale": "No reconstructed dose or linked exposure.",
+      "gap": "Reported checks have no sensitivity limits.",
+      "reopen": "Personal dosimetry, timing and authenticated clinical interpretation.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C011",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The July outcrop was the May encounter location.",
+      "rationale": "Private identification followed unsuccessful searches. Later recognition uses that route.",
+      "gap": "No uncontaminated independent placement.",
+      "reopen": "Blind terrain match against first maps and competing rocks.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C012",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "The July team detected localised contamination on rock and vegetation.",
+      "rationale": "Survey locates activity near a crack.",
+      "gap": "Detector-specific results and baseline absent.",
+      "reopen": "Field maps and calibration sheets.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C013",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The 1967 material was deposited by the reported craft.",
+      "rationale": "Site identity, date and transfer remain uncertain.",
+      "gap": "No timed deposit or linked emission.",
+      "reopen": "Authenticated pre/post field records and matched emission signature.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C014",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A single identifiable radium paint accounts for all 1967 findings.",
+      "rationale": "UV contrast challenges a uniform detectable formulation. Matrix differences remain possible.",
+      "gap": "No confirmed pigment or common aliquots.",
+      "reopen": "Paired mineral, binder and spectral tests with blanks.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C015",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "Traill’s submitted fragments were silver-rich metal with embedded quartz and loose uranium-bearing grains.",
+      "rationale": "Two semiquantitative estimates and coating examinations document this limited description.",
+      "gap": "Raw measurements and uncertainties unavailable.",
+      "reopen": "Controlled repeat analyses of mapped originals.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C016",
+      "kind": "record",
+      "disposition": "contradicted",
+      "proposition": "Traill attributed the activity of A and B exclusively to the bulk silver itself.",
+      "rationale": "The analyst locates the active material in removable outer grains.",
+      "gap": "No quantitative partition or exclusion of trace activity.",
+      "reopen": "Measure isolated core and coating with blanks and mass balance.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C017",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A and B came from ordinary terrestrial metalworking.",
+      "rationale": "Strongly favoured by sheet deformation, partially melted surfaces, impressed sand beneath ore and commercial composition. Maker unidentified.",
+      "gap": "No workshop provenance or independent replication.",
+      "reopen": "Independent mapped cross sections incompatible with this sequence or matched production evidence.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C018",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The specific fragments A and B were recovered where claimed in 1968.",
+      "rationale": "A display and later analytical submission lack a piece-level bridge.",
+      "gap": "No field identifiers, transfer receipt or mapped splits.",
+      "reopen": "Contemporaneous recovery and laboratory photographs with a signed transfer key.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C019",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "A and B came from the reported 1967 vehicle.",
+      "rationale": "No evidence dates their presence to May 1967.",
+      "gap": "No matching part or documented in-place observation.",
+      "reopen": "Timed field recovery and unique fit to authenticated hardware.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C020",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The 1967 activity and 1968 coating have one source.",
+      "rationale": "Millman favoured common ore. No paired fingerprint links the sample sets.",
+      "gap": "Different matrices and disputed analytical histories.",
+      "reopen": "Blind authenticated source comparison with local controls.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C021",
+      "kind": "intent",
+      "disposition": "insufficient",
+      "proposition": "A person deliberately manufactured the evidence to deceive investigators.",
+      "rationale": "Opportunity and disputed recollections cannot identify an act and intent.",
+      "gap": "No authenticated intervention with purpose.",
+      "reopen": "Attributable contemporaneous record of staging and intent.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C022",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "The encounter demonstrates an unfamiliar physical mechanism.",
+      "rationale": "No reproducible emission or linked anomalous residue.",
+      "gap": "Lacks calibrated deviation and repeat test.",
+      "reopen": "Replicated physical effect beyond defined controls.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C023",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "The reported vehicles were technology of non-human manufacture.",
+      "rationale": "No diagnostic device or verified operation.",
+      "gap": "No T2 support for maker.",
+      "reopen": "Traceable functioning hardware and independent engineering tests distinguishing maker.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0004-C024",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "The proposed non-human technology came from beyond Earth.",
+      "rationale": "No evidence establishes extraterrestrial provenance.",
+      "gap": "Missing source trajectory and physical provenance.",
+      "reopen": "Verified off-world origin linked to the authenticated vehicle.",
+      "assessed_on": "2026-12-26"
+    }
+  ],
+  "assessments": [
+    {
+      "claim_id": "UAP-0004-C001",
+      "evidence_id": "EV-0129",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Officer is a direct listener.",
+      "independence": "independent",
+      "scope": "Michalak reported contact and heat to a patrol officer that afternoon."
+    },
+    {
+      "claim_id": "UAP-0004-C001",
+      "evidence_id": "EV-0131",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Police relay repeats listener.",
+      "independence": "shared",
+      "scope": "Michalak reported contact and heat to a patrol officer that afternoon."
+    },
+    {
+      "claim_id": "UAP-0004-C002",
+      "evidence_id": "EV-0129",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Claimant via officer.",
+      "independence": "shared",
+      "scope": "Two physical vehicles approached the reported site."
+    },
+    {
+      "claim_id": "UAP-0004-C002",
+      "evidence_id": "EV-0132",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same report family.",
+      "independence": "shared",
+      "scope": "Two physical vehicles approached the reported site."
+    },
+    {
+      "claim_id": "UAP-0004-C002",
+      "evidence_id": "EV-0134",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Interview repeats one observer.",
+      "independence": "shared",
+      "scope": "Two physical vehicles approached the reported site."
+    },
+    {
+      "claim_id": "UAP-0004-C002",
+      "evidence_id": "EV-0156",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Inquiries lack coverage.",
+      "independence": "unknown",
+      "scope": "Two physical vehicles approached the reported site."
+    },
+    {
+      "claim_id": "UAP-0004-C003",
+      "evidence_id": "EV-0135",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same interview estimates.",
+      "independence": "shared",
+      "scope": "The alleged flight had the stated speed and geometry."
+    },
+    {
+      "claim_id": "UAP-0004-C003",
+      "evidence_id": "EV-0154",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Indirect bearing pair.",
+      "independence": "unknown",
+      "scope": "The alleged flight had the stated speed and geometry."
+    },
+    {
+      "claim_id": "UAP-0004-C003",
+      "evidence_id": "EV-0156",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same disputed opening.",
+      "independence": "shared",
+      "scope": "The alleged flight had the stated speed and geometry."
+    },
+    {
+      "claim_id": "UAP-0004-C003",
+      "evidence_id": "EV-0157",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Compass detail changes by reported comparison.",
+      "independence": "shared",
+      "scope": "The alleged flight had the stated speed and geometry."
+    },
+    {
+      "claim_id": "UAP-0004-C004",
+      "evidence_id": "EV-0137",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Earlier examination reported separately from police visit.",
+      "independence": "independent",
+      "scope": "Visible injury was documented soon after the report."
+    },
+    {
+      "claim_id": "UAP-0004-C004",
+      "evidence_id": "EV-0138",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Officers saw marks themselves.",
+      "independence": "independent",
+      "scope": "Visible injury was documented soon after the report."
+    },
+    {
+      "claim_id": "UAP-0004-C004",
+      "evidence_id": "EV-0140",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same patient with conflicting date.",
+      "independence": "shared",
+      "scope": "Visible injury was documented soon after the report."
+    },
+    {
+      "claim_id": "UAP-0004-C005",
+      "evidence_id": "EV-0130",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Officer saw cap before later inspections.",
+      "independence": "independent",
+      "scope": "The cap and undershirt showed heat damage."
+    },
+    {
+      "claim_id": "UAP-0004-C005",
+      "evidence_id": "EV-0139",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Reinspection of cap and handling of shirt.",
+      "independence": "shared",
+      "scope": "The cap and undershirt showed heat damage."
+    },
+    {
+      "claim_id": "UAP-0004-C005",
+      "evidence_id": "EV-0140",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Clinician describes purported same shirt.",
+      "independence": "shared",
+      "scope": "The cap and undershirt showed heat damage."
+    },
+    {
+      "claim_id": "UAP-0004-C005",
+      "evidence_id": "EV-0145",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Later inspection of garment.",
+      "independence": "shared",
+      "scope": "The cap and undershirt showed heat damage."
+    },
+    {
+      "claim_id": "UAP-0004-C006",
+      "evidence_id": "EV-0137",
+      "basis": "T1b",
+      "effect": "T-1",
+      "reason": "Physician description specifies mixed shapes.",
+      "independence": "independent",
+      "scope": "Scott and Davis each describe the initial skin marks as a regular grid."
+    },
+    {
+      "claim_id": "UAP-0004-C006",
+      "evidence_id": "EV-0138",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Police directly describe spared patches and blotches.",
+      "independence": "independent",
+      "scope": "Scott and Davis each describe the initial skin marks as a regular grid."
+    },
+    {
+      "claim_id": "UAP-0004-C006",
+      "evidence_id": "EV-0146",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later garment photo description.",
+      "independence": "shared",
+      "scope": "Scott and Davis each describe the initial skin marks as a regular grid."
+    },
+    {
+      "claim_id": "UAP-0004-C007",
+      "evidence_id": "EV-0133",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Early interview supports patterned cloth.",
+      "independence": "shared",
+      "scope": "A single frontal discharge transferred the specific high back pattern Craig described through a normally worn undershirt to the abdomen."
+    },
+    {
+      "claim_id": "UAP-0004-C007",
+      "evidence_id": "EV-0145",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Positive back placement conflicts with fixed frontal transfer.",
+      "independence": "shared",
+      "scope": "A single frontal discharge transferred the specific high back pattern Craig described through a normally worn undershirt to the abdomen."
+    },
+    {
+      "claim_id": "UAP-0004-C007",
+      "evidence_id": "EV-0147",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Regional match could involve front holes.",
+      "independence": "shared",
+      "scope": "A single frontal discharge transferred the specific high back pattern Craig described through a normally worn undershirt to the abdomen."
+    },
+    {
+      "claim_id": "UAP-0004-C007",
+      "evidence_id": "EV-0137",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same injury lacks pitch.",
+      "independence": "shared",
+      "scope": "A single frontal discharge transferred the specific high back pattern Craig described through a normally worn undershirt to the abdomen."
+    },
+    {
+      "claim_id": "UAP-0004-C008",
+      "evidence_id": "EV-0148",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Clipping repeats claim of similarity.",
+      "independence": "shared",
+      "scope": "The January photograph reproduces the same skin pattern present on May 20."
+    },
+    {
+      "claim_id": "UAP-0004-C008",
+      "evidence_id": "EV-0149",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Critical reconstruction depends on clipping.",
+      "independence": "shared",
+      "scope": "The January photograph reproduces the same skin pattern present on May 20."
+    },
+    {
+      "claim_id": "UAP-0004-C008",
+      "evidence_id": "EV-0147",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Retrospective caption uncertain.",
+      "independence": "unknown",
+      "scope": "The January photograph reproduces the same skin pattern present on May 20."
+    },
+    {
+      "claim_id": "UAP-0004-C009",
+      "evidence_id": "EV-0129",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same claimant asserts causal link.",
+      "independence": "shared",
+      "scope": "The reported craft caused the injury and clothing damage."
+    },
+    {
+      "claim_id": "UAP-0004-C009",
+      "evidence_id": "EV-0137",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Separate early examination observes effect only.",
+      "independence": "independent",
+      "scope": "The reported craft caused the injury and clothing damage."
+    },
+    {
+      "claim_id": "UAP-0004-C009",
+      "evidence_id": "EV-0139",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Garment history from claimant.",
+      "independence": "shared",
+      "scope": "The reported craft caused the injury and clothing damage."
+    },
+    {
+      "claim_id": "UAP-0004-C009",
+      "evidence_id": "EV-0144",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Inconclusive laboratory summary.",
+      "independence": "unknown",
+      "scope": "The reported craft caused the injury and clothing damage."
+    },
+    {
+      "claim_id": "UAP-0004-C010",
+      "evidence_id": "EV-0141",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "No raw worksheet.",
+      "independence": "unknown",
+      "scope": "An ionising exposure in the encounter caused the symptoms."
+    },
+    {
+      "claim_id": "UAP-0004-C010",
+      "evidence_id": "EV-0142",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Possible overlap with earlier checks.",
+      "independence": "shared",
+      "scope": "An ionising exposure in the encounter caused the symptoms."
+    },
+    {
+      "claim_id": "UAP-0004-C010",
+      "evidence_id": "EV-0143",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Thermal opinion and indirect Pinawa report.",
+      "independence": "unknown",
+      "scope": "An ionising exposure in the encounter caused the symptoms."
+    },
+    {
+      "claim_id": "UAP-0004-C010",
+      "evidence_id": "EV-0163",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Later field data depend on site selection.",
+      "independence": "shared",
+      "scope": "An ionising exposure in the encounter caused the symptoms."
+    },
+    {
+      "claim_id": "UAP-0004-C011",
+      "evidence_id": "EV-0151",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same route information.",
+      "independence": "shared",
+      "scope": "The July outcrop was the May encounter location."
+    },
+    {
+      "claim_id": "UAP-0004-C011",
+      "evidence_id": "EV-0152",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Search uses claimant guidance.",
+      "independence": "shared",
+      "scope": "The July outcrop was the May encounter location."
+    },
+    {
+      "claim_id": "UAP-0004-C011",
+      "evidence_id": "EV-0153",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Private recovery by claimant.",
+      "independence": "shared",
+      "scope": "The July outcrop was the May encounter location."
+    },
+    {
+      "claim_id": "UAP-0004-C011",
+      "evidence_id": "EV-0162",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later guide inherits location.",
+      "independence": "shared",
+      "scope": "The July outcrop was the May encounter location."
+    },
+    {
+      "claim_id": "UAP-0004-C011",
+      "evidence_id": "EV-0155",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Obscuring vegetation reported.",
+      "independence": "shared",
+      "scope": "The July outcrop was the May encounter location."
+    },
+    {
+      "claim_id": "UAP-0004-C012",
+      "evidence_id": "EV-0162",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Defines site on same visit.",
+      "independence": "shared",
+      "scope": "The July team detected localised contamination on rock and vegetation."
+    },
+    {
+      "claim_id": "UAP-0004-C012",
+      "evidence_id": "EV-0163",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Direct survey finding.",
+      "independence": "shared",
+      "scope": "The July team detected localised contamination on rock and vegetation."
+    },
+    {
+      "claim_id": "UAP-0004-C012",
+      "evidence_id": "EV-0166",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Conclusion of same survey.",
+      "independence": "shared",
+      "scope": "The July team detected localised contamination on rock and vegetation."
+    },
+    {
+      "claim_id": "UAP-0004-C013",
+      "evidence_id": "EV-0153",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Private recovery after interval.",
+      "independence": "shared",
+      "scope": "The 1967 material was deposited by the reported craft."
+    },
+    {
+      "claim_id": "UAP-0004-C013",
+      "evidence_id": "EV-0161",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Private handling.",
+      "independence": "shared",
+      "scope": "The 1967 material was deposited by the reported craft."
+    },
+    {
+      "claim_id": "UAP-0004-C013",
+      "evidence_id": "EV-0163",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Survey at chosen spot.",
+      "independence": "shared",
+      "scope": "The 1967 material was deposited by the reported craft."
+    },
+    {
+      "claim_id": "UAP-0004-C013",
+      "evidence_id": "EV-0167",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Tape location and transport uncertain.",
+      "independence": "unknown",
+      "scope": "The 1967 material was deposited by the reported craft."
+    },
+    {
+      "claim_id": "UAP-0004-C014",
+      "evidence_id": "EV-0158",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Equivalent activity on submissions.",
+      "independence": "shared",
+      "scope": "A single identifiable radium paint accounts for all 1967 findings."
+    },
+    {
+      "claim_id": "UAP-0004-C014",
+      "evidence_id": "EV-0164",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same comparison suggests paint in one group only.",
+      "independence": "shared",
+      "scope": "A single identifiable radium paint accounts for all 1967 findings."
+    },
+    {
+      "claim_id": "UAP-0004-C014",
+      "evidence_id": "EV-0165",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Separate UV observations within inquiry.",
+      "independence": "shared",
+      "scope": "A single identifiable radium paint accounts for all 1967 findings."
+    },
+    {
+      "claim_id": "UAP-0004-C014",
+      "evidence_id": "EV-0178",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Decimal conflict.",
+      "independence": "unknown",
+      "scope": "A single identifiable radium paint accounts for all 1967 findings."
+    },
+    {
+      "claim_id": "UAP-0004-C014",
+      "evidence_id": "EV-0179",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Possibly same police result.",
+      "independence": "shared",
+      "scope": "A single identifiable radium paint accounts for all 1967 findings."
+    },
+    {
+      "claim_id": "UAP-0004-C015",
+      "evidence_id": "EV-0171",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Metal analyses share labelled pair.",
+      "independence": "shared",
+      "scope": "Traill’s submitted fragments were silver-rich metal with embedded quartz and loose uranium-bearing grains."
+    },
+    {
+      "claim_id": "UAP-0004-C015",
+      "evidence_id": "EV-0172",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Mineral examination on same pair.",
+      "independence": "shared",
+      "scope": "Traill’s submitted fragments were silver-rich metal with embedded quartz and loose uranium-bearing grains."
+    },
+    {
+      "claim_id": "UAP-0004-C016",
+      "evidence_id": "EV-0171",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Defines metal in same samples.",
+      "independence": "shared",
+      "scope": "Traill attributed the activity of A and B exclusively to the bulk silver itself."
+    },
+    {
+      "claim_id": "UAP-0004-C016",
+      "evidence_id": "EV-0172",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Positive localisation to separable uranium minerals.",
+      "independence": "shared",
+      "scope": "Traill attributed the activity of A and B exclusively to the bulk silver itself."
+    },
+    {
+      "claim_id": "UAP-0004-C017",
+      "evidence_id": "EV-0171",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Commercial comparison and folded forms on submitted pair.",
+      "independence": "shared",
+      "scope": "A and B came from ordinary terrestrial metalworking."
+    },
+    {
+      "claim_id": "UAP-0004-C017",
+      "evidence_id": "EV-0172",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Impressed quartz and loose ore on same pair.",
+      "independence": "shared",
+      "scope": "A and B came from ordinary terrestrial metalworking."
+    },
+    {
+      "claim_id": "UAP-0004-C017",
+      "evidence_id": "EV-0173",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same analyst infers sequence.",
+      "independence": "shared",
+      "scope": "A and B came from ordinary terrestrial metalworking."
+    },
+    {
+      "claim_id": "UAP-0004-C018",
+      "evidence_id": "EV-0168",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Finder account and home display lack identifiers.",
+      "independence": "shared",
+      "scope": "The specific fragments A and B were recovered where claimed in 1968."
+    },
+    {
+      "claim_id": "UAP-0004-C018",
+      "evidence_id": "EV-0169",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same display and initial refusal.",
+      "independence": "shared",
+      "scope": "The specific fragments A and B were recovered where claimed in 1968."
+    },
+    {
+      "claim_id": "UAP-0004-C018",
+      "evidence_id": "EV-0170",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Repeated recovery account.",
+      "independence": "shared",
+      "scope": "The specific fragments A and B were recovered where claimed in 1968."
+    },
+    {
+      "claim_id": "UAP-0004-C018",
+      "evidence_id": "EV-0171",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Laboratory identity begins with labels.",
+      "independence": "unknown",
+      "scope": "The specific fragments A and B were recovered where claimed in 1968."
+    },
+    {
+      "claim_id": "UAP-0004-C019",
+      "evidence_id": "EV-0168",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later private claim.",
+      "independence": "shared",
+      "scope": "A and B came from the reported 1967 vehicle."
+    },
+    {
+      "claim_id": "UAP-0004-C019",
+      "evidence_id": "EV-0170",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Repeated story.",
+      "independence": "shared",
+      "scope": "A and B came from the reported 1967 vehicle."
+    },
+    {
+      "claim_id": "UAP-0004-C019",
+      "evidence_id": "EV-0172",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Coating cannot date deposition.",
+      "independence": "shared",
+      "scope": "A and B came from the reported 1967 vehicle."
+    },
+    {
+      "claim_id": "UAP-0004-C020",
+      "evidence_id": "EV-0174",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Opinion relies on Traill.",
+      "independence": "shared",
+      "scope": "The 1967 activity and 1968 coating have one source."
+    },
+    {
+      "claim_id": "UAP-0004-C020",
+      "evidence_id": "EV-0172",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same coating data.",
+      "independence": "shared",
+      "scope": "The 1967 activity and 1968 coating have one source."
+    },
+    {
+      "claim_id": "UAP-0004-C020",
+      "evidence_id": "EV-0164",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Separate site and home sets.",
+      "independence": "unknown",
+      "scope": "The 1967 activity and 1968 coating have one source."
+    },
+    {
+      "claim_id": "UAP-0004-C020",
+      "evidence_id": "EV-0175",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Assays of uncertain parentage.",
+      "independence": "unknown",
+      "scope": "The 1967 activity and 1968 coating have one source."
+    },
+    {
+      "claim_id": "UAP-0004-C021",
+      "evidence_id": "EV-0130",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Officer impression from a distance.",
+      "independence": "unknown",
+      "scope": "A person deliberately manufactured the evidence to deceive investigators."
+    },
+    {
+      "claim_id": "UAP-0004-C021",
+      "evidence_id": "EV-0149",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Incomplete later clinical quotation.",
+      "independence": "unknown",
+      "scope": "A person deliberately manufactured the evidence to deceive investigators."
+    },
+    {
+      "claim_id": "UAP-0004-C021",
+      "evidence_id": "EV-0150",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Counterinterpretation of clinical material.",
+      "independence": "unknown",
+      "scope": "A person deliberately manufactured the evidence to deceive investigators."
+    },
+    {
+      "claim_id": "UAP-0004-C021",
+      "evidence_id": "EV-0176",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Speculative pattern comparison.",
+      "independence": "shared",
+      "scope": "A person deliberately manufactured the evidence to deceive investigators."
+    },
+    {
+      "claim_id": "UAP-0004-C021",
+      "evidence_id": "EV-0177",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Repeated clinical references.",
+      "independence": "shared",
+      "scope": "A person deliberately manufactured the evidence to deceive investigators."
+    },
+    {
+      "claim_id": "UAP-0004-C021",
+      "evidence_id": "EV-0169",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Access restriction alone.",
+      "independence": "unknown",
+      "scope": "A person deliberately manufactured the evidence to deceive investigators."
+    },
+    {
+      "claim_id": "UAP-0004-C022",
+      "evidence_id": "EV-0135",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Witness heat account.",
+      "independence": "shared",
+      "scope": "The encounter demonstrates an unfamiliar physical mechanism."
+    },
+    {
+      "claim_id": "UAP-0004-C022",
+      "evidence_id": "EV-0145",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Garment cannot identify source.",
+      "independence": "shared",
+      "scope": "The encounter demonstrates an unfamiliar physical mechanism."
+    },
+    {
+      "claim_id": "UAP-0004-C022",
+      "evidence_id": "EV-0175",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Unlinked spectroscopy reports.",
+      "independence": "unknown",
+      "scope": "The encounter demonstrates an unfamiliar physical mechanism."
+    },
+    {
+      "claim_id": "UAP-0004-C023",
+      "evidence_id": "EV-0134",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Single observer including impression of human speech.",
+      "independence": "shared",
+      "scope": "The reported vehicles were technology of non-human manufacture."
+    },
+    {
+      "claim_id": "UAP-0004-C023",
+      "evidence_id": "EV-0171",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "No hardware mapping or distinctive construction.",
+      "independence": "unknown",
+      "scope": "The reported vehicles were technology of non-human manufacture."
+    },
+    {
+      "claim_id": "UAP-0004-C023",
+      "evidence_id": "EV-0173",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Conventional interpretation of same pair.",
+      "independence": "shared",
+      "scope": "The reported vehicles were technology of non-human manufacture."
+    },
+    {
+      "claim_id": "UAP-0004-C024",
+      "evidence_id": "EV-0132",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Reported motion lacks orbital provenance.",
+      "independence": "shared",
+      "scope": "The proposed non-human technology came from beyond Earth."
+    },
+    {
+      "claim_id": "UAP-0004-C024",
+      "evidence_id": "EV-0170",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "No verified recovery path.",
+      "independence": "unknown",
+      "scope": "The proposed non-human technology came from beyond Earth."
+    },
+    {
+      "claim_id": "UAP-0004-C024",
+      "evidence_id": "EV-0172",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Surface minerals cannot locate a vehicle.",
+      "independence": "shared",
+      "scope": "The proposed non-human technology came from beyond Earth."
+    }
+  ],
+  "dependencies": [
+    {
+      "claim_id": "UAP-0004-C007",
+      "requires": "UAP-0004-C004",
+      "reason": "Requires the reported marks."
+    },
+    {
+      "claim_id": "UAP-0004-C007",
+      "requires": "UAP-0004-C005",
+      "reason": "Requires a damaged garment."
+    },
+    {
+      "claim_id": "UAP-0004-C009",
+      "requires": "UAP-0004-C002",
+      "reason": "Claim specifically concerns the reported vehicles."
+    },
+    {
+      "claim_id": "UAP-0004-C009",
+      "requires": "UAP-0004-C004",
+      "reason": "Requires injury."
+    },
+    {
+      "claim_id": "UAP-0004-C009",
+      "requires": "UAP-0004-C005",
+      "reason": "Requires clothing damage."
+    },
+    {
+      "claim_id": "UAP-0004-C013",
+      "requires": "UAP-0004-C002",
+      "reason": "Requires the proposed vehicle."
+    },
+    {
+      "claim_id": "UAP-0004-C013",
+      "requires": "UAP-0004-C011",
+      "reason": "This claim concerns deposition at the encounter site."
+    },
+    {
+      "claim_id": "UAP-0004-C013",
+      "requires": "UAP-0004-C012",
+      "reason": "Requires detected material."
+    },
+    {
+      "claim_id": "UAP-0004-C017",
+      "requires": "UAP-0004-C015",
+      "reason": "Attribution concerns the analysed pair."
+    },
+    {
+      "claim_id": "UAP-0004-C019",
+      "requires": "UAP-0004-C002",
+      "reason": "Requires the claimed encounter."
+    },
+    {
+      "claim_id": "UAP-0004-C019",
+      "requires": "UAP-0004-C018",
+      "reason": "This account relies on the reported recovery."
+    },
+    {
+      "claim_id": "UAP-0004-C023",
+      "requires": "UAP-0004-C002",
+      "reason": "Concerns the reported vehicles."
+    },
+    {
+      "claim_id": "UAP-0004-C024",
+      "requires": "UAP-0004-C023",
+      "reason": "Claim concerns the proposed non-human technology."
+    }
+  ]
+}

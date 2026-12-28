@@ -1,0 +1,36 @@
+# Explanations tested against the same record
+
+[Predictions](README.md#intake-frozen-before-this-review) · [L1 with L2 supplement](01_CHRONOLOGY.md) · [Numerical checks](06_TECHNICAL_ANALYSIS.md)
+
+The intake fixed the broad predictions. Specific mechanisms below are exploratory, including the proposed chemical marker from earlier work. Numbers identify EV entries. A missing opportunity to test a prediction carries no adverse weight.
+
+| Family | Prediction and fit | Difficulty or extra assumption | What could change the finding |
+|---|---|---|---|
+| H1 · Fungal front | Localized water resistance, organics and fungal structures (10–17, 32–35). Comparable processes affect solubility and coincide with oxalate (39–42). | Delayed growth report (29), reportedly static outline (37), weaker resistance near later growth (14). White masses may differ. No account of the aerial display. | A dated before-image and mapped early material with a biological gradient would strengthen it. A witnessed new deposit on previously uniform ground would challenge pre-existence. |
+| H2 · Agricultural input or marker | An applied organic coating could separate surface from bulk measurements and change wetting (32–36). A fluorescent tracer could respond to excitation (24). | Requires an appropriate substance, local access and annular delivery. A wetting agent might increase infiltration. A deposited film would have to demonstrate the reverse at relevant loading. Neither ambient emission nor the display follows. | Recover period formulation, local route and specific matching impurities in traceable soil. |
+| H3 · Experimental device | A trial dispensing apparatus could leave directionality, a distinctive residue and contemporaneous operational paperwork (1, 27). | No identified platform, task or programme. Secrecy adds no explanatory measurement. | Establish a dated operation, route, load and match to an independently sourced formulation. |
+| H4 · Processing | Moisture, storage, selection, substrate or fines could alter yields, apparent carbon, spectra and meter readings (12, 18, 21–25, 31–35). | Later handling alone cannot explain the earlier runoff (10–11). | Compare blind splits across methods and workbooks with blanks and recovery checks. |
+| H5 · Perception | Contrast of pale material against dark mud could affect apparent brightness. Distance uncertainty changes apparent scale (1–9, 27, 45). | Requires sufficient illumination. The second evening report still matters. Does not explain wetting or identify the light. | Recover original exposure data, calibrated illumination and early independent accounts. |
+| H6 · Staging | Intentional application or altered image would predict purposeful marks, records of preparation or detectable image intervention. | Revised wording (44) cannot establish intentional conduct. No attributed act. | Require authenticated evidence of both intervention and intent. |
+| H7 · Separate phenomena | A light prompts inspection of an existing patch. Ground change need not occur during sighting (1–6, 10–11). | Pays a coincidence cost for location and perceived size. No frequency baseline or explanation of close form and sound. | Pre-event record showing the same interrupted band, or a continuous record of new formation. |
+| H8 · Unknown coupled process | Reproducible joint dark emission and repellency at ambient conditions outside matched comparisons (20–25, 32–36). | No paired demonstration, resolved energy source or validated baseline. An unidentified fraction is insufficient. | Independent reproduction with a defined departure and exclusion of preparation effects. |
+| H9 · Non-human apparatus | Strongest version deposits a luminous film on soil and adjacent trees (1–2, 27). Surface effects and apparent scale can be accommodated. | Needs new formation, common agent, engineering and a separate origin indicator. No observed transfer. A human dispenser could share the footprint. | Authenticate simultaneous deposition, a matching engineered source and independent provenance discriminating origin. |
+
+The best conventional research lead combines H1, H5 and H7, with possible H4 effects in later tests. It has an analogue for the ground properties and leaves the close display unresolved. The strongest rival is a common deposition event of unknown origin. It takes location and two evenings of perceived glow seriously, but requires an unmeasured transition. Neither merits a causal identification.
+
+## Historical availability
+
+| Candidate | Existence by 1971 | Local distribution | Site access | Fit under relevant conditions | Incident link |
+|---|---|---|---|---|---|
+| Fungal water repellency | Earlier observations reviewed by DeBano (40) | Kansas extension recognizes mechanism later (39). No species map for 1971. | Fungal structures reported in case soil (16), timing contested (17, 29) | Analogues for wetting, oxalate and organic changes (41–42), different sites. Bare farm lot differs from turf. | No pre-event sample or spatial growth series. |
+| Ordinary soil amendment | Commercial fertilizer use documented in 1969 (43) | Ottawa County reports both liquid and dry forms (43) | Farm setting gives opportunity only | Salts could change composition. No demonstration reproduces all properties. | No farm receipt, application pattern or residue fingerprint. |
+| Specialized marker in film | Repellency applications predate incident (40). Exact combined product unverified. | No matched distribution record. County fertilizer is a different category. | No supplier, purchase or trial established. | Later substitute treatment (36) addresses wetting only. CL, fluorescence and adhesion impose separate requirements. | Earlier project conjecture only. |
+| Experimental dispenser | No specific 1971 candidate identified. | No local trial established. | No flight or operating record in scope. | Conditional geometry only (27). | No distinctive component or independently dated deployment. |
+
+## Missing predictions and the L2 check
+
+An encounter discharge should place material on exposed soil and nearby surfaces at onset. Bright emission could be short-lived. Persistence would depend on weather and chemical stability. There was no controlled observation across formation or timely, paired tree and soil analysis in this record. Years-late dark tests can be blank under both prior emission and no emission. The 200 °C run concerns another condition. The officer's monitor lacks a usable detection threshold. These are gaps, with no adverse null entered.
+
+A growing front might change position over seasons. No aligned perimeter surveys with resolution limits establish stasis or movement. A human trial might leave procurement, training, logistics, route and cleanup records in 1971. No named operation or comprehensive archive coverage makes their absence diagnostic. A single alleged event entails no specified fleet, industrial discontinuity or adversary response.
+
+EV-0050 adds a later symptom. H1 and H2 would each need a persistent contact mechanism. H3, H8 and H9 would need a residue with a longer relevant lifetime than any brief glow. H4 alone concerns measurements. H5–7 allow different exposures and reporting histories. None predicts this particular duration from measured ingredients. EV-0051 repeats custody testimony and changes no comparison.

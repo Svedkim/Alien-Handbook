@@ -1,0 +1,1232 @@
+{
+  "case_id": "UAP-0005",
+  "protocol": "1.0",
+  "cutoff": "2026-12-26",
+  "claims": [
+    {
+      "id": "UAP-0005-C001",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "Zamora reported an apparent encounter that afternoon.",
+      "rationale": "Byrnes heard the dispatcher relay it around 1745–1750. The detailed account followed overnight.",
+      "gap": "No exact call times.",
+      "reopen": "Dispatch recording or log.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C002",
+      "kind": "record",
+      "disposition": "contradicted",
+      "proposition": "The overnight account identifies a balloon on the first call.",
+      "rationale": "It puts a possible accident first and a visual comparison later.",
+      "gap": "Actual words over air unverified.",
+      "reopen": "Earlier authenticated statement or tape.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C003",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "One object descended, landed and flew away.",
+      "rationale": "A body and departure are reported. A hill and interrupted viewing break continuity.",
+      "gap": "Contact and path unmeasured.",
+      "reopen": "Synchronized views spanning descent through departure.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C004",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The two reported figures emerged from that object.",
+      "rationale": "AP reports emergence. The detailed first view already includes figures.",
+      "gap": "No exit observed in the detailed sequence.",
+      "reopen": "Independent timed images of exit.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C005",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "Another independent observer saw the same departure.",
+      "rationale": "The visitor story pairs aircraft and police car. The relay confirms a report only.",
+      "gap": "Visitor and flash callers untraced.",
+      "reopen": "Original caller slips with timed bearings and positions.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C006",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "The object averaged approximately 120 mph during departure.",
+      "rationale": "A ratio of estimates reproduces the number.",
+      "gap": "Range and duration are unmeasured and endpoint accounts differ.",
+      "reopen": "Track with range and common clock.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C007",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "Four principal depressions were present at the indicated site.",
+      "rationale": "Agent saw displaced earth and four impressions. Other site accounts agree on the main group.",
+      "gap": "Dimensions and possible extra marks vary.",
+      "reopen": "Earliest scaled sequence with site key.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C008",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "There was localised charring at the site.",
+      "rationale": "Byrnes described three inner patches and one outer, with nearby vegetation spared.",
+      "gap": "Exact footprint uncertain.",
+      "reopen": "Mapped first photographs.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C009",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The burns were made during the reported departure.",
+      "rationale": "Smoke appearance and some heat reports merit weight. A cold portion is compatible with heat elsewhere.",
+      "gap": "No ignition time or heat map.",
+      "reopen": "Timed images of ignition and formation.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C010",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "The six recorded lengths support nearly perpendicular diagonals in a planar reconstruction.",
+      "rationale": "Either baseline gives an acute angle near 89.6 degrees. Small changes permit exactly 90.",
+      "gap": "Unknown endpoints and slope preclude a field precision claim.",
+      "reopen": "Raw coordinates with point definitions and elevations.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C011",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "One vehicle made all four marks as it landed.",
+      "rationale": "Grouping and possible supports fit. The four-prong account was recorded after site inspection.",
+      "gap": "No dated contact, diagnostic hardware or load estimate.",
+      "reopen": "Earlier geometry prediction and timed contact record.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C012",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "FTD recorded soil submission and a spectrographic comparison.",
+      "rationale": "The May memorandum describes handlers and a reported result.",
+      "gap": "No complete analytical file.",
+      "reopen": "Accession ledger and signed report.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C013",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "A distinctive propulsion residue from this event was recovered.",
+      "rationale": "Soil summary reports no distinctive difference. Metal leads have uncertain identity.",
+      "gap": "Sensitivity, sample mapping and event connection missing.",
+      "reopen": "Mapped splits with matched blanks, spectra and control sites.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C014",
+      "kind": "physical",
+      "disposition": "contradicted",
+      "proposition": "Bell LLRV-1 made a powered flight at Socorro on April 24.",
+      "rationale": "NASA dates its first flight to October 30 in California.",
+      "gap": "Finding limited to this airframe and mode.",
+      "reopen": "Authenticated earlier flight record.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C015",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "The reproduced range schedule lists Surveyor helicopter work that morning.",
+      "rationale": "The April 24 AB row reads 0745–1145.",
+      "gap": "Clock basis and execution unverified.",
+      "reopen": "Original daily sheet and amendments.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C016",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "That Surveyor activity caused the evening report.",
+      "rationale": "Air carriage possible. Scheduled hours and described leg count fit poorly.",
+      "gap": "Actual flight, configuration and route unverified.",
+      "reopen": "Execution logs with crew and route match.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C017",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "A helicopter or balloon accounts for the encounter.",
+      "rationale": "Lift and dust fit a helicopter. Flame and quiet travel can fit a burner balloon. Each leaves important conflicts.",
+      "gap": "No timed match, wind profile or specific vehicle.",
+      "reopen": "Correlated operational records and distinctive equipment match.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C018",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "A reproduced letter carries a handwritten student prank allegation.",
+      "rationale": "The dated Pauling letter bears the assertion.",
+      "gap": "Date and authorship of annotation unconfirmed.",
+      "reopen": "Archive original with correspondence history.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C019",
+      "kind": "intent",
+      "disposition": "insufficient",
+      "proposition": "A student group deliberately staged this event.",
+      "rationale": "The note and subsequent stories warrant investigation. No verified execution detail connects an actor to the scene.",
+      "gap": "Access, preparation, means and intent unverified.",
+      "reopen": "Authenticated pre-event plan corroborated by independent execution evidence.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C020",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "One cause connects the reported object, impressions and burning.",
+      "rationale": "Their reported proximity is the best link. The search location came from the witness.",
+      "gap": "No independent formation clock or common signature.",
+      "reopen": "Timed co-formation or a distinctive physical match.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C021",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "The encounter exhibited propulsion beyond known physics.",
+      "rationale": "No calibrated motion or power measurement establishes a departure from ordinary baselines.",
+      "gap": "No track with simultaneous sound and energy data.",
+      "reopen": "Independent calibrated measurement testing a specific physical prediction.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C022",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "A non-human manufactured vehicle operated at Socorro.",
+      "rationale": "A marked body and possible supports are compatible with manufacture. Agency and origin have no discriminating T2 evidence.",
+      "gap": "No secured device, independently verified operation or provenance.",
+      "reopen": "Event-linked hardware and independent functional and provenance tests.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C023",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "The reported vehicle came from beyond Earth.",
+      "rationale": "Even a manufactured vehicle would require separate evidence of its source.",
+      "gap": "No measured inbound trajectory or diagnostic chain of origin.",
+      "reopen": "Independently verified extrasolar or other off-Earth provenance tied to the vehicle.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0005-C024",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A physical vehicle departed from the indicated area.",
+      "rationale": "Reported rise, dust and movement favour a real stimulus. Its identity as a departing vehicle remains unverified.",
+      "gap": "One interrupted perspective without measured motion.",
+      "reopen": "Synchronized independent views or confirmed vehicle movements.",
+      "assessed_on": "2026-12-26"
+    }
+  ],
+  "assessments": [
+    {
+      "claim_id": "UAP-0005-C001",
+      "evidence_id": "EV-0186",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Agent directly heard the relay.",
+      "independence": "independent",
+      "scope": "Zamora reported an apparent encounter that afternoon."
+    },
+    {
+      "claim_id": "UAP-0005-C001",
+      "evidence_id": "EV-0182",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same caller reports initial traffic.",
+      "independence": "shared",
+      "scope": "Zamora reported an apparent encounter that afternoon."
+    },
+    {
+      "claim_id": "UAP-0005-C001",
+      "evidence_id": "EV-0184",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same caller reports later traffic.",
+      "independence": "shared",
+      "scope": "Zamora reported an apparent encounter that afternoon."
+    },
+    {
+      "claim_id": "UAP-0005-C002",
+      "evidence_id": "EV-0182",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Explicit accident call in same account.",
+      "independence": "shared",
+      "scope": "The overnight account identifies a balloon on the first call."
+    },
+    {
+      "claim_id": "UAP-0005-C002",
+      "evidence_id": "EV-0184",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Later comparison in same account.",
+      "independence": "shared",
+      "scope": "The overnight account identifies a balloon on the first call."
+    },
+    {
+      "claim_id": "UAP-0005-C002",
+      "evidence_id": "EV-0195",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same speaker with code discrepancy.",
+      "independence": "shared",
+      "scope": "The overnight account identifies a balloon on the first call."
+    },
+    {
+      "claim_id": "UAP-0005-C003",
+      "evidence_id": "EV-0180",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Hill hid the base.",
+      "independence": "shared",
+      "scope": "One object descended, landed and flew away."
+    },
+    {
+      "claim_id": "UAP-0005-C003",
+      "evidence_id": "EV-0181",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same observer saw possible legs.",
+      "independence": "shared",
+      "scope": "One object descended, landed and flew away."
+    },
+    {
+      "claim_id": "UAP-0005-C003",
+      "evidence_id": "EV-0183",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same observer describes rise.",
+      "independence": "shared",
+      "scope": "One object descended, landed and flew away."
+    },
+    {
+      "claim_id": "UAP-0005-C003",
+      "evidence_id": "EV-0184",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same observer describes recession.",
+      "independence": "shared",
+      "scope": "One object descended, landed and flew away."
+    },
+    {
+      "claim_id": "UAP-0005-C003",
+      "evidence_id": "EV-0195",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Narrative reuses observer.",
+      "independence": "shared",
+      "scope": "One object descended, landed and flew away."
+    },
+    {
+      "claim_id": "UAP-0005-C003",
+      "evidence_id": "EV-0203",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Opening asserts landing via same speaker.",
+      "independence": "shared",
+      "scope": "One object descended, landed and flew away."
+    },
+    {
+      "claim_id": "UAP-0005-C004",
+      "evidence_id": "EV-0181",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "One short glance.",
+      "independence": "shared",
+      "scope": "The two reported figures emerged from that object."
+    },
+    {
+      "claim_id": "UAP-0005-C004",
+      "evidence_id": "EV-0203",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "AP opening attributes exit to the same observer beyond the detailed sequence.",
+      "independence": "shared",
+      "scope": "The two reported figures emerged from that object."
+    },
+    {
+      "claim_id": "UAP-0005-C004",
+      "evidence_id": "EV-0200",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Reconstruction follows witness.",
+      "independence": "shared",
+      "scope": "The two reported figures emerged from that object."
+    },
+    {
+      "claim_id": "UAP-0005-C005",
+      "evidence_id": "EV-0186",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Agent heard relay from reporting chain.",
+      "independence": "shared",
+      "scope": "Another independent observer saw the same departure."
+    },
+    {
+      "claim_id": "UAP-0005-C005",
+      "evidence_id": "EV-0191",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Untraced flash callers.",
+      "independence": "unknown",
+      "scope": "Another independent observer saw the same departure."
+    },
+    {
+      "claim_id": "UAP-0005-C005",
+      "evidence_id": "EV-0196",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Responder arrived later.",
+      "independence": "shared",
+      "scope": "Another independent observer saw the same departure."
+    },
+    {
+      "claim_id": "UAP-0005-C005",
+      "evidence_id": "EV-0202",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Press shares intermediary.",
+      "independence": "shared",
+      "scope": "Another independent observer saw the same departure."
+    },
+    {
+      "claim_id": "UAP-0005-C005",
+      "evidence_id": "EV-0205",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Same intermediary cannot supply a verified view.",
+      "independence": "shared",
+      "scope": "Another independent observer saw the same departure."
+    },
+    {
+      "claim_id": "UAP-0005-C005",
+      "evidence_id": "EV-0207",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later timing question about same visitor.",
+      "independence": "shared",
+      "scope": "Another independent observer saw the same departure."
+    },
+    {
+      "claim_id": "UAP-0005-C006",
+      "evidence_id": "EV-0184",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Witness guesses a different interval.",
+      "independence": "shared",
+      "scope": "The object averaged approximately 120 mph during departure."
+    },
+    {
+      "claim_id": "UAP-0005-C006",
+      "evidence_id": "EV-0195",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same speaker via summary.",
+      "independence": "shared",
+      "scope": "The object averaged approximately 120 mph during departure."
+    },
+    {
+      "claim_id": "UAP-0005-C006",
+      "evidence_id": "EV-0200",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same guided reconstruction.",
+      "independence": "shared",
+      "scope": "The object averaged approximately 120 mph during departure."
+    },
+    {
+      "claim_id": "UAP-0005-C006",
+      "evidence_id": "EV-0208",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Retelling inherits assumptions.",
+      "independence": "shared",
+      "scope": "The object averaged approximately 120 mph during departure."
+    },
+    {
+      "claim_id": "UAP-0005-C007",
+      "evidence_id": "EV-0187",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Agent saw common scene.",
+      "independence": "shared",
+      "scope": "Four principal depressions were present at the indicated site."
+    },
+    {
+      "claim_id": "UAP-0005-C007",
+      "evidence_id": "EV-0188",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Same visit.",
+      "independence": "shared",
+      "scope": "Four principal depressions were present at the indicated site."
+    },
+    {
+      "claim_id": "UAP-0005-C007",
+      "evidence_id": "EV-0196",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Different observer at same site.",
+      "independence": "shared",
+      "scope": "Four principal depressions were present at the indicated site."
+    },
+    {
+      "claim_id": "UAP-0005-C007",
+      "evidence_id": "EV-0204",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Other inspection times and possible partial mark.",
+      "independence": "shared",
+      "scope": "Four principal depressions were present at the indicated site."
+    },
+    {
+      "claim_id": "UAP-0005-C007",
+      "evidence_id": "EV-0211",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later marked scene.",
+      "independence": "shared",
+      "scope": "Four principal depressions were present at the indicated site."
+    },
+    {
+      "claim_id": "UAP-0005-C008",
+      "evidence_id": "EV-0187",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Agent saw common site.",
+      "independence": "shared",
+      "scope": "There was localised charring at the site."
+    },
+    {
+      "claim_id": "UAP-0005-C008",
+      "evidence_id": "EV-0190",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Sketch overlaps same ground.",
+      "independence": "shared",
+      "scope": "There was localised charring at the site."
+    },
+    {
+      "claim_id": "UAP-0005-C008",
+      "evidence_id": "EV-0198",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Officer describes char at same location.",
+      "independence": "shared",
+      "scope": "There was localised charring at the site."
+    },
+    {
+      "claim_id": "UAP-0005-C008",
+      "evidence_id": "EV-0185",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Witness reports brush.",
+      "independence": "shared",
+      "scope": "There was localised charring at the site."
+    },
+    {
+      "claim_id": "UAP-0005-C009",
+      "evidence_id": "EV-0185",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Witness saw brush after return.",
+      "independence": "shared",
+      "scope": "The burns were made during the reported departure."
+    },
+    {
+      "claim_id": "UAP-0005-C009",
+      "evidence_id": "EV-0196",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Officer described apparent smoke.",
+      "independence": "shared",
+      "scope": "The burns were made during the reported departure."
+    },
+    {
+      "claim_id": "UAP-0005-C009",
+      "evidence_id": "EV-0198",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same officer found cold portion.",
+      "independence": "shared",
+      "scope": "The burns were made during the reported departure."
+    },
+    {
+      "claim_id": "UAP-0005-C009",
+      "evidence_id": "EV-0204",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Accounts concern different parts of same site.",
+      "independence": "shared",
+      "scope": "The burns were made during the reported departure."
+    },
+    {
+      "claim_id": "UAP-0005-C009",
+      "evidence_id": "EV-0207",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Later interview of same officer.",
+      "independence": "shared",
+      "scope": "The burns were made during the reported departure."
+    },
+    {
+      "claim_id": "UAP-0005-C010",
+      "evidence_id": "EV-0189",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Primary calculation input of uncertain survey lineage.",
+      "independence": "unknown",
+      "scope": "The six recorded lengths support nearly perpendicular diagonals in a planar reconstruction."
+    },
+    {
+      "claim_id": "UAP-0005-C010",
+      "evidence_id": "EV-0197",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Redrawing inherits layout.",
+      "independence": "shared",
+      "scope": "The six recorded lengths support nearly perpendicular diagonals in a planar reconstruction."
+    },
+    {
+      "claim_id": "UAP-0005-C010",
+      "evidence_id": "EV-0206",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later geometric interpretation.",
+      "independence": "shared",
+      "scope": "The six recorded lengths support nearly perpendicular diagonals in a planar reconstruction."
+    },
+    {
+      "claim_id": "UAP-0005-C010",
+      "evidence_id": "EV-0211",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Redrawing shares dimensions.",
+      "independence": "shared",
+      "scope": "The six recorded lengths support nearly perpendicular diagonals in a planar reconstruction."
+    },
+    {
+      "claim_id": "UAP-0005-C011",
+      "evidence_id": "EV-0181",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same witness glimpsed possible supports.",
+      "independence": "shared",
+      "scope": "One vehicle made all four marks as it landed."
+    },
+    {
+      "claim_id": "UAP-0005-C011",
+      "evidence_id": "EV-0185",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same witness aware of marks.",
+      "independence": "shared",
+      "scope": "One vehicle made all four marks as it landed."
+    },
+    {
+      "claim_id": "UAP-0005-C011",
+      "evidence_id": "EV-0187",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Common site grouping.",
+      "independence": "shared",
+      "scope": "One vehicle made all four marks as it landed."
+    },
+    {
+      "claim_id": "UAP-0005-C011",
+      "evidence_id": "EV-0189",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Shared geometry alone cannot identify maker.",
+      "independence": "shared",
+      "scope": "One vehicle made all four marks as it landed."
+    },
+    {
+      "claim_id": "UAP-0005-C011",
+      "evidence_id": "EV-0200",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later account exposed to site.",
+      "independence": "shared",
+      "scope": "One vehicle made all four marks as it landed."
+    },
+    {
+      "claim_id": "UAP-0005-C011",
+      "evidence_id": "EV-0199",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Prior visitors compromised pristine scene evidence.",
+      "independence": "shared",
+      "scope": "One vehicle made all four marks as it landed."
+    },
+    {
+      "claim_id": "UAP-0005-C011",
+      "evidence_id": "EV-0201",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Visited ground.",
+      "independence": "shared",
+      "scope": "One vehicle made all four marks as it landed."
+    },
+    {
+      "claim_id": "UAP-0005-C011",
+      "evidence_id": "EV-0204",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Variable dimensions and count.",
+      "independence": "shared",
+      "scope": "One vehicle made all four marks as it landed."
+    },
+    {
+      "claim_id": "UAP-0005-C012",
+      "evidence_id": "EV-0192",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Administrative record of transfer.",
+      "independence": "shared",
+      "scope": "FTD recorded soil submission and a spectrographic comparison."
+    },
+    {
+      "claim_id": "UAP-0005-C012",
+      "evidence_id": "EV-0193",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Result relayed in same file.",
+      "independence": "shared",
+      "scope": "FTD recorded soil submission and a spectrographic comparison."
+    },
+    {
+      "claim_id": "UAP-0005-C012",
+      "evidence_id": "EV-0208",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same investigation summarized.",
+      "independence": "shared",
+      "scope": "FTD recorded soil submission and a spectrographic comparison."
+    },
+    {
+      "claim_id": "UAP-0005-C013",
+      "evidence_id": "EV-0192",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Incomplete specimen key.",
+      "independence": "shared",
+      "scope": "A distinctive propulsion residue from this event was recovered."
+    },
+    {
+      "claim_id": "UAP-0005-C013",
+      "evidence_id": "EV-0193",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same submitted soil without thresholds.",
+      "independence": "shared",
+      "scope": "A distinctive propulsion residue from this event was recovered."
+    },
+    {
+      "claim_id": "UAP-0005-C013",
+      "evidence_id": "EV-0204",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Scrapings uncertain.",
+      "independence": "unknown",
+      "scope": "A distinctive propulsion residue from this event was recovered."
+    },
+    {
+      "claim_id": "UAP-0005-C013",
+      "evidence_id": "EV-0208",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Overlapping investigation.",
+      "independence": "shared",
+      "scope": "A distinctive propulsion residue from this event was recovered."
+    },
+    {
+      "claim_id": "UAP-0005-C013",
+      "evidence_id": "EV-0210",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Metal lead unverified.",
+      "independence": "unknown",
+      "scope": "A distinctive propulsion residue from this event was recovered."
+    },
+    {
+      "claim_id": "UAP-0005-C014",
+      "evidence_id": "EV-0212",
+      "basis": "T1b",
+      "effect": "T-1",
+      "reason": "Programme chronology independently dates first flight.",
+      "independence": "independent",
+      "scope": "Bell LLRV-1 made a powered flight at Socorro on April 24."
+    },
+    {
+      "claim_id": "UAP-0005-C014",
+      "evidence_id": "EV-0194",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Contemporary inquiry consistent with Edwards location.",
+      "independence": "unknown",
+      "scope": "Bell LLRV-1 made a powered flight at Socorro on April 24."
+    },
+    {
+      "claim_id": "UAP-0005-C015",
+      "evidence_id": "EV-0218",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Direct reading of reproduced schedule.",
+      "independence": "unknown",
+      "scope": "The reproduced range schedule lists Surveyor helicopter work that morning."
+    },
+    {
+      "claim_id": "UAP-0005-C015",
+      "evidence_id": "EV-0213",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later discussion shares programme.",
+      "independence": "shared",
+      "scope": "The reproduced range schedule lists Surveyor helicopter work that morning."
+    },
+    {
+      "claim_id": "UAP-0005-C016",
+      "evidence_id": "EV-0218",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Schedule cannot establish execution.",
+      "independence": "shared",
+      "scope": "That Surveyor activity caused the evening report."
+    },
+    {
+      "claim_id": "UAP-0005-C016",
+      "evidence_id": "EV-0213",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Carrier and configuration discussion.",
+      "independence": "shared",
+      "scope": "That Surveyor activity caused the evening report."
+    },
+    {
+      "claim_id": "UAP-0005-C016",
+      "evidence_id": "EV-0194",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Range helicopter inquiry without logs.",
+      "independence": "unknown",
+      "scope": "That Surveyor activity caused the evening report."
+    },
+    {
+      "claim_id": "UAP-0005-C016",
+      "evidence_id": "EV-0186",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Independent late afternoon relay anchors report.",
+      "independence": "independent",
+      "scope": "That Surveyor activity caused the evening report."
+    },
+    {
+      "claim_id": "UAP-0005-C017",
+      "evidence_id": "EV-0183",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same witness reports dust and sound.",
+      "independence": "shared",
+      "scope": "A helicopter or balloon accounts for the encounter."
+    },
+    {
+      "claim_id": "UAP-0005-C017",
+      "evidence_id": "EV-0184",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same witness compares appearance.",
+      "independence": "shared",
+      "scope": "A helicopter or balloon accounts for the encounter."
+    },
+    {
+      "claim_id": "UAP-0005-C017",
+      "evidence_id": "EV-0201",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Witness path and wind uncertain.",
+      "independence": "shared",
+      "scope": "A helicopter or balloon accounts for the encounter."
+    },
+    {
+      "claim_id": "UAP-0005-C017",
+      "evidence_id": "EV-0205",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Unidentified visitor.",
+      "independence": "unknown",
+      "scope": "A helicopter or balloon accounts for the encounter."
+    },
+    {
+      "claim_id": "UAP-0005-C017",
+      "evidence_id": "EV-0195",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same reporter describes a sound unlike a helicopter.",
+      "independence": "shared",
+      "scope": "A helicopter or balloon accounts for the encounter."
+    },
+    {
+      "claim_id": "UAP-0005-C017",
+      "evidence_id": "EV-0217",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "General capability with unverified source chain.",
+      "independence": "unknown",
+      "scope": "A helicopter or balloon accounts for the encounter."
+    },
+    {
+      "claim_id": "UAP-0005-C017",
+      "evidence_id": "EV-0194",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Civilian coverage incomplete.",
+      "independence": "unknown",
+      "scope": "A helicopter or balloon accounts for the encounter."
+    },
+    {
+      "claim_id": "UAP-0005-C017",
+      "evidence_id": "EV-0209",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Overlapping operational checks.",
+      "independence": "shared",
+      "scope": "A helicopter or balloon accounts for the encounter."
+    },
+    {
+      "claim_id": "UAP-0005-C018",
+      "evidence_id": "EV-0219",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Visible text on reproduced document.",
+      "independence": "unknown",
+      "scope": "A reproduced letter carries a handwritten student prank allegation."
+    },
+    {
+      "claim_id": "UAP-0005-C018",
+      "evidence_id": "EV-0215",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later account derives from scan.",
+      "independence": "shared",
+      "scope": "A reproduced letter carries a handwritten student prank allegation."
+    },
+    {
+      "claim_id": "UAP-0005-C019",
+      "evidence_id": "EV-0219",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Allegation lacks verified participant.",
+      "independence": "shared",
+      "scope": "A student group deliberately staged this event."
+    },
+    {
+      "claim_id": "UAP-0005-C019",
+      "evidence_id": "EV-0214",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Possible shared tradition.",
+      "independence": "shared",
+      "scope": "A student group deliberately staged this event."
+    },
+    {
+      "claim_id": "UAP-0005-C019",
+      "evidence_id": "EV-0216",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Possible common story and timing tension.",
+      "independence": "shared",
+      "scope": "A student group deliberately staged this event."
+    },
+    {
+      "claim_id": "UAP-0005-C019",
+      "evidence_id": "EV-0215",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Same correspondence retold.",
+      "independence": "shared",
+      "scope": "A student group deliberately staged this event."
+    },
+    {
+      "claim_id": "UAP-0005-C019",
+      "evidence_id": "EV-0217",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "General feasibility alone.",
+      "independence": "unknown",
+      "scope": "A student group deliberately staged this event."
+    },
+    {
+      "claim_id": "UAP-0005-C020",
+      "evidence_id": "EV-0185",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Witness directs scene attention.",
+      "independence": "shared",
+      "scope": "One cause connects the reported object, impressions and burning."
+    },
+    {
+      "claim_id": "UAP-0005-C020",
+      "evidence_id": "EV-0187",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Independent eyes on witness-selected site.",
+      "independence": "shared",
+      "scope": "One cause connects the reported object, impressions and burning."
+    },
+    {
+      "claim_id": "UAP-0005-C020",
+      "evidence_id": "EV-0190",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Shared spatial layout.",
+      "independence": "shared",
+      "scope": "One cause connects the reported object, impressions and burning."
+    },
+    {
+      "claim_id": "UAP-0005-C020",
+      "evidence_id": "EV-0196",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same scene described as fresh.",
+      "independence": "shared",
+      "scope": "One cause connects the reported object, impressions and burning."
+    },
+    {
+      "claim_id": "UAP-0005-C020",
+      "evidence_id": "EV-0193",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Soil result lacks diagnostic link.",
+      "independence": "shared",
+      "scope": "One cause connects the reported object, impressions and burning."
+    },
+    {
+      "claim_id": "UAP-0005-C021",
+      "evidence_id": "EV-0183",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Interrupted witness view.",
+      "independence": "shared",
+      "scope": "The encounter exhibited propulsion beyond known physics."
+    },
+    {
+      "claim_id": "UAP-0005-C021",
+      "evidence_id": "EV-0184",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same observer hears sound cease.",
+      "independence": "shared",
+      "scope": "The encounter exhibited propulsion beyond known physics."
+    },
+    {
+      "claim_id": "UAP-0005-C021",
+      "evidence_id": "EV-0208",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Inherited speed estimate.",
+      "independence": "shared",
+      "scope": "The encounter exhibited propulsion beyond known physics."
+    },
+    {
+      "claim_id": "UAP-0005-C021",
+      "evidence_id": "EV-0209",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Inadequate radar coverage.",
+      "independence": "unknown",
+      "scope": "The encounter exhibited propulsion beyond known physics."
+    },
+    {
+      "claim_id": "UAP-0005-C022",
+      "evidence_id": "EV-0181",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Single speaker describes figures.",
+      "independence": "shared",
+      "scope": "A non-human manufactured vehicle operated at Socorro."
+    },
+    {
+      "claim_id": "UAP-0005-C022",
+      "evidence_id": "EV-0183",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same speaker describes design.",
+      "independence": "shared",
+      "scope": "A non-human manufactured vehicle operated at Socorro."
+    },
+    {
+      "claim_id": "UAP-0005-C022",
+      "evidence_id": "EV-0189",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Geometry of associated ground alone.",
+      "independence": "shared",
+      "scope": "A non-human manufactured vehicle operated at Socorro."
+    },
+    {
+      "claim_id": "UAP-0005-C022",
+      "evidence_id": "EV-0193",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Limited assay at selected site.",
+      "independence": "shared",
+      "scope": "A non-human manufactured vehicle operated at Socorro."
+    },
+    {
+      "claim_id": "UAP-0005-C022",
+      "evidence_id": "EV-0210",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Unverified material lead.",
+      "independence": "unknown",
+      "scope": "A non-human manufactured vehicle operated at Socorro."
+    },
+    {
+      "claim_id": "UAP-0005-C023",
+      "evidence_id": "EV-0180",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Witness saw a partly occluded flame.",
+      "independence": "shared",
+      "scope": "The reported vehicle came from beyond Earth."
+    },
+    {
+      "claim_id": "UAP-0005-C023",
+      "evidence_id": "EV-0184",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Local sight line from same observer.",
+      "independence": "shared",
+      "scope": "The reported vehicle came from beyond Earth."
+    },
+    {
+      "claim_id": "UAP-0005-C023",
+      "evidence_id": "EV-0210",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Unverified metal account.",
+      "independence": "unknown",
+      "scope": "The reported vehicle came from beyond Earth."
+    },
+    {
+      "claim_id": "UAP-0005-C024",
+      "evidence_id": "EV-0183",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Witness reports movement and dust.",
+      "independence": "shared",
+      "scope": "A physical vehicle departed from the indicated area."
+    },
+    {
+      "claim_id": "UAP-0005-C024",
+      "evidence_id": "EV-0184",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same observer describes recession.",
+      "independence": "shared",
+      "scope": "A physical vehicle departed from the indicated area."
+    },
+    {
+      "claim_id": "UAP-0005-C024",
+      "evidence_id": "EV-0195",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Retelling by same observer.",
+      "independence": "shared",
+      "scope": "A physical vehicle departed from the indicated area."
+    },
+    {
+      "claim_id": "UAP-0005-C024",
+      "evidence_id": "EV-0200",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Reconstruction from same observer.",
+      "independence": "shared",
+      "scope": "A physical vehicle departed from the indicated area."
+    },
+    {
+      "claim_id": "UAP-0005-C024",
+      "evidence_id": "EV-0205",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Unidentified visitor lacks timed view.",
+      "independence": "unknown",
+      "scope": "A physical vehicle departed from the indicated area."
+    }
+  ],
+  "dependencies": [
+    {
+      "claim_id": "UAP-0005-C003",
+      "requires": "UAP-0005-C024",
+      "reason": "Full continuity requires departure."
+    },
+    {
+      "claim_id": "UAP-0005-C005",
+      "requires": "UAP-0005-C024",
+      "reason": "Same physical departure."
+    },
+    {
+      "claim_id": "UAP-0005-C006",
+      "requires": "UAP-0005-C024",
+      "reason": "Speed of the claimed departing vehicle."
+    },
+    {
+      "claim_id": "UAP-0005-C009",
+      "requires": "UAP-0005-C008",
+      "reason": "Requires observed charring."
+    },
+    {
+      "claim_id": "UAP-0005-C011",
+      "requires": "UAP-0005-C007",
+      "reason": "Requires the marks."
+    },
+    {
+      "claim_id": "UAP-0005-C016",
+      "requires": "UAP-0005-C015",
+      "reason": "Refers to this scheduled activity."
+    },
+    {
+      "claim_id": "UAP-0005-C020",
+      "requires": "UAP-0005-C007",
+      "reason": "Requires depressions."
+    },
+    {
+      "claim_id": "UAP-0005-C020",
+      "requires": "UAP-0005-C008",
+      "reason": "Requires burning."
+    },
+    {
+      "claim_id": "UAP-0005-C021",
+      "requires": "UAP-0005-C024",
+      "reason": "Propulsion claim concerns this departure."
+    }
+  ]
+}

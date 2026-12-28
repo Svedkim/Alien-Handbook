@@ -1,0 +1,279 @@
+child,relation,parent,scope,reason
+EV-0046,derived_from,EV-0022,Repeated result,Same test in later publication
+EV-0047,derived_from,EV-0046,Repeated result,Same test in later publication
+EV-0048,derived_from,EV-0032,Repeated result,Same test in later publication
+EV-0049,derived_from,EV-0024,Repeated result,Same test in later publication
+EV-0002,shares_error,EV-0001,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0009,shares_error,EV-0001,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0004,shares_error,EV-0001,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0044,shares_error,EV-0002,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0007,shares_error,EV-0008,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0006,shares_error,EV-0003,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0011,shares_error,EV-0010,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0037,shares_error,EV-0029,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0026,shares_error,EV-0020,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0026,shares_error,EV-0018,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0026,shares_error,EV-0024,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0027,shares_error,EV-0002,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0026,shares_error,EV-0001,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0026,shares_error,EV-0011,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0026,shares_error,EV-0023,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0026,shares_error,EV-0047,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0044,shares_error,EV-0028,Transmission or interpretation,"Common witness, investigator or result. Limit to overlapping narrative, possible editorial dependence"
+EV-0032,shares_input,EV-0031,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0033,shares_input,EV-0031,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0034,shares_input,EV-0031,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0035,shares_input,EV-0031,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0022,shares_input,EV-0021,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0023,shares_input,EV-0021,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0024,shares_input,EV-0021,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0025,shares_input,EV-0021,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0025,shares_input,EV-0022,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0015,shares_input,EV-0017,Preparation or series,Same reported collection or analysis series. Aliquot identity unresolved
+EV-0035,cites,EV-0022,Comparison,"Earlier or parallel report discussed, no new trial"
+EV-0037,cites,EV-0018,Comparison,"Earlier or parallel report discussed, no new trial"
+EV-0026,cites,EV-0034,Comparison,"Earlier or parallel report discussed, no new trial"
+EV-0027,cites,EV-0011,Comparison,"Earlier or parallel report discussed, no new trial"
+EV-0050,shares_error,EV-0014,Site visit,Same observer and transmission
+EV-0051,derived_from,EV-0005,Custody only,Same sentence separated from specimen description
+EV-0053,shares_error,EV-0052,"UAP-0002 · Same underlying observer, dispatch path uncertain","Same underlying observer, dispatch path uncertain"
+EV-0053,shares_input,EV-0054,UAP-0002 · Police observations on same ground,Police observations on same ground
+EV-0055,shares_input,EV-0054,UAP-0002 · Same visit,Same visit
+EV-0056,shares_error,EV-0052,UAP-0002 · Same witness mediated,Same witness mediated
+EV-0057,shares_error,EV-0052,UAP-0002 · Same witness after discussions,Same witness after discussions
+EV-0058,shares_error,EV-0057,UAP-0002 · Stations depend on reconstructed movement,Stations depend on reconstructed movement
+EV-0059,shares_input,EV-0054,UAP-0002 · Same selected site later,Same selected site later
+EV-0060,shares_input,EV-0054,UAP-0002 · Field selection,Field selection
+EV-0060,shares_input,EV-0059,UAP-0002 · Field selection,Field selection
+EV-0061,shares_input,EV-0060,UAP-0002 · Soil series,Soil series
+EV-0062,shares_input,EV-0060,UAP-0002 · Selected soil areas,Selected soil areas
+EV-0063,shares_input,EV-0060,"UAP-0002 · Field lots, fragment match unverified","Field lots, fragment match unverified"
+EV-0064,shares_input,EV-0060,UAP-0002 · Selected particles,Selected particles
+EV-0065,shares_input,EV-0060,UAP-0002 · Reused material,Reused material
+EV-0069,shares_input,EV-0054,UAP-0002 · Initial police collection attribution,Initial police collection attribution
+EV-0070,shares_input,EV-0069,"UAP-0002 · Same labels, date contested","Same labels, date contested"
+EV-0071,shares_input,EV-0069,UAP-0002 · Early lots,Early lots
+EV-0072,shares_input,EV-0059,UAP-0002 · Same visit,Same visit
+EV-0073,shares_input,EV-0069,UAP-0002 · Early lots,Early lots
+EV-0074,shares_input,EV-0072,UAP-0002 · Fresh transect,Fresh transect
+EV-0075,shares_error,EV-0074,UAP-0002 · Shared methods and site axis,Shared methods and site axis
+EV-0076,shares_input,EV-0073,UAP-0002 · Reuse of tables in models,Reuse of tables in models
+EV-0076,shares_input,EV-0074,UAP-0002 · Reuse of tables in models,Reuse of tables in models
+EV-0076,shares_input,EV-0075,UAP-0002 · Reuse of tables in models,Reuse of tables in models
+EV-0077,shares_error,EV-0052,UAP-0002 · Same observer for well history,Same observer for well history
+EV-0078,shares_error,EV-0060,UAP-0002 · Same investigation but unclear lot link,Same investigation but unclear lot link
+EV-0079,shares_error,EV-0077,UAP-0002 · Common intermediary,Common intermediary
+EV-0080,shares_error,EV-0062,"UAP-0002 · Same temperature interpretation, route unverified","Same temperature interpretation, route unverified"
+EV-0081,derived_from,EV-0069,UAP-0002 · Repeated sampling sequence,Repeated sampling sequence
+EV-0083,derived_from,EV-0061,UAP-0002 · Summary of soil work,Summary of soil work
+EV-0083,derived_from,EV-0062,UAP-0002 · Summary of soil work,Summary of soil work
+EV-0083,derived_from,EV-0063,UAP-0002 · Summary of soil work,Summary of soil work
+EV-0083,derived_from,EV-0064,UAP-0002 · Summary of soil work,Summary of soil work
+EV-0083,derived_from,EV-0065,UAP-0002 · Summary of soil work,Summary of soil work
+EV-0084,shares_error,EV-0052,Early testimony,Same observer and apparently same deposition
+EV-0085,shares_input,EV-0057,February reconstruction,Same reconstructed sequence
+EV-0086,shares_input,EV-0073,January comparisons,Same B series
+EV-0086,shares_input,EV-0074,February pigments,Same C and G series
+EV-0088,shares_input,EV-0087,UAP-0003,"Same asserted letter, no verified original"
+EV-0089,shares_error,EV-0087,UAP-0003,Column directs investigator to the metal
+EV-0090,shares_input,EV-0089,UAP-0003,Fontes division and labels
+EV-0091,shares_input,EV-0089,UAP-0003,Fontes division and labels
+EV-0092,shares_input,EV-0089,UAP-0003,First sample series
+EV-0093,shares_input,EV-0089,UAP-0003,First sample series
+EV-0094,shares_input,EV-0089,UAP-0003,Allocation by Fontes
+EV-0095,shares_error,EV-0089,UAP-0003,Claimed labels
+EV-0096,shares_error,EV-0087,UAP-0003,Inquiries prompted by story
+EV-0097,shares_error,EV-0096,UAP-0003,Retrospective local inquiry
+EV-0098,shares_error,EV-0089,UAP-0003,Attribution to same source
+EV-0099,shares_error,EV-0095,UAP-0003,APRO collection labels
+EV-0100,shares_error,EV-0099,UAP-0003,No. 2 assignment
+EV-0102,shares_input,EV-0099,UAP-0003,Lender identity
+EV-0103,shares_input,EV-0102,UAP-0003,Prepared chip
+EV-0104,derived_from,EV-0103,UAP-0003,Same activation table
+EV-0105,shares_input,EV-0102,UAP-0003,"Colorado material, chip identity uncertain"
+EV-0106,shares_error,EV-0103,UAP-0003,Nominal comparison presumes Sr estimate
+EV-0108,shares_error,EV-0099,UAP-0003,APRO holdings
+EV-0109,shares_error,EV-0108,UAP-0003,Related investigator and collection
+EV-0110,shares_error,EV-0099,UAP-0003,"Other lot, numbered assignment uncertain"
+EV-0111,shares_input,EV-0102,UAP-0003,Colorado series
+EV-0112,shares_input,EV-0102,UAP-0003,"Same Colorado analysis, disputed masses"
+EV-0113,shares_error,EV-0095,UAP-0003,Partial collection and custody history
+EV-0114,shares_error,EV-0113,UAP-0003,"APRO access, earlier analyses"
+EV-0115,shares_input,EV-0113,UAP-0003,"Sturrock holdings, earlier labels lost"
+EV-0116,shares_input,EV-0113,UAP-0003,"Sturrock holdings, earlier labels lost"
+EV-0117,shares_input,EV-0113,UAP-0003,Shared series and SU-H
+EV-0117,shares_input,EV-0116,UAP-0003,Shared series and SU-H
+EV-0118,derived_from,EV-0117,UAP-0003,Recalculation of Fig 2
+EV-0119,shares_input,EV-0113,UAP-0003,"Transfer from holdings, piece unspecified"
+EV-0120,shares_input,EV-0119,UAP-0003,Shared source and Mg preparation
+EV-0121,shares_input,EV-0119,UAP-0003,Shared source and Mg preparation
+EV-0122,shares_input,EV-0119,UAP-0003,Shared source and trace preparation
+EV-0123,shares_input,EV-0119,UAP-0003,Shared source and trace preparation
+EV-0126,shares_input,EV-0090,UAP-0003,Interpretation of published series
+EV-0126,shares_input,EV-0103,UAP-0003,Interpretation of published series
+EV-0126,shares_input,EV-0116,UAP-0003,Interpretation of published series
+EV-0126,shares_input,EV-0120,UAP-0003,Interpretation of published series
+EV-0126,shares_input,EV-0121,UAP-0003,Interpretation of published series
+EV-0126,shares_input,EV-0122,UAP-0003,Interpretation of published series
+EV-0126,shares_input,EV-0123,UAP-0003,Interpretation of published series
+EV-0127,shares_input,EV-0087,UAP-0003,Translation of same alleged column letter
+EV-0128,shares_error,EV-0102,UAP-0003,Identity attributed to Colorado loan
+EV-0131,derived_from,EV-0130,UAP-0004,Officer is Davis’s informant
+EV-0132,shares_input,EV-0129,UAP-0004,"Same observer, exact interview unclear"
+EV-0133,shares_input,EV-0129,UAP-0004,Same speaker
+EV-0134,shares_input,EV-0129,UAP-0004,Same observer and possible publicity feedback
+EV-0134,shares_input,EV-0133,UAP-0004,Same observer and possible publicity feedback
+EV-0135,shares_input,EV-0134,UAP-0004,Same interview
+EV-0136,shares_input,EV-0129,UAP-0004,Same narrator
+EV-0138,shares_error,EV-0134,UAP-0004,Same police investigation
+EV-0139,shares_input,EV-0138,UAP-0004,Same visit
+EV-0140,shares_input,EV-0137,UAP-0004,"Same patient, later account"
+EV-0142,shares_error,EV-0141,UAP-0004,Possible common testing service
+EV-0143,shares_input,EV-0137,UAP-0004,"Same injury, different physician"
+EV-0144,shares_error,EV-0138,UAP-0004,"Summary of investigation, exhibits overlap"
+EV-0144,shares_error,EV-0139,UAP-0004,"Summary of investigation, exhibits overlap"
+EV-0145,shares_input,EV-0139,UAP-0004,Presented as retained garment
+EV-0146,shares_error,EV-0145,UAP-0004,Unverified orientation of same claimed shirt
+EV-0147,shares_input,EV-0140,UAP-0004,Same clinician quoted later
+EV-0149,shares_input,EV-0148,UAP-0004,Clipping chronology
+EV-0150,shares_error,EV-0149,UAP-0004,Selections attributed to same institution
+EV-0152,shares_input,EV-0151,UAP-0004,Earlier route landmarks
+EV-0153,shares_input,EV-0129,UAP-0004,Claimant identifies return site
+EV-0154,shares_input,EV-0153,UAP-0004,Same civilian recovery
+EV-0155,shares_input,EV-0153,UAP-0004,Same contested outline and route
+EV-0155,shares_input,EV-0154,UAP-0004,Same contested outline and route
+EV-0156,shares_error,EV-0154,UAP-0004,Common claimed direction
+EV-0157,shares_input,EV-0134,UAP-0004,Same witness across interviews
+EV-0158,shares_error,EV-0153,UAP-0004,"Civilian origin attributed, custody incomplete"
+EV-0159,derived_from,EV-0158,UAP-0004,Same gamma result
+EV-0160,derived_from,EV-0158,UAP-0004,Same gamma result
+EV-0161,shares_error,EV-0153,UAP-0004,Private custody risk
+EV-0162,shares_error,EV-0153,UAP-0004,Later route relies on civilian selection
+EV-0163,shares_input,EV-0162,UAP-0004,Same July field visit
+EV-0164,shares_input,EV-0161,UAP-0004,Site and house series
+EV-0164,shares_input,EV-0163,UAP-0004,Site and house series
+EV-0165,shares_error,EV-0153,UAP-0004,Further private handling
+EV-0166,shares_input,EV-0163,UAP-0004,Interpretation of same visit
+EV-0167,shares_input,EV-0153,UAP-0004,Retold field collection
+EV-0168,shares_error,EV-0153,UAP-0004,Claimant-selected location
+EV-0169,shares_input,EV-0168,UAP-0004,Home display
+EV-0170,shares_error,EV-0168,UAP-0004,Common recovery story
+EV-0171,shares_error,EV-0168,UAP-0004,Unverified mapping from display
+EV-0172,shares_input,EV-0171,UAP-0004,Same labelled pair
+EV-0173,shares_input,EV-0171,UAP-0004,Inference from submitted specimens
+EV-0173,shares_input,EV-0172,UAP-0004,Inference from submitted specimens
+EV-0174,shares_input,EV-0173,UAP-0004,Explicit appeal to Traill
+EV-0175,shares_error,EV-0153,UAP-0004,Uncertain parent material
+EV-0175,shares_error,EV-0168,UAP-0004,Uncertain parent material
+EV-0176,shares_input,EV-0148,UAP-0004,Same reported photograph
+EV-0177,shares_error,EV-0149,UAP-0004,Common alleged clinical sources
+EV-0177,shares_error,EV-0150,UAP-0004,Common alleged clinical sources
+EV-0178,shares_error,EV-0158,UAP-0004,Uncertain intake and transcription
+EV-0179,shares_error,EV-0178,UAP-0004,Possible same police value
+EV-0181,shares_input,EV-0180,UAP-0005,Same observer
+EV-0182,shares_input,EV-0180,UAP-0005,Same speaker
+EV-0183,shares_input,EV-0180,UAP-0005,Same observer
+EV-0184,shares_input,EV-0180,UAP-0005,Same observer
+EV-0185,shares_input,EV-0180,UAP-0005,Same observer
+EV-0186,shares_error,EV-0184,UAP-0005,"Likely common report, exact call unknown"
+EV-0188,shares_input,EV-0187,UAP-0005,Same scene and observer
+EV-0189,shares_input,EV-0187,UAP-0005,"Same impressions, survey lineage uncertain"
+EV-0190,shares_input,EV-0189,UAP-0005,Same plan features
+EV-0193,shares_input,EV-0192,UAP-0005,Reported submission
+EV-0195,shares_input,EV-0180,UAP-0005,"Same witness, interview lineage uncertain"
+EV-0195,shares_input,EV-0181,UAP-0005,"Same witness, interview lineage uncertain"
+EV-0195,shares_input,EV-0182,UAP-0005,"Same witness, interview lineage uncertain"
+EV-0195,shares_input,EV-0183,UAP-0005,"Same witness, interview lineage uncertain"
+EV-0195,shares_input,EV-0184,UAP-0005,"Same witness, interview lineage uncertain"
+EV-0196,shares_input,EV-0187,UAP-0005,Shared scene
+EV-0197,shares_input,EV-0189,UAP-0005,Shared pattern and narrative
+EV-0197,shares_input,EV-0195,UAP-0005,Shared pattern and narrative
+EV-0198,shares_input,EV-0196,UAP-0005,Same officer
+EV-0199,shares_input,EV-0187,UAP-0005,Same visited scene
+EV-0200,shares_input,EV-0180,UAP-0005,Same observer guided reconstruction
+EV-0200,shares_input,EV-0181,UAP-0005,Same observer guided reconstruction
+EV-0200,shares_input,EV-0183,UAP-0005,Same observer guided reconstruction
+EV-0200,shares_input,EV-0184,UAP-0005,Same observer guided reconstruction
+EV-0201,shares_input,EV-0184,UAP-0005,Interview and same affected area
+EV-0201,shares_input,EV-0187,UAP-0005,Interview and same affected area
+EV-0202,shares_input,EV-0189,UAP-0005,Shared layout
+EV-0203,shares_input,EV-0181,UAP-0005,Same observer
+EV-0203,shares_input,EV-0183,UAP-0005,Same observer
+EV-0204,shares_input,EV-0187,UAP-0005,Same area after visits
+EV-0205,shares_input,EV-0202,UAP-0005,Same intermediary
+EV-0206,shares_input,EV-0189,UAP-0005,Same geometry
+EV-0206,shares_input,EV-0190,UAP-0005,Same geometry
+EV-0207,shares_input,EV-0196,UAP-0005,Same officer
+EV-0207,shares_input,EV-0198,UAP-0005,Same officer
+EV-0208,shares_input,EV-0195,UAP-0005,Same reconstruction and testing stream
+EV-0208,shares_input,EV-0193,UAP-0005,Same reconstruction and testing stream
+EV-0209,shares_input,EV-0194,UAP-0005,Overlapping investigation
+EV-0210,shares_error,EV-0204,UAP-0005,Uncertain identity of scrapings
+EV-0211,shares_input,EV-0189,UAP-0005,Same dimensions
+EV-0213,shares_input,EV-0218,UAP-0005,Same scheduled programme
+EV-0214,shares_error,EV-0219,UAP-0005,Possible common campus tradition
+EV-0215,derived_from,EV-0219,UAP-0005,Account of the letter
+EV-0216,shares_error,EV-0214,UAP-0005,Possible common campus tradition
+EV-0216,shares_error,EV-0219,UAP-0005,Possible common campus tradition
+EV-0221,shares_input,EV-0220,UAP-0006,Same listener
+EV-0222,shares_input,EV-0221,UAP-0006,Same transmitted description
+EV-0224,shares_input,EV-0223,UAP-0006,Same witness
+EV-0225,shares_input,EV-0223,UAP-0006,Patrol overlap
+EV-0226,shares_input,EV-0224,UAP-0006,Same path and overlapping party
+EV-0226,shares_input,EV-0225,UAP-0006,Same path and overlapping party
+EV-0227,shares_input,EV-0221,UAP-0006,Same speaker as radio report and shared patrol
+EV-0227,shares_input,EV-0223,UAP-0006,Same speaker as radio report and shared patrol
+EV-0228,shares_error,EV-0220,UAP-0006,"Common alert, independent call time"
+EV-0229,shares_input,EV-0228,UAP-0006,Same response log
+EV-0230,shares_error,EV-0228,UAP-0006,Earlier alert directs follow-up
+EV-0231,derived_from,EV-0228,UAP-0006,Police letter summarises logged actions
+EV-0231,derived_from,EV-0229,UAP-0006,Police letter summarises logged actions
+EV-0231,derived_from,EV-0230,UAP-0006,Police letter summarises logged actions
+EV-0233,shares_input,EV-0220,UAP-0006,Same initial response and reported descriptions
+EV-0233,shares_input,EV-0223,UAP-0006,Same initial response and reported descriptions
+EV-0233,shares_input,EV-0227,UAP-0006,Same initial response and reported descriptions
+EV-0234,shares_error,EV-0230,UAP-0006,Potentially same location
+EV-0235,shares_input,EV-0234,UAP-0006,Same nominated site
+EV-0236,shares_input,EV-0235,UAP-0006,Same expedition and observer
+EV-0238,shares_input,EV-0237,UAP-0006,Common interrupted tape
+EV-0239,shares_input,EV-0238,UAP-0006,Same field survey and uncertain units
+EV-0239,shares_input,EV-0235,UAP-0006,Same field survey and uncertain units
+EV-0240,shares_input,EV-0238,UAP-0006,Same selected area
+EV-0240,shares_input,EV-0234,UAP-0006,Same selected area
+EV-0241,shares_input,EV-0239,UAP-0006,Same survey
+EV-0242,shares_input,EV-0240,UAP-0006,Same trees
+EV-0243,shares_input,EV-0237,UAP-0006,Same recorder
+EV-0244,shares_input,EV-0243,UAP-0006,Cued observers
+EV-0245,shares_input,EV-0243,UAP-0006,"Party continuity, source continuity uncertain"
+EV-0246,shares_input,EV-0237,UAP-0006,Same clock
+EV-0247,shares_input,EV-0246,UAP-0006,Same speaker and timing
+EV-0248,shares_input,EV-0243,UAP-0006,Timed speech derived from recording
+EV-0249,shares_error,EV-0220,UAP-0006,Shared reconstruction of patrol date
+EV-0250,shares_input,EV-0249,UAP-0006,Same retrospective witness and radio cues
+EV-0250,shares_input,EV-0247,UAP-0006,Same retrospective witness and radio cues
+EV-0251,shares_error,EV-0237,UAP-0006,Tape editor also reports call
+EV-0252,shares_input,EV-0232,UAP-0006,Policy review of same case
+EV-0253,derived_from,EV-0232,UAP-0006,Copy of memo
+EV-0253,derived_from,EV-0233,UAP-0006,Copy of memo
+EV-0253,derived_from,EV-0234,UAP-0006,Copy of memo
+EV-0253,derived_from,EV-0235,UAP-0006,Copy of memo
+EV-0253,derived_from,EV-0236,UAP-0006,Copy of memo
+EV-0254,shares_input,EV-0236,UAP-0006,Same witness
+EV-0254,shares_input,EV-0243,UAP-0006,Same witness
+EV-0254,shares_input,EV-0246,UAP-0006,Same witness
+EV-0255,shares_input,EV-0247,UAP-0006,Same witness
+EV-0255,shares_input,EV-0254,UAP-0006,Same witness
+EV-0256,shares_input,EV-0227,UAP-0006,Same reported encounter and speaker
+EV-0257,shares_error,EV-0256,UAP-0006,Disputed notebook provenance
+EV-0259,shares_input,EV-0243,UAP-0006,Uses party bearings
+EV-0259,shares_input,EV-0245,UAP-0006,Uses party bearings
+EV-0260,shares_input,EV-0248,UAP-0006,Same analyst and recording interval
+EV-0261,shares_error,EV-0259,UAP-0006,Location and bearing assumptions
+EV-0264,shares_error,EV-0239,UAP-0006,Possibly same operator and equipment
+EV-0268,shares_error,EV-0267,UAP-0006,Common catalogue conventions
+EV-0269,shares_error,EV-0267,UAP-0006,Common catalogue conventions
+EV-0270,shares_error,EV-0267,UAP-0006,Common catalogue conventions
+EV-0271,shares_input,EV-0249,UAP-0006,Same edited timeline
+EV-0272,shares_input,EV-0237,UAP-0006,Same tape and editor
+EV-0273,shares_input,EV-0252,UAP-0006,Overlapping UK inquiry records
+EV-0274,shares_input,EV-0243,UAP-0006,Same recorded sequence

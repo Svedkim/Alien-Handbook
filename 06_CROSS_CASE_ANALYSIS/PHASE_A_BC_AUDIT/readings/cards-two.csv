@@ -1,0 +1,9 @@
+id,grade,reason
+K,C,County flights that year do not link a lamp to the undated light.
+L,B,"Wing lights, strobes, touchdown and taxi strongly favour an aircraft. The accounts lack an independent track linking the light to a plane."
+M,C,The documented aircraft was out of sight. The light has no timing or track to distinguish other origins.
+N,C,A steady point moving briefly has no distinguishing features to establish its origin.
+P,B,The light pattern and landing through taxi strongly favour an aircraft. The annual register cannot identify the observed flight.
+Q,A,"Continuous calibrated imagery ties the light to a registered human aircraft, and authenticated records confirm its route and arrival."
+S,C,Precise observer details cannot distinguish the source of a steady point without distinctive motion or a matching record.
+T,B,"The lighting pattern, rolling touchdown and taxi strongly favour an aircraft. The other day’s log adds no link to this landing."

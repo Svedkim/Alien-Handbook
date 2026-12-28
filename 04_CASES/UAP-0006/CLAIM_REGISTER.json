@@ -1,0 +1,1508 @@
+{
+  "case_id": "UAP-0006",
+  "protocol": "1.0",
+  "cutoff": "2026-12-26",
+  "claims": [
+    {
+      "id": "UAP-0006-C001",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "E01 · An alert prompted a patrol early on 26 December.",
+      "rationale": "Participant accounts match a dated police call.",
+      "gap": "Actual start and recall uncertain.",
+      "reopen": "Consecutive duty and dispatch logs.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C002",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "E01 · Penniston reported a mechanical object and distinguished a beacon.",
+      "rationale": "Two listeners describe one radio chain. The attributed account also asserts a mechanical impression.",
+      "gap": "No original channel recording.",
+      "reopen": "Dated radio tape or transcript.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C003",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E01 · A reported regional fireball triggered the alert.",
+      "rationale": "Time broadly compatible with an approximate start.",
+      "gap": "No matching local trajectory or continuous observation.",
+      "reopen": "Original timed paths crossing patrol sight line.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C004",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E01 · The later pursuit beacon was specifically Orfordness.",
+      "rationale": "A lighthouse is strongly favoured. The two distance estimates use different starting points.",
+      "gap": "No surveyed patrol bearing and period for unique identification.",
+      "reopen": "Repeated timed bearings from original stops.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C005",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E01 · The Orfordness beacon explains the entire initial sequence.",
+      "rationale": "Intermittence and eastward direction fit parts of it. Witnesses separate phases.",
+      "gap": "Earlier coloured lights and return streak lack a continuous track.",
+      "reopen": "Record joining changes to a fixed source.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C006",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "E01 · A nearby manufactured vehicle was present.",
+      "rationale": "Mechanical impression and a later close account deserve consideration.",
+      "gap": "No independent distance, continuous view or verified device.",
+      "reopen": "Timed stereo views or documented hardware.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C007",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E01 · Penniston physically inspected that vehicle.",
+      "rationale": "Later testimony describes touch. The attributed statement puts closest approach at 50 m.",
+      "gap": "Text incomplete and unsigned. No authenticated early note sequence.",
+      "reopen": "Unedited signed account or dated contact photographs.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C008",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "E01 · A non-human message was received during that inspection.",
+      "rationale": "A disputed notebook lead cannot establish recording, transmission or sender.",
+      "gap": "No dated original or independent receipt.",
+      "reopen": "Authenticated early pages plus an independent trace of transmission and origin.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C009",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "E01 · Police recorded three marks after the daylight call.",
+      "rationale": "A station form gives the observation. Later letter repeats it.",
+      "gap": "Location description inconsistent.",
+      "reopen": "Original scene plan and photographs.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C010",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E01/E03a · The police and survey team inspected the same three marks.",
+      "rationale": "Count agrees. Locations and descriptions cannot be reliably joined.",
+      "gap": "No common landmark measurements.",
+      "reopen": "Mapped photos matching individual features.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C011",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E01 · A landing produced the reported marks.",
+      "rationale": "Grouping and later dimensions suggest a possible footprint.",
+      "gap": "No dated formation, compatible hardware or distinctive pattern.",
+      "reopen": "Time-resolved contact and scaled footprint.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C012",
+      "kind": "record",
+      "disposition": "insufficient",
+      "proposition": "E02 · A separate unusual patrol encounter occurred overnight 26/27.",
+      "rationale": "Memo gives 27th for a matching patrol. A reconstructed outing could be distinct without another sighting.",
+      "gap": "No independent second dispatch established.",
+      "reopen": "Separate roster and timestamped entries for both nights.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C013",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "E03 · Halt formally reported the incidents on 13 January 1981.",
+      "rationale": "Memo header and UK file copy establish the communication.",
+      "gap": "Dates inside it remain contestable.",
+      "reopen": "Original routing copy or revised dispatch.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C014",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E03 · The main survey and sky watch occurred early on 28 December.",
+      "rationale": "The 28th is preferred. Later testimony and reported radar call conflict with the memo date.",
+      "gap": "No authenticated contemporaneous dated expedition log in hand.",
+      "reopen": "Duty sheet and original Eastern Radar call entry.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C015",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "E03a · A field party examined ground, trees and meter responses.",
+      "rationale": "Conversation describes inspection, stake numbering and changing indications.",
+      "gap": "No complete set of signed field sheets.",
+      "reopen": "Unedited recording and field log.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C016",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "E03a · Radiation exceeded local background beyond measurement uncertainty.",
+      "rationale": "Local peaks and a face contrast reported. No matched count rates.",
+      "gap": "Instrument, shield, dwell and baseline missing.",
+      "reopen": "Raw timed counts with calibration and matched controls.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C017",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "E03a · Physical heating or anomalous residue was measured.",
+      "rationale": "Optical impressions and sampling discussion exist.",
+      "gap": "No calibrated temperatures or traceable assay.",
+      "reopen": "Registered thermal record or sealed samples and controlled analyses.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C018",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E03b · The tree-line flashes came from Orfordness.",
+      "rationale": "One reported interval and later field observation favour it.",
+      "gap": "Bearings, masking, colour and claimed separate source remain unresolved.",
+      "reopen": "Original multi-cycle timings, route and dated visibility model.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C019",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E03b · The later coastal light and earlier forest source were one object.",
+      "rationale": "A light recurred. Position and surroundings changed.",
+      "gap": "No continuous sight line.",
+      "reopen": "Uninterrupted tracking across both fields.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C020",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "E03b · One source physically split into five objects.",
+      "rationale": "Memo says five and later testimony describes separation. Transcript describes apparent fragments then steady lights.",
+      "gap": "No track of separation or recovered debris.",
+      "reopen": "Synchronized imaging showing continuous divergence.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C021",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E03c · Deneb, Vega and Sirius fit all three reported directions and elevations.",
+      "rationale": "Elevations broadly fit. Specific directions do not fit equally well.",
+      "gap": "Angular errors and pair separation unmeasured.",
+      "reopen": "Original bearings, angular separations and timed positions.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C022",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "E03c · A directed beam reached the ground near the storage area.",
+      "rationale": "Apparent downward beam is early. Precise endpoint relies on later radio account.",
+      "gap": "No synchronized endpoint or independent illumination record.",
+      "reopen": "Matched source and ground logs or images.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C023",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "E03c · Radar tracked the same object.",
+      "rationale": "A reported call is not a track. Briefing describes no unidentified return.",
+      "gap": "Raw plots, timing, coverage and sensitivity unavailable.",
+      "reopen": "Original track and synchronized bearings.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C024",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "Series · One cause connects the encounters, marks and survey.",
+      "rationale": "Repeated area and apparent lights support comparison.",
+      "gap": "Site selected after reports and no unique continuous signature.",
+      "reopen": "Common dated signature linking episodes.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C025",
+      "kind": "intent",
+      "disposition": "insufficient",
+      "proposition": "Series · Someone deliberately staged or concealed the incident.",
+      "rationale": "Later allegation exists. Date conflicts and limited official response have multiple possible causes.",
+      "gap": "No verified purposeful act or agent.",
+      "reopen": "Authenticated instructions and corroborated implementation.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C026",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "Series · Measured motion or emission exceeds known physics.",
+      "rationale": "No calibrated displacement, energy balance or statistically supported field excess.",
+      "gap": "No tested physical departure.",
+      "reopen": "Independent synchronized calibrated measurements against explicit baseline.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C027",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "Series · Non-human technology operated here.",
+      "rationale": "Descriptions and physical claims lack origin-specific support.",
+      "gap": "No T2 device or operational evidence.",
+      "reopen": "Secured device linked to event with discriminating function and provenance.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0006-C028",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "Series · An extraterrestrial source was demonstrated.",
+      "rationale": "No independently measured inbound history or material provenance.",
+      "gap": "No established origin beyond Earth.",
+      "reopen": "Secure provenance or tracked arrival tied to the observed object.",
+      "assessed_on": "2026-12-26"
+    }
+  ],
+  "assessments": [
+    {
+      "claim_id": "UAP-0006-C001",
+      "evidence_id": "EV-0220",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Controller recalls initial report.",
+      "independence": "shared",
+      "scope": "E01 · An alert prompted a patrol early on 26 December."
+    },
+    {
+      "claim_id": "UAP-0006-C001",
+      "evidence_id": "EV-0222",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Relay heard same alert.",
+      "independence": "shared",
+      "scope": "E01 · An alert prompted a patrol early on 26 December."
+    },
+    {
+      "claim_id": "UAP-0006-C001",
+      "evidence_id": "EV-0223",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Gate witness dates patrol.",
+      "independence": "shared",
+      "scope": "E01 · An alert prompted a patrol early on 26 December."
+    },
+    {
+      "claim_id": "UAP-0006-C001",
+      "evidence_id": "EV-0225",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same dispatch.",
+      "independence": "shared",
+      "scope": "E01 · An alert prompted a patrol early on 26 December."
+    },
+    {
+      "claim_id": "UAP-0006-C001",
+      "evidence_id": "EV-0228",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Separately logged call from same base.",
+      "independence": "shared",
+      "scope": "E01 · An alert prompted a patrol early on 26 December."
+    },
+    {
+      "claim_id": "UAP-0006-C001",
+      "evidence_id": "EV-0233",
+      "basis": "T1b",
+      "effect": "T-1",
+      "reason": "Memo dates matching sequence one day later.",
+      "independence": "shared",
+      "scope": "E01 · An alert prompted a patrol early on 26 December."
+    },
+    {
+      "claim_id": "UAP-0006-C002",
+      "evidence_id": "EV-0221",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Listener in control room.",
+      "independence": "shared",
+      "scope": "E01 · Penniston reported a mechanical object and distinguished a beacon."
+    },
+    {
+      "claim_id": "UAP-0006-C002",
+      "evidence_id": "EV-0222",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Relay of same call.",
+      "independence": "shared",
+      "scope": "E01 · Penniston reported a mechanical object and distinguished a beacon."
+    },
+    {
+      "claim_id": "UAP-0006-C002",
+      "evidence_id": "EV-0227",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same speaker via attributed account supports mechanical description only.",
+      "independence": "shared",
+      "scope": "E01 · Penniston reported a mechanical object and distinguished a beacon."
+    },
+    {
+      "claim_id": "UAP-0006-C003",
+      "evidence_id": "EV-0262",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Bulletin via secondary notes.",
+      "independence": "unknown",
+      "scope": "E01 · A reported regional fireball triggered the alert."
+    },
+    {
+      "claim_id": "UAP-0006-C003",
+      "evidence_id": "EV-0223",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Patrol describes coloured lights.",
+      "independence": "shared",
+      "scope": "E01 · A reported regional fireball triggered the alert."
+    },
+    {
+      "claim_id": "UAP-0006-C003",
+      "evidence_id": "EV-0220",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same alert time estimate.",
+      "independence": "shared",
+      "scope": "E01 · A reported regional fireball triggered the alert."
+    },
+    {
+      "claim_id": "UAP-0006-C003",
+      "evidence_id": "EV-0229",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Police mention regional phenomena only.",
+      "independence": "unknown",
+      "scope": "E01 · A reported regional fireball triggered the alert."
+    },
+    {
+      "claim_id": "UAP-0006-C004",
+      "evidence_id": "EV-0224",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Witness recognises lighthouse.",
+      "independence": "shared",
+      "scope": "E01 · The later pursuit beacon was specifically Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C004",
+      "evidence_id": "EV-0226",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Shared pursuit of distant beacon.",
+      "independence": "shared",
+      "scope": "E01 · The later pursuit beacon was specifically Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C004",
+      "evidence_id": "EV-0229",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Separate police view identifies local source.",
+      "independence": "independent",
+      "scope": "E01 · The later pursuit beacon was specifically Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C004",
+      "evidence_id": "EV-0258",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Historical characteristic.",
+      "independence": "unknown",
+      "scope": "E01 · The later pursuit beacon was specifically Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C004",
+      "evidence_id": "EV-0265",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Later gate proxy.",
+      "independence": "unknown",
+      "scope": "E01 · The later pursuit beacon was specifically Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C004",
+      "evidence_id": "EV-0266",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Approximate tower location.",
+      "independence": "unknown",
+      "scope": "E01 · The later pursuit beacon was specifically Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C005",
+      "evidence_id": "EV-0221",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Speaker explicitly distinguishes earlier lights.",
+      "independence": "shared",
+      "scope": "E01 · The Orfordness beacon explains the entire initial sequence."
+    },
+    {
+      "claim_id": "UAP-0006-C005",
+      "evidence_id": "EV-0222",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same distinction over radio.",
+      "independence": "shared",
+      "scope": "E01 · The Orfordness beacon explains the entire initial sequence."
+    },
+    {
+      "claim_id": "UAP-0006-C005",
+      "evidence_id": "EV-0223",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "East from gate.",
+      "independence": "shared",
+      "scope": "E01 · The Orfordness beacon explains the entire initial sequence."
+    },
+    {
+      "claim_id": "UAP-0006-C005",
+      "evidence_id": "EV-0224",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Coloured lights disappear before beacon pursuit.",
+      "independence": "shared",
+      "scope": "E01 · The Orfordness beacon explains the entire initial sequence."
+    },
+    {
+      "claim_id": "UAP-0006-C005",
+      "evidence_id": "EV-0225",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Timing differs across same party.",
+      "independence": "shared",
+      "scope": "E01 · The Orfordness beacon explains the entire initial sequence."
+    },
+    {
+      "claim_id": "UAP-0006-C005",
+      "evidence_id": "EV-0226",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Yellow identified as beacon by participant who also resolves farm glow.",
+      "independence": "shared",
+      "scope": "E01 · The Orfordness beacon explains the entire initial sequence."
+    },
+    {
+      "claim_id": "UAP-0006-C005",
+      "evidence_id": "EV-0227",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Shared account of distinct blue light.",
+      "independence": "shared",
+      "scope": "E01 · The Orfordness beacon explains the entire initial sequence."
+    },
+    {
+      "claim_id": "UAP-0006-C005",
+      "evidence_id": "EV-0258",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Fixed sectors cannot supply rotating coloured pulses.",
+      "independence": "unknown",
+      "scope": "E01 · The Orfordness beacon explains the entire initial sequence."
+    },
+    {
+      "claim_id": "UAP-0006-C006",
+      "evidence_id": "EV-0221",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Reported impression on radio.",
+      "independence": "shared",
+      "scope": "E01 · A nearby manufactured vehicle was present."
+    },
+    {
+      "claim_id": "UAP-0006-C006",
+      "evidence_id": "EV-0222",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Relay repeats it.",
+      "independence": "shared",
+      "scope": "E01 · A nearby manufactured vehicle was present."
+    },
+    {
+      "claim_id": "UAP-0006-C006",
+      "evidence_id": "EV-0227",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same claimant describes distance.",
+      "independence": "shared",
+      "scope": "E01 · A nearby manufactured vehicle was present."
+    },
+    {
+      "claim_id": "UAP-0006-C006",
+      "evidence_id": "EV-0233",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Summary adds detailed geometry.",
+      "independence": "shared",
+      "scope": "E01 · A nearby manufactured vehicle was present."
+    },
+    {
+      "claim_id": "UAP-0006-C006",
+      "evidence_id": "EV-0256",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Later inspection claim by same observer.",
+      "independence": "shared",
+      "scope": "E01 · A nearby manufactured vehicle was present."
+    },
+    {
+      "claim_id": "UAP-0006-C007",
+      "evidence_id": "EV-0256",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Direct later claim.",
+      "independence": "shared",
+      "scope": "E01 · Penniston physically inspected that vehicle."
+    },
+    {
+      "claim_id": "UAP-0006-C007",
+      "evidence_id": "EV-0227",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Same observer if attribution and scope hold.",
+      "independence": "shared",
+      "scope": "E01 · Penniston physically inspected that vehicle."
+    },
+    {
+      "claim_id": "UAP-0006-C007",
+      "evidence_id": "EV-0257",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Notebook provenance unresolved.",
+      "independence": "unknown",
+      "scope": "E01 · Penniston physically inspected that vehicle."
+    },
+    {
+      "claim_id": "UAP-0006-C008",
+      "evidence_id": "EV-0257",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Secondary account about pages.",
+      "independence": "unknown",
+      "scope": "E01 · A non-human message was received during that inspection."
+    },
+    {
+      "claim_id": "UAP-0006-C008",
+      "evidence_id": "EV-0256",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same alleged inspection supplies no verified transmission.",
+      "independence": "shared",
+      "scope": "E01 · A non-human message was received during that inspection."
+    },
+    {
+      "claim_id": "UAP-0006-C009",
+      "evidence_id": "EV-0230",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Form gives reported result.",
+      "independence": "shared",
+      "scope": "E01 · Police recorded three marks after the daylight call."
+    },
+    {
+      "claim_id": "UAP-0006-C009",
+      "evidence_id": "EV-0231",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same police record retold.",
+      "independence": "shared",
+      "scope": "E01 · Police recorded three marks after the daylight call."
+    },
+    {
+      "claim_id": "UAP-0006-C010",
+      "evidence_id": "EV-0230",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Ambiguous location in form.",
+      "independence": "shared",
+      "scope": "E01/E03a · The police and survey team inspected the same three marks."
+    },
+    {
+      "claim_id": "UAP-0006-C010",
+      "evidence_id": "EV-0234",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Nominated site in memo.",
+      "independence": "shared",
+      "scope": "E01/E03a · The police and survey team inspected the same three marks."
+    },
+    {
+      "claim_id": "UAP-0006-C010",
+      "evidence_id": "EV-0240",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Party relies on selected points.",
+      "independence": "shared",
+      "scope": "E01/E03a · The police and survey team inspected the same three marks."
+    },
+    {
+      "claim_id": "UAP-0006-C011",
+      "evidence_id": "EV-0230",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Pattern tension only if locations match.",
+      "independence": "shared",
+      "scope": "E01 · A landing produced the reported marks."
+    },
+    {
+      "claim_id": "UAP-0006-C011",
+      "evidence_id": "EV-0233",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Memo reports uncertain clearance.",
+      "independence": "shared",
+      "scope": "E01 · A landing produced the reported marks."
+    },
+    {
+      "claim_id": "UAP-0006-C011",
+      "evidence_id": "EV-0234",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Geometry attributed to selected area.",
+      "independence": "shared",
+      "scope": "E01 · A landing produced the reported marks."
+    },
+    {
+      "claim_id": "UAP-0006-C011",
+      "evidence_id": "EV-0240",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Party inspected existing marks.",
+      "independence": "shared",
+      "scope": "E01 · A landing produced the reported marks."
+    },
+    {
+      "claim_id": "UAP-0006-C011",
+      "evidence_id": "EV-0242",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Debris of uncertain age.",
+      "independence": "shared",
+      "scope": "E01 · A landing produced the reported marks."
+    },
+    {
+      "claim_id": "UAP-0006-C012",
+      "evidence_id": "EV-0233",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Memo date allows this reading.",
+      "independence": "shared",
+      "scope": "E02 · A separate unusual patrol encounter occurred overnight 26/27."
+    },
+    {
+      "claim_id": "UAP-0006-C012",
+      "evidence_id": "EV-0228",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same base alert anchored earlier.",
+      "independence": "shared",
+      "scope": "E02 · A separate unusual patrol encounter occurred overnight 26/27."
+    },
+    {
+      "claim_id": "UAP-0006-C012",
+      "evidence_id": "EV-0220",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Matching patrol narrative.",
+      "independence": "shared",
+      "scope": "E02 · A separate unusual patrol encounter occurred overnight 26/27."
+    },
+    {
+      "claim_id": "UAP-0006-C012",
+      "evidence_id": "EV-0249",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Retrospective date adjustment.",
+      "independence": "unknown",
+      "scope": "E02 · A separate unusual patrol encounter occurred overnight 26/27."
+    },
+    {
+      "claim_id": "UAP-0006-C012",
+      "evidence_id": "EV-0271",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Edited timeline suggests a renewed alert but shares the reconstruction.",
+      "independence": "shared",
+      "scope": "E02 · A separate unusual patrol encounter occurred overnight 26/27."
+    },
+    {
+      "claim_id": "UAP-0006-C012",
+      "evidence_id": "EV-0272",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Editor places alert before later outing without first-hand support.",
+      "independence": "shared",
+      "scope": "E02 · A separate unusual patrol encounter occurred overnight 26/27."
+    },
+    {
+      "claim_id": "UAP-0006-C013",
+      "evidence_id": "EV-0232",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Signed record.",
+      "independence": "shared",
+      "scope": "E03 · Halt formally reported the incidents on 13 January 1981."
+    },
+    {
+      "claim_id": "UAP-0006-C013",
+      "evidence_id": "EV-0253",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "File repetition.",
+      "independence": "shared",
+      "scope": "E03 · Halt formally reported the incidents on 13 January 1981."
+    },
+    {
+      "claim_id": "UAP-0006-C014",
+      "evidence_id": "EV-0234",
+      "basis": "T1b",
+      "effect": "T-1",
+      "reason": "Participant memo gives 29th.",
+      "independence": "shared",
+      "scope": "E03 · The main survey and sky watch occurred early on 28 December."
+    },
+    {
+      "claim_id": "UAP-0006-C014",
+      "evidence_id": "EV-0249",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Later agreed chronology.",
+      "independence": "shared",
+      "scope": "E03 · The main survey and sky watch occurred early on 28 December."
+    },
+    {
+      "claim_id": "UAP-0006-C014",
+      "evidence_id": "EV-0251",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Call reported indirectly.",
+      "independence": "unknown",
+      "scope": "E03 · The main survey and sky watch occurred early on 28 December."
+    },
+    {
+      "claim_id": "UAP-0006-C014",
+      "evidence_id": "EV-0254",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Later participant account.",
+      "independence": "shared",
+      "scope": "E03 · The main survey and sky watch occurred early on 28 December."
+    },
+    {
+      "claim_id": "UAP-0006-C014",
+      "evidence_id": "EV-0237",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Interrupted tape does not date itself.",
+      "independence": "shared",
+      "scope": "E03 · The main survey and sky watch occurred early on 28 December."
+    },
+    {
+      "claim_id": "UAP-0006-C014",
+      "evidence_id": "EV-0272",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Transcript introduction dates party differently from Conrad timeline.",
+      "independence": "shared",
+      "scope": "E03 · The main survey and sky watch occurred early on 28 December."
+    },
+    {
+      "claim_id": "UAP-0006-C015",
+      "evidence_id": "EV-0238",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Spoken field sequence.",
+      "independence": "shared",
+      "scope": "E03a · A field party examined ground, trees and meter responses."
+    },
+    {
+      "claim_id": "UAP-0006-C015",
+      "evidence_id": "EV-0240",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same tape sampling discussion.",
+      "independence": "shared",
+      "scope": "E03a · A field party examined ground, trees and meter responses."
+    },
+    {
+      "claim_id": "UAP-0006-C015",
+      "evidence_id": "EV-0242",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same scope discussion.",
+      "independence": "shared",
+      "scope": "E03a · A field party examined ground, trees and meter responses."
+    },
+    {
+      "claim_id": "UAP-0006-C015",
+      "evidence_id": "EV-0235",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Survey summary.",
+      "independence": "shared",
+      "scope": "E03a · A field party examined ground, trees and meter responses."
+    },
+    {
+      "claim_id": "UAP-0006-C016",
+      "evidence_id": "EV-0235",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Reported peaks.",
+      "independence": "shared",
+      "scope": "E03a · Radiation exceeded local background beyond measurement uncertainty."
+    },
+    {
+      "claim_id": "UAP-0006-C016",
+      "evidence_id": "EV-0238",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Uneven survey.",
+      "independence": "shared",
+      "scope": "E03a · Radiation exceeded local background beyond measurement uncertainty."
+    },
+    {
+      "claim_id": "UAP-0006-C016",
+      "evidence_id": "EV-0239",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Inconsistent units on tape.",
+      "independence": "shared",
+      "scope": "E03a · Radiation exceeded local background beyond measurement uncertainty."
+    },
+    {
+      "claim_id": "UAP-0006-C016",
+      "evidence_id": "EV-0241",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Tree contrast and distant clicks lack time basis.",
+      "independence": "shared",
+      "scope": "E03a · Radiation exceeded local background beyond measurement uncertainty."
+    },
+    {
+      "claim_id": "UAP-0006-C016",
+      "evidence_id": "EV-0263",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Manual documents comparator only.",
+      "independence": "independent",
+      "scope": "E03a · Radiation exceeded local background beyond measurement uncertainty."
+    },
+    {
+      "claim_id": "UAP-0006-C016",
+      "evidence_id": "EV-0264",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Later numbers and model disputed.",
+      "independence": "unknown",
+      "scope": "E03a · Radiation exceeded local background beyond measurement uncertainty."
+    },
+    {
+      "claim_id": "UAP-0006-C017",
+      "evidence_id": "EV-0240",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Sampling discussion only.",
+      "independence": "shared",
+      "scope": "E03a · Physical heating or anomalous residue was measured."
+    },
+    {
+      "claim_id": "UAP-0006-C017",
+      "evidence_id": "EV-0242",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Scope impression depends on illumination.",
+      "independence": "shared",
+      "scope": "E03a · Physical heating or anomalous residue was measured."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0243",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Approximate party bearing.",
+      "independence": "shared",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0244",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same sight line and reported movement.",
+      "independence": "shared",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0248",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "One interval on common tape.",
+      "independence": "shared",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0272",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Reported playback copy limits timing.",
+      "independence": "shared",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0274",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Travel heading does not measure direction to source.",
+      "independence": "shared",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0258",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Independent specification of main light with unknown duty status.",
+      "independence": "unknown",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0259",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Bearing challenge from same record.",
+      "independence": "shared",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0260",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Reported field view and same timing.",
+      "independence": "shared",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0261",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Assumed visibility constraint.",
+      "independence": "unknown",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0254",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Later same witness explicitly separates lights.",
+      "independence": "shared",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0265",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Gate proxy only.",
+      "independence": "unknown",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C018",
+      "evidence_id": "EV-0266",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Tower proxy only.",
+      "independence": "unknown",
+      "scope": "E03b · The tree-line flashes came from Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C019",
+      "evidence_id": "EV-0243",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Recurrence within party.",
+      "independence": "shared",
+      "scope": "E03b · The later coastal light and earlier forest source were one object."
+    },
+    {
+      "claim_id": "UAP-0006-C019",
+      "evidence_id": "EV-0245",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Witness reports reacquisition.",
+      "independence": "shared",
+      "scope": "E03b · The later coastal light and earlier forest source were one object."
+    },
+    {
+      "claim_id": "UAP-0006-C019",
+      "evidence_id": "EV-0259",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Alternative vessel proposed from same estimates.",
+      "independence": "shared",
+      "scope": "E03b · The later coastal light and earlier forest source were one object."
+    },
+    {
+      "claim_id": "UAP-0006-C019",
+      "evidence_id": "EV-0260",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Earlier site and edge may differ.",
+      "independence": "shared",
+      "scope": "E03b · The later coastal light and earlier forest source were one object."
+    },
+    {
+      "claim_id": "UAP-0006-C019",
+      "evidence_id": "EV-0270",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Star direction only.",
+      "independence": "unknown",
+      "scope": "E03b · The later coastal light and earlier forest source were one object."
+    },
+    {
+      "claim_id": "UAP-0006-C020",
+      "evidence_id": "EV-0236",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Participant summary.",
+      "independence": "shared",
+      "scope": "E03b · One source physically split into five objects."
+    },
+    {
+      "claim_id": "UAP-0006-C020",
+      "evidence_id": "EV-0244",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Shared perception of pieces.",
+      "independence": "shared",
+      "scope": "E03b · One source physically split into five objects."
+    },
+    {
+      "claim_id": "UAP-0006-C020",
+      "evidence_id": "EV-0245",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later count without continuity.",
+      "independence": "shared",
+      "scope": "E03b · One source physically split into five objects."
+    },
+    {
+      "claim_id": "UAP-0006-C020",
+      "evidence_id": "EV-0237",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Recorder gaps.",
+      "independence": "shared",
+      "scope": "E03b · One source physically split into five objects."
+    },
+    {
+      "claim_id": "UAP-0006-C020",
+      "evidence_id": "EV-0254",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same witness later describes several.",
+      "independence": "shared",
+      "scope": "E03b · One source physically split into five objects."
+    },
+    {
+      "claim_id": "UAP-0006-C021",
+      "evidence_id": "EV-0246",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Low sky directions.",
+      "independence": "shared",
+      "scope": "E03c · Deneb, Vega and Sirius fit all three reported directions and elevations."
+    },
+    {
+      "claim_id": "UAP-0006-C021",
+      "evidence_id": "EV-0247",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Uncertain southern continuity.",
+      "independence": "shared",
+      "scope": "E03c · Deneb, Vega and Sirius fit all three reported directions and elevations."
+    },
+    {
+      "claim_id": "UAP-0006-C021",
+      "evidence_id": "EV-0236",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same participant summary.",
+      "independence": "shared",
+      "scope": "E03c · Deneb, Vega and Sirius fit all three reported directions and elevations."
+    },
+    {
+      "claim_id": "UAP-0006-C021",
+      "evidence_id": "EV-0254",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Different northern count.",
+      "independence": "shared",
+      "scope": "E03c · Deneb, Vega and Sirius fit all three reported directions and elevations."
+    },
+    {
+      "claim_id": "UAP-0006-C021",
+      "evidence_id": "EV-0265",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Geographic approximation.",
+      "independence": "unknown",
+      "scope": "E03c · Deneb, Vega and Sirius fit all three reported directions and elevations."
+    },
+    {
+      "claim_id": "UAP-0006-C021",
+      "evidence_id": "EV-0267",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Sirius matches height and descent but misses literal south by 43 degrees on shared sky model.",
+      "independence": "shared",
+      "scope": "E03c · Deneb, Vega and Sirius fit all three reported directions and elevations."
+    },
+    {
+      "claim_id": "UAP-0006-C021",
+      "evidence_id": "EV-0268",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Vega misses literal northern direction by over 30 degrees on same model.",
+      "independence": "shared",
+      "scope": "E03c · Deneb, Vega and Sirius fit all three reported directions and elevations."
+    },
+    {
+      "claim_id": "UAP-0006-C021",
+      "evidence_id": "EV-0269",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Deneb broadly north.",
+      "independence": "shared",
+      "scope": "E03c · Deneb, Vega and Sirius fit all three reported directions and elevations."
+    },
+    {
+      "claim_id": "UAP-0006-C022",
+      "evidence_id": "EV-0247",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Early apparent beam only.",
+      "independence": "shared",
+      "scope": "E03c · A directed beam reached the ground near the storage area."
+    },
+    {
+      "claim_id": "UAP-0006-C022",
+      "evidence_id": "EV-0236",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same participant summary.",
+      "independence": "shared",
+      "scope": "E03c · A directed beam reached the ground near the storage area."
+    },
+    {
+      "claim_id": "UAP-0006-C022",
+      "evidence_id": "EV-0255",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Specific destination relayed via radio.",
+      "independence": "shared",
+      "scope": "E03c · A directed beam reached the ground near the storage area."
+    },
+    {
+      "claim_id": "UAP-0006-C022",
+      "evidence_id": "EV-0250",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Different site and uncertain observation window.",
+      "independence": "unknown",
+      "scope": "E03c · A directed beam reached the ground near the storage area."
+    },
+    {
+      "claim_id": "UAP-0006-C023",
+      "evidence_id": "EV-0251",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Indirect call account.",
+      "independence": "unknown",
+      "scope": "E03c · Radar tracked the same object."
+    },
+    {
+      "claim_id": "UAP-0006-C023",
+      "evidence_id": "EV-0252",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Institutional summary cannot establish coverage.",
+      "independence": "shared",
+      "scope": "E03c · Radar tracked the same object."
+    },
+    {
+      "claim_id": "UAP-0006-C023",
+      "evidence_id": "EV-0273",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Reported broader review still lacks raw plots and sensitivity.",
+      "independence": "shared",
+      "scope": "E03c · Radar tracked the same object."
+    },
+    {
+      "claim_id": "UAP-0006-C023",
+      "evidence_id": "EV-0247",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Party supplies no measured track.",
+      "independence": "shared",
+      "scope": "E03c · Radar tracked the same object."
+    },
+    {
+      "claim_id": "UAP-0006-C024",
+      "evidence_id": "EV-0223",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "First report.",
+      "independence": "shared",
+      "scope": "Series · One cause connects the encounters, marks and survey."
+    },
+    {
+      "claim_id": "UAP-0006-C024",
+      "evidence_id": "EV-0230",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Site chosen after alert.",
+      "independence": "shared",
+      "scope": "Series · One cause connects the encounters, marks and survey."
+    },
+    {
+      "claim_id": "UAP-0006-C024",
+      "evidence_id": "EV-0234",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later nominated site.",
+      "independence": "shared",
+      "scope": "Series · One cause connects the encounters, marks and survey."
+    },
+    {
+      "claim_id": "UAP-0006-C024",
+      "evidence_id": "EV-0243",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Shared location premise.",
+      "independence": "shared",
+      "scope": "Series · One cause connects the encounters, marks and survey."
+    },
+    {
+      "claim_id": "UAP-0006-C024",
+      "evidence_id": "EV-0246",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Another phase of same expedition.",
+      "independence": "shared",
+      "scope": "Series · One cause connects the encounters, marks and survey."
+    },
+    {
+      "claim_id": "UAP-0006-C025",
+      "evidence_id": "EV-0255",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Participant belief.",
+      "independence": "shared",
+      "scope": "Series · Someone deliberately staged or concealed the incident."
+    },
+    {
+      "claim_id": "UAP-0006-C025",
+      "evidence_id": "EV-0252",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Policy review lacks proof of intent.",
+      "independence": "shared",
+      "scope": "Series · Someone deliberately staged or concealed the incident."
+    },
+    {
+      "claim_id": "UAP-0006-C025",
+      "evidence_id": "EV-0257",
+      "basis": "T0",
+      "effect": "neutral",
+      "reason": "Notebook allegations unverified.",
+      "independence": "unknown",
+      "scope": "Series · Someone deliberately staged or concealed the incident."
+    },
+    {
+      "claim_id": "UAP-0006-C026",
+      "evidence_id": "EV-0235",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Limited field summary.",
+      "independence": "shared",
+      "scope": "Series · Measured motion or emission exceeds known physics."
+    },
+    {
+      "claim_id": "UAP-0006-C026",
+      "evidence_id": "EV-0239",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same survey.",
+      "independence": "shared",
+      "scope": "Series · Measured motion or emission exceeds known physics."
+    },
+    {
+      "claim_id": "UAP-0006-C026",
+      "evidence_id": "EV-0244",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Apparent motion.",
+      "independence": "shared",
+      "scope": "Series · Measured motion or emission exceeds known physics."
+    },
+    {
+      "claim_id": "UAP-0006-C026",
+      "evidence_id": "EV-0246",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Angular guesses.",
+      "independence": "shared",
+      "scope": "Series · Measured motion or emission exceeds known physics."
+    },
+    {
+      "claim_id": "UAP-0006-C026",
+      "evidence_id": "EV-0247",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Unverified endpoint.",
+      "independence": "shared",
+      "scope": "Series · Measured motion or emission exceeds known physics."
+    },
+    {
+      "claim_id": "UAP-0006-C027",
+      "evidence_id": "EV-0227",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Mechanical impression.",
+      "independence": "shared",
+      "scope": "Series · Non-human technology operated here."
+    },
+    {
+      "claim_id": "UAP-0006-C027",
+      "evidence_id": "EV-0234",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Proposed footprint.",
+      "independence": "shared",
+      "scope": "Series · Non-human technology operated here."
+    },
+    {
+      "claim_id": "UAP-0006-C027",
+      "evidence_id": "EV-0235",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same site survey.",
+      "independence": "shared",
+      "scope": "Series · Non-human technology operated here."
+    },
+    {
+      "claim_id": "UAP-0006-C027",
+      "evidence_id": "EV-0247",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Lights without range.",
+      "independence": "shared",
+      "scope": "Series · Non-human technology operated here."
+    },
+    {
+      "claim_id": "UAP-0006-C027",
+      "evidence_id": "EV-0255",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Origin belief.",
+      "independence": "shared",
+      "scope": "Series · Non-human technology operated here."
+    },
+    {
+      "claim_id": "UAP-0006-C027",
+      "evidence_id": "EV-0256",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same first-night claimant.",
+      "independence": "shared",
+      "scope": "Series · Non-human technology operated here."
+    },
+    {
+      "claim_id": "UAP-0006-C028",
+      "evidence_id": "EV-0233",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Local summary.",
+      "independence": "shared",
+      "scope": "Series · An extraterrestrial source was demonstrated."
+    },
+    {
+      "claim_id": "UAP-0006-C028",
+      "evidence_id": "EV-0247",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Sky descriptions.",
+      "independence": "shared",
+      "scope": "Series · An extraterrestrial source was demonstrated."
+    },
+    {
+      "claim_id": "UAP-0006-C028",
+      "evidence_id": "EV-0255",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Witness belief.",
+      "independence": "shared",
+      "scope": "Series · An extraterrestrial source was demonstrated."
+    }
+  ],
+  "dependencies": [
+    {
+      "claim_id": "UAP-0006-C005",
+      "requires": "UAP-0006-C004",
+      "reason": "Here the same beacon means Orfordness."
+    },
+    {
+      "claim_id": "UAP-0006-C007",
+      "requires": "UAP-0006-C006",
+      "reason": "Physical inspection of this vehicle requires its presence."
+    },
+    {
+      "claim_id": "UAP-0006-C008",
+      "requires": "UAP-0006-C007",
+      "reason": "This version specifies transmission during the inspection."
+    },
+    {
+      "claim_id": "UAP-0006-C024",
+      "requires": "UAP-0006-C010",
+      "reason": "This claim joins the reported marks to the surveyed marks."
+    }
+  ]
+}

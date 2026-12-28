@@ -1,0 +1,1056 @@
+{
+  "case_id": "UAP-0001",
+  "protocol": "1.0",
+  "cutoff": "2026-12-26",
+  "claims": [
+    {
+      "id": "UAP-0001-C001",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "A close luminous encounter was reported.",
+      "rationale": "One near account, later family sky observation.",
+      "gap": "No measured range.",
+      "reopen": "Original interviews.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C002",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "A visibly dry annular patch existed by 3 November.",
+      "rationale": "Reporter and officers describe it before later inspections.",
+      "gap": "Formation date unknown.",
+      "reopen": "Dated original site photographs.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C003",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "Parts of the ring surface resisted water in later field tests.",
+      "rationale": "December surface resistance, January runoff versus adjacent absorption.",
+      "gap": "No standardized penetration time.",
+      "reopen": "Field notes establishing site and controls.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C004",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "In Budinger’s published comparison, ring-labelled samples yielded more water extract and higher surface carbon than her comparisons.",
+      "rationale": "Both series separate the labels within this lot.",
+      "gap": "No replicate errors or population baseline.",
+      "reopen": "Raw balances and spot spectra.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C005",
+      "kind": "record",
+      "disposition": "contradicted",
+      "proposition": "The six published yields show a mean excess above 1 wt%.",
+      "rationale": "Difference is 0.923 percentage point of soil mass.",
+      "gap": "External mass estimate needs different evidence.",
+      "reopen": "Corrected yield table.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C006",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "Repellency extended continuously to 14 inches throughout the ring.",
+      "rationale": "Dry depth and wetting response differ.",
+      "gap": "No co-registered transects.",
+      "reopen": "Mapped depth-specific drop tests.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C007",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "Later laboratory lots trace to the next-day sheriff collection.",
+      "rationale": "Different collections reported.",
+      "gap": "Missing split and transfer maps.",
+      "reopen": "Vault and accession numbers.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C008",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "One identified calcium dicarboxylate explains the sample differences.",
+      "rationale": "Silver composition and functional groups permit several assignments.",
+      "gap": "No purified native species or causal restoration.",
+      "reopen": "Orthogonal structure match and restoration of effect.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C009",
+      "kind": "record",
+      "disposition": "contradicted",
+      "proposition": "Agri-Science reported fourfold potassium enrichment.",
+      "rationale": "Figures give 1.79 times.",
+      "gap": "Underlying worksheet missing.",
+      "reopen": "Original worksheet.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C010",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "In Faruk’s published comparison, the surface ring extract gave a stronger fluorescence response than control under excitation.",
+      "rationale": "Paired spectra support a conditional contrast.",
+      "gap": "Intrinsic yield unknown.",
+      "reopen": "Blank, gain and dilution records.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C011",
+      "kind": "record",
+      "disposition": "contradicted",
+      "proposition": "The cited experiments demonstrated visible chemical emission at field temperature.",
+      "rationale": "Battelle describes visually imperceptible emission under heating. Faruk reports no direct confirmation.",
+      "gap": "Contemporary radiance unknown.",
+      "reopen": "Calibrated ambient positive runs.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C012",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "The ring emitted visible light on the first night.",
+      "rationale": "Perceived glow has testimonial support.",
+      "gap": "External light and reflectance uncontrolled.",
+      "reopen": "Original print, exposure history and lighting reconstruction.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C013",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The distant light at 19:30 was the same near object.",
+      "rationale": "Two readings reverse direction.",
+      "gap": "No common time or intersecting bearings.",
+      "reopen": "Original dispatch and witness directions.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C014",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The reported object created the ring on 2 November.",
+      "rationale": "Location and scale allow a connection.",
+      "gap": "No before record or observed deposition.",
+      "reopen": "Independent observations spanning onset.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C015",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A pre-existing fungal process formed the ground ring.",
+      "rationale": "Plausible with some site evidence. Secondary colonization remains possible.",
+      "gap": "No early mapped identification or growth series.",
+      "reopen": "Authenticated early and late layers and matched local rings.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C016",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A human tracer or marker produced the ring.",
+      "rationale": "A coating can change wetting.",
+      "gap": "No period product match, access or delivery trail.",
+      "reopen": "Match product, batch and documented local use.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C017",
+      "kind": "intent",
+      "disposition": "insufficient",
+      "proposition": "Someone deliberately staged the event.",
+      "rationale": "Discrepancies and opportunity cannot establish intent.",
+      "gap": "No attributable manipulation.",
+      "reopen": "Authenticated staging record.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C018",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "Non-human technology created the ring through this encounter.",
+      "rationale": "Neither manufacture nor origin is discriminated.",
+      "gap": "Unresolved event link and provenance.",
+      "reopen": "Event-linked engineered artifact with independently testable origin.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C019",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "One deposited agent produced both repellency and visible glow.",
+      "rationale": "No test demonstrated that the same fraction transfers both effects under comparable conditions.",
+      "gap": "Native fraction, lighting and timing unknown.",
+      "reopen": "Controlled removal and restoration with dark photometry.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C020",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The soil agent caused the reported numbness.",
+      "rationale": "Reported temporal association.",
+      "gap": "No clinical or exposure documentation.",
+      "reopen": "Dated clinical note and substance-specific exposure.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0001-C021",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A manufactured apparatus deposited material at the site.",
+      "rationale": "Shape and chemistry do not distinguish engineering.",
+      "gap": "No attributable component or tool.",
+      "reopen": "Distinctive hardware, deposition pattern and material match.",
+      "assessed_on": "2026-12-26"
+    }
+  ],
+  "assessments": [
+    {
+      "claim_id": "UAP-0001-C001",
+      "evidence_id": "EV-0001",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Near description via investigator.",
+      "independence": "shared",
+      "scope": "A close luminous encounter was reported."
+    },
+    {
+      "claim_id": "UAP-0001-C001",
+      "evidence_id": "EV-0002",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Family alerted by same observer.",
+      "independence": "shared",
+      "scope": "A close luminous encounter was reported."
+    },
+    {
+      "claim_id": "UAP-0001-C001",
+      "evidence_id": "EV-0009",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Second interviewer, same observer.",
+      "independence": "shared",
+      "scope": "A close luminous encounter was reported."
+    },
+    {
+      "claim_id": "UAP-0001-C002",
+      "evidence_id": "EV-0003",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Reporter saw surface before officer visit.",
+      "independence": "shared",
+      "scope": "A visibly dry annular patch existed by 3 November."
+    },
+    {
+      "claim_id": "UAP-0001-C002",
+      "evidence_id": "EV-0004",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Separate visit after reporter contact.",
+      "independence": "shared",
+      "scope": "A visibly dry annular patch existed by 3 November."
+    },
+    {
+      "claim_id": "UAP-0001-C002",
+      "evidence_id": "EV-0010",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Later investigator saw same site.",
+      "independence": "shared",
+      "scope": "A visibly dry annular patch existed by 3 November."
+    },
+    {
+      "claim_id": "UAP-0001-C002",
+      "evidence_id": "EV-0027",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Copies tied to same account.",
+      "independence": "shared",
+      "scope": "A visibly dry annular patch existed by 3 November."
+    },
+    {
+      "claim_id": "UAP-0001-C003",
+      "evidence_id": "EV-0010",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Repeat investigator's test.",
+      "independence": "shared",
+      "scope": "Parts of the ring surface resisted water in later field tests."
+    },
+    {
+      "claim_id": "UAP-0001-C003",
+      "evidence_id": "EV-0011",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same observer watered again.",
+      "independence": "shared",
+      "scope": "Parts of the ring surface resisted water in later field tests."
+    },
+    {
+      "claim_id": "UAP-0001-C003",
+      "evidence_id": "EV-0012",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Meter scale unclear on same visits.",
+      "independence": "shared",
+      "scope": "Parts of the ring surface resisted water in later field tests."
+    },
+    {
+      "claim_id": "UAP-0001-C003",
+      "evidence_id": "EV-0013",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Later specimen washing addresses reversibility.",
+      "independence": "unknown",
+      "scope": "Parts of the ring surface resisted water in later field tests."
+    },
+    {
+      "claim_id": "UAP-0001-C004",
+      "evidence_id": "EV-0031",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Containers define shared set.",
+      "independence": "shared",
+      "scope": "In Budinger’s published comparison, ring-labelled samples yielded more water extract and higher surface carbon than her comparisons."
+    },
+    {
+      "claim_id": "UAP-0001-C004",
+      "evidence_id": "EV-0032",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Every listed yield exceeds control maximum.",
+      "independence": "shared",
+      "scope": "In Budinger’s published comparison, ring-labelled samples yielded more water extract and higher surface carbon than her comparisons."
+    },
+    {
+      "claim_id": "UAP-0001-C004",
+      "evidence_id": "EV-0033",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Surface method on same lot.",
+      "independence": "shared",
+      "scope": "In Budinger’s published comparison, ring-labelled samples yielded more water extract and higher surface carbon than her comparisons."
+    },
+    {
+      "claim_id": "UAP-0001-C004",
+      "evidence_id": "EV-0048",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Reprint adds no replicate.",
+      "independence": "shared",
+      "scope": "In Budinger’s published comparison, ring-labelled samples yielded more water extract and higher surface carbon than her comparisons."
+    },
+    {
+      "claim_id": "UAP-0001-C005",
+      "evidence_id": "EV-0032",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Single table gives 9.233 mg/g excess.",
+      "independence": "shared",
+      "scope": "The six published yields show a mean excess above 1 wt%."
+    },
+    {
+      "claim_id": "UAP-0001-C005",
+      "evidence_id": "EV-0048",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Reprint of that table.",
+      "independence": "shared",
+      "scope": "The six published yields show a mean excess above 1 wt%."
+    },
+    {
+      "claim_id": "UAP-0001-C006",
+      "evidence_id": "EV-0011",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Field report describes dry depth only.",
+      "independence": "shared",
+      "scope": "Repellency extended continuously to 14 inches throughout the ring."
+    },
+    {
+      "claim_id": "UAP-0001-C006",
+      "evidence_id": "EV-0015",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Rutgers reports wettable deeper portions, uncertain locations.",
+      "independence": "unknown",
+      "scope": "Repellency extended continuously to 14 inches throughout the ring."
+    },
+    {
+      "claim_id": "UAP-0001-C006",
+      "evidence_id": "EV-0026",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later account reuses field depth.",
+      "independence": "shared",
+      "scope": "Repellency extended continuously to 14 inches throughout the ring."
+    },
+    {
+      "claim_id": "UAP-0001-C007",
+      "evidence_id": "EV-0051",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Initial collection testimony alone cannot identify later material.",
+      "independence": "unknown",
+      "scope": "Later laboratory lots trace to the next-day sheriff collection."
+    },
+    {
+      "claim_id": "UAP-0001-C007",
+      "evidence_id": "EV-0010",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Collector reports transfer in same chain.",
+      "independence": "shared",
+      "scope": "Later laboratory lots trace to the next-day sheriff collection."
+    },
+    {
+      "claim_id": "UAP-0001-C007",
+      "evidence_id": "EV-0019",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Age labels without crosswalk.",
+      "independence": "unknown",
+      "scope": "Later laboratory lots trace to the next-day sheriff collection."
+    },
+    {
+      "claim_id": "UAP-0001-C007",
+      "evidence_id": "EV-0021",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Shipment lacks matching identifiers.",
+      "independence": "unknown",
+      "scope": "Later laboratory lots trace to the next-day sheriff collection."
+    },
+    {
+      "claim_id": "UAP-0001-C007",
+      "evidence_id": "EV-0030",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Investigator recalls lost quart but splits remain possible.",
+      "independence": "shared",
+      "scope": "Later laboratory lots trace to the next-day sheriff collection."
+    },
+    {
+      "claim_id": "UAP-0001-C007",
+      "evidence_id": "EV-0031",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Later lot described as collected two months afterward.",
+      "independence": "shared",
+      "scope": "Later laboratory lots trace to the next-day sheriff collection."
+    },
+    {
+      "claim_id": "UAP-0001-C008",
+      "evidence_id": "EV-0022",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Precipitate from one series.",
+      "independence": "shared",
+      "scope": "One identified calcium dicarboxylate explains the sample differences."
+    },
+    {
+      "claim_id": "UAP-0001-C008",
+      "evidence_id": "EV-0025",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Impure derivative and nitrogen mismatch weaken unique assignment in same work.",
+      "independence": "shared",
+      "scope": "One identified calcium dicarboxylate explains the sample differences."
+    },
+    {
+      "claim_id": "UAP-0001-C008",
+      "evidence_id": "EV-0035",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Humate also precipitates in comparison experiment.",
+      "independence": "shared",
+      "scope": "One identified calcium dicarboxylate explains the sample differences."
+    },
+    {
+      "claim_id": "UAP-0001-C008",
+      "evidence_id": "EV-0047",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Model reuses earlier yields.",
+      "independence": "shared",
+      "scope": "One identified calcium dicarboxylate explains the sample differences."
+    },
+    {
+      "claim_id": "UAP-0001-C008",
+      "evidence_id": "EV-0018",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Unmatched calcium methods.",
+      "independence": "unknown",
+      "scope": "One identified calcium dicarboxylate explains the sample differences."
+    },
+    {
+      "claim_id": "UAP-0001-C008",
+      "evidence_id": "EV-0036",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Substitute demonstrates feasibility only.",
+      "independence": "unknown",
+      "scope": "One identified calcium dicarboxylate explains the sample differences."
+    },
+    {
+      "claim_id": "UAP-0001-C009",
+      "evidence_id": "EV-0018",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Table 4 is the cited data and contradicts ratio.",
+      "independence": "shared",
+      "scope": "Agri-Science reported fourfold potassium enrichment."
+    },
+    {
+      "claim_id": "UAP-0001-C009",
+      "evidence_id": "EV-0026",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Summary says fourfold using that table.",
+      "independence": "shared",
+      "scope": "Agri-Science reported fourfold potassium enrichment."
+    },
+    {
+      "claim_id": "UAP-0001-C009",
+      "evidence_id": "EV-0037",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same author discusses this series.",
+      "independence": "shared",
+      "scope": "Agri-Science reported fourfold potassium enrichment."
+    },
+    {
+      "claim_id": "UAP-0001-C010",
+      "evidence_id": "EV-0024",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "One reported instrumental comparison.",
+      "independence": "shared",
+      "scope": "In Faruk’s published comparison, the surface ring extract gave a stronger fluorescence response than control under excitation."
+    },
+    {
+      "claim_id": "UAP-0001-C010",
+      "evidence_id": "EV-0049",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later retelling of that run.",
+      "independence": "shared",
+      "scope": "In Faruk’s published comparison, the surface ring extract gave a stronger fluorescence response than control under excitation."
+    },
+    {
+      "claim_id": "UAP-0001-C011",
+      "evidence_id": "EV-0020",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Cited test explicitly used incompatible conditions.",
+      "independence": "shared",
+      "scope": "The cited experiments demonstrated visible chemical emission at field temperature."
+    },
+    {
+      "claim_id": "UAP-0001-C011",
+      "evidence_id": "EV-0026",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Summary invokes same test but admits own limitation.",
+      "independence": "shared",
+      "scope": "The cited experiments demonstrated visible chemical emission at field temperature."
+    },
+    {
+      "claim_id": "UAP-0001-C011",
+      "evidence_id": "EV-0023",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Faruk series has unknown detection limit.",
+      "independence": "shared",
+      "scope": "The cited experiments demonstrated visible chemical emission at field temperature."
+    },
+    {
+      "claim_id": "UAP-0001-C011",
+      "evidence_id": "EV-0024",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Excitation in same series differs from dark emission.",
+      "independence": "shared",
+      "scope": "The cited experiments demonstrated visible chemical emission at field temperature."
+    },
+    {
+      "claim_id": "UAP-0001-C012",
+      "evidence_id": "EV-0002",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Family report after alert.",
+      "independence": "shared",
+      "scope": "The ring emitted visible light on the first night."
+    },
+    {
+      "claim_id": "UAP-0001-C012",
+      "evidence_id": "EV-0006",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Informed visitor on different night.",
+      "independence": "shared",
+      "scope": "The ring emitted visible light on the first night."
+    },
+    {
+      "claim_id": "UAP-0001-C012",
+      "evidence_id": "EV-0027",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same photograph uncontrolled.",
+      "independence": "shared",
+      "scope": "The ring emitted visible light on the first night."
+    },
+    {
+      "claim_id": "UAP-0001-C012",
+      "evidence_id": "EV-0045",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Correspondence questions same exposure.",
+      "independence": "shared",
+      "scope": "The ring emitted visible light on the first night."
+    },
+    {
+      "claim_id": "UAP-0001-C012",
+      "evidence_id": "EV-0020",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Different heating conditions.",
+      "independence": "unknown",
+      "scope": "The ring emitted visible light on the first night."
+    },
+    {
+      "claim_id": "UAP-0001-C012",
+      "evidence_id": "EV-0023",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Aged extract, unknown detection limits.",
+      "independence": "unknown",
+      "scope": "The ring emitted visible light on the first night."
+    },
+    {
+      "claim_id": "UAP-0001-C013",
+      "evidence_id": "EV-0001",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Main timing uncertain.",
+      "independence": "unknown",
+      "scope": "The distant light at 19:30 was the same near object."
+    },
+    {
+      "claim_id": "UAP-0001-C013",
+      "evidence_id": "EV-0007",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Same officer narrative differs in direction.",
+      "independence": "shared",
+      "scope": "The distant light at 19:30 was the same near object."
+    },
+    {
+      "claim_id": "UAP-0001-C013",
+      "evidence_id": "EV-0008",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Reciprocal variant weakens track.",
+      "independence": "shared",
+      "scope": "The distant light at 19:30 was the same near object."
+    },
+    {
+      "claim_id": "UAP-0001-C014",
+      "evidence_id": "EV-0001",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Observer places form there.",
+      "independence": "shared",
+      "scope": "The reported object created the ring on 2 November."
+    },
+    {
+      "claim_id": "UAP-0001-C014",
+      "evidence_id": "EV-0002",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Alerted household later sees ring.",
+      "independence": "shared",
+      "scope": "The reported object created the ring on 2 November."
+    },
+    {
+      "claim_id": "UAP-0001-C014",
+      "evidence_id": "EV-0009",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same observer lacks ground reference in second account.",
+      "independence": "shared",
+      "scope": "The reported object created the ring on 2 November."
+    },
+    {
+      "claim_id": "UAP-0001-C014",
+      "evidence_id": "EV-0011",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later outline cannot date onset.",
+      "independence": "unknown",
+      "scope": "The reported object created the ring on 2 November."
+    },
+    {
+      "claim_id": "UAP-0001-C014",
+      "evidence_id": "EV-0027",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Geometry tied to narrative.",
+      "independence": "shared",
+      "scope": "The reported object created the ring on 2 November."
+    },
+    {
+      "claim_id": "UAP-0001-C014",
+      "evidence_id": "EV-0026",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later summary asserts simultaneity.",
+      "independence": "shared",
+      "scope": "The reported object created the ring on 2 November."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0016",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Clamp connections suggest fungi in tested material.",
+      "independence": "unknown",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0017",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Dispute concerns uncertain portion.",
+      "independence": "unknown",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0014",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Later morphology suggestive only.",
+      "independence": "unknown",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0029",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Delayed visible growth weighs weakly given unspecified methods.",
+      "independence": "shared",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0037",
+      "basis": "T1b",
+      "effect": "T-1",
+      "reason": "Same chain claims static outline.",
+      "independence": "shared",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0039",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Separate regional guidance, context only.",
+      "independence": "independent",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0040",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Historical review only.",
+      "independence": "unknown",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0041",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Other pasture demonstrates soluble organics and metals can shift.",
+      "independence": "independent",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0042",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Distinct field study links relevant properties, no site attribution.",
+      "independence": "independent",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0015",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Depth dissociation challenges simple filament mechanism.",
+      "independence": "unknown",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C015",
+      "evidence_id": "EV-0034",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Oxalate has multiple sources.",
+      "independence": "unknown",
+      "scope": "A pre-existing fungal process formed the ground ring."
+    },
+    {
+      "claim_id": "UAP-0001-C016",
+      "evidence_id": "EV-0043",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "County record concerns fertilizer only.",
+      "independence": "independent",
+      "scope": "A human tracer or marker produced the ring."
+    },
+    {
+      "claim_id": "UAP-0001-C016",
+      "evidence_id": "EV-0036",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Later surrogate only.",
+      "independence": "unknown",
+      "scope": "A human tracer or marker produced the ring."
+    },
+    {
+      "claim_id": "UAP-0001-C016",
+      "evidence_id": "EV-0033",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Carbon in shared lot cannot identify maker.",
+      "independence": "shared",
+      "scope": "A human tracer or marker produced the ring."
+    },
+    {
+      "claim_id": "UAP-0001-C016",
+      "evidence_id": "EV-0035",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Broad classes from same lot.",
+      "independence": "shared",
+      "scope": "A human tracer or marker produced the ring."
+    },
+    {
+      "claim_id": "UAP-0001-C016",
+      "evidence_id": "EV-0027",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Outline permits many processes.",
+      "independence": "unknown",
+      "scope": "A human tracer or marker produced the ring."
+    },
+    {
+      "claim_id": "UAP-0001-C017",
+      "evidence_id": "EV-0044",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Transmission conflicts have several causes.",
+      "independence": "unknown",
+      "scope": "Someone deliberately staged the event."
+    },
+    {
+      "claim_id": "UAP-0001-C017",
+      "evidence_id": "EV-0027",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "No established photographic manipulation.",
+      "independence": "unknown",
+      "scope": "Someone deliberately staged the event."
+    },
+    {
+      "claim_id": "UAP-0001-C018",
+      "evidence_id": "EV-0001",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Witness describes appearance only.",
+      "independence": "shared",
+      "scope": "Non-human technology created the ring through this encounter."
+    },
+    {
+      "claim_id": "UAP-0001-C018",
+      "evidence_id": "EV-0027",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Drawing from same narrative cannot establish device.",
+      "independence": "shared",
+      "scope": "Non-human technology created the ring through this encounter."
+    },
+    {
+      "claim_id": "UAP-0001-C018",
+      "evidence_id": "EV-0034",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Minerals from shared lot nonspecific.",
+      "independence": "shared",
+      "scope": "Non-human technology created the ring through this encounter."
+    },
+    {
+      "claim_id": "UAP-0001-C018",
+      "evidence_id": "EV-0035",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same lot lacks diagnostic engineering.",
+      "independence": "shared",
+      "scope": "Non-human technology created the ring through this encounter."
+    },
+    {
+      "claim_id": "UAP-0001-C019",
+      "evidence_id": "EV-0021",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Faruk wetting on stored series.",
+      "independence": "shared",
+      "scope": "One deposited agent produced both repellency and visible glow."
+    },
+    {
+      "claim_id": "UAP-0001-C019",
+      "evidence_id": "EV-0023",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same aged series cannot exclude original emission.",
+      "independence": "shared",
+      "scope": "One deposited agent produced both repellency and visible glow."
+    },
+    {
+      "claim_id": "UAP-0001-C019",
+      "evidence_id": "EV-0024",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Excitation differs from ambient darkness.",
+      "independence": "shared",
+      "scope": "One deposited agent produced both repellency and visible glow."
+    },
+    {
+      "claim_id": "UAP-0001-C019",
+      "evidence_id": "EV-0020",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Heated other material.",
+      "independence": "unknown",
+      "scope": "One deposited agent produced both repellency and visible glow."
+    },
+    {
+      "claim_id": "UAP-0001-C019",
+      "evidence_id": "EV-0036",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Surrogate tested wetting only.",
+      "independence": "unknown",
+      "scope": "One deposited agent produced both repellency and visible glow."
+    },
+    {
+      "claim_id": "UAP-0001-C020",
+      "evidence_id": "EV-0002",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Family reports symptoms after contact.",
+      "independence": "shared",
+      "scope": "The soil agent caused the reported numbness."
+    },
+    {
+      "claim_id": "UAP-0001-C020",
+      "evidence_id": "EV-0028",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later needle detail conflicts with family transmission.",
+      "independence": "shared",
+      "scope": "The soil agent caused the reported numbness."
+    },
+    {
+      "claim_id": "UAP-0001-C020",
+      "evidence_id": "EV-0034",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Particle identification lacks exposure link.",
+      "independence": "unknown",
+      "scope": "The soil agent caused the reported numbness."
+    },
+    {
+      "claim_id": "UAP-0001-C020",
+      "evidence_id": "EV-0050",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Later symptom after digging extends temporal reports but lacks dose and independent clinical verification.",
+      "independence": "unknown",
+      "scope": "The soil agent caused the reported numbness."
+    },
+    {
+      "claim_id": "UAP-0001-C021",
+      "evidence_id": "EV-0027",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Drawing permits several origins.",
+      "independence": "unknown",
+      "scope": "A manufactured apparatus deposited material at the site."
+    },
+    {
+      "claim_id": "UAP-0001-C021",
+      "evidence_id": "EV-0033",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Carbon in stored lot nonspecific.",
+      "independence": "shared",
+      "scope": "A manufactured apparatus deposited material at the site."
+    },
+    {
+      "claim_id": "UAP-0001-C021",
+      "evidence_id": "EV-0035",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same intake lacks manufacturing signature.",
+      "independence": "shared",
+      "scope": "A manufactured apparatus deposited material at the site."
+    }
+  ],
+  "dependencies": [
+    {
+      "claim_id": "UAP-0001-C014",
+      "requires": "UAP-0001-C002",
+      "reason": "The ground feature must exist."
+    },
+    {
+      "claim_id": "UAP-0001-C018",
+      "requires": "UAP-0001-C014",
+      "reason": "This formulation attributes this ring to this encounter."
+    },
+    {
+      "claim_id": "UAP-0001-C018",
+      "requires": "UAP-0001-C021",
+      "reason": "Non-human technology entails engineered agency here."
+    },
+    {
+      "claim_id": "UAP-0001-C019",
+      "requires": "UAP-0001-C012",
+      "reason": "The shared emission claim requires actual ground light."
+    },
+    {
+      "claim_id": "UAP-0001-C019",
+      "requires": "UAP-0001-C003",
+      "reason": "The common agent must cause a real wetting difference."
+    }
+  ]
+}

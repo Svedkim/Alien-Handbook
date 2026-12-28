@@ -1,0 +1,880 @@
+{
+  "case_id": "UAP-0002",
+  "protocol": "1.0",
+  "cutoff": "2026-12-26",
+  "claims": [
+    {
+      "id": "UAP-0002-C001",
+      "kind": "record",
+      "disposition": "established",
+      "proposition": "One observer reported a close descent and apparent landing.",
+      "rationale": "A first-person account survives in the police file.",
+      "gap": "Only partial direct record.",
+      "reopen": "Complete original interview.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C002",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "Scored patches were present at the reported site by the police visit.",
+      "rationale": "Police described opposed black striae and photographed scoring.",
+      "gap": "Continuity of a full band uncertain.",
+      "reopen": "Dated negatives and scale drawing.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C003",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The reported object touched the ground.",
+      "rationale": "W1 saw apparent rest after moving.",
+      "gap": "No uninterrupted contact record.",
+      "reopen": "Synchronized view of base and surface.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C004",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The reported object made the scuffs by direct contact.",
+      "rationale": "Early inspection is suggestive but cannot date formation.",
+      "gap": "No pre-event survey.",
+      "reopen": "Time-stamped before and after images.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C005",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "The surfaces display directional scoring and apparent wear.",
+      "rationale": "Directional scoring and wear fit sliding contact.",
+      "gap": "Date, agent and load unknown.",
+      "reopen": "Original microscopy and scaled groove map.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C006",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A painted steel rim made both arcs.",
+      "rationale": "Elemental and carbon signals allow transfer from several sources.",
+      "gap": "No coating or tool match.",
+      "reopen": "Matched paired residues and authenticated implement history.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C007",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "The reported trace constrains a vehicle mass.",
+      "rationale": "Crust and wear do not supply load, duration or contact area.",
+      "gap": "No substrate calibration.",
+      "reopen": "Soil response and contact history.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C008",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "The contact heated soil to 250–600 °C.",
+      "rationale": "An estimate assumes oxide formation and carbonate response.",
+      "gap": "Unknown starting state and duration.",
+      "reopen": "Calibrated mineral markers with spatial controls.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C009",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A simple thermal treatment explains the diffraction result.",
+      "rationale": "The reported vacuum treatment failed for the reference.",
+      "gap": "Timing, composition and atmosphere could differ.",
+      "reopen": "Matched pre-treatment material and diffraction series.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C010",
+      "kind": "record",
+      "disposition": "contradicted",
+      "proposition": "The two January plant groups were collected together by day four.",
+      "rationale": "The later comparison was requested on 15 January and dated 23 January.",
+      "gap": "Near date remains disputed.",
+      "reopen": "Field collection and dispatch receipts.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C011",
+      "kind": "physical",
+      "disposition": "established",
+      "proposition": "Published day-40 chlorophyll A and beta carotene means increase at every sampled distance.",
+      "rationale": "Both orderings survive direct table checks.",
+      "gap": "Between-plant variance at each site unknown.",
+      "reopen": "Replicate records and lot assignment.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C012",
+      "kind": "record",
+      "disposition": "contradicted",
+      "proposition": "All listed day-40 chlorophyll means are lower at centre than 10 m.",
+      "rationale": "Chlorophyll B is 0.16 at both endpoints.",
+      "gap": "Rounded published means only.",
+      "reopen": "Corrected table.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C013",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A radial electromagnetic exposure caused the day-40 contrasts.",
+      "rationale": "Spatial ordering is compatible but one axis and several curves fit.",
+      "gap": "No dose or verified baseline.",
+      "reopen": "Independent exposure record and specific replicated fingerprint.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C014",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "A single January event caused both scoring and plant changes.",
+      "rationale": "Common location follows site selection.",
+      "gap": "No independent clock for either effect.",
+      "reopen": "Synchronized site record and matched biological baseline.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C015",
+      "kind": "association",
+      "disposition": "insufficient",
+      "proposition": "The reported regional helicopter was the sighting.",
+      "rationale": "Availability is established regionally only.",
+      "gap": "No track or synchronized clock.",
+      "reopen": "Flight log and reconstructed sight line.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C016",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "A manufactured flying device produced the reported sighting.",
+      "rationale": "Apparent form and motion suggest a device to W1.",
+      "gap": "No independently measured operation or matching hardware.",
+      "reopen": "Authenticated imagery or recovered component tied to the sighting.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C017",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "Non-human technology operated in this sighting.",
+      "rationale": "No observation discriminates an agent beyond human technology.",
+      "gap": "No qualifying T2 technology record.",
+      "reopen": "Secure event-linked engineering and diagnostic provenance.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C018",
+      "kind": "extraordinary",
+      "disposition": "insufficient",
+      "proposition": "The proposed non-human device was extraterrestrial.",
+      "rationale": "No independent evidence of off-world origin.",
+      "gap": "No verified trajectory or provenance.",
+      "reopen": "Independent origin evidence tied to verified hardware.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C019",
+      "kind": "intent",
+      "disposition": "insufficient",
+      "proposition": "Someone deliberately staged the trace.",
+      "rationale": "Access and variant accounts do not identify an act or motive.",
+      "gap": "No authenticated creation record.",
+      "reopen": "Record of intervention with independent evidence of intent.",
+      "assessed_on": "2026-12-26"
+    },
+    {
+      "id": "UAP-0002-C020",
+      "kind": "physical",
+      "disposition": "insufficient",
+      "proposition": "Drought of the type in the comparison study explains the central glucose excess.",
+      "rationale": "The related species gave the opposite glucose direction under those conditions.",
+      "gap": "Species and field conditions differ.",
+      "reopen": "Matched plant environmental records and stress comparison.",
+      "assessed_on": "2026-12-26"
+    }
+  ],
+  "assessments": [
+    {
+      "claim_id": "UAP-0002-C001",
+      "evidence_id": "EV-0052",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "First person, sole event observer.",
+      "independence": "shared",
+      "scope": "One observer reported a close descent and apparent landing."
+    },
+    {
+      "claim_id": "UAP-0002-C001",
+      "evidence_id": "EV-0053",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Police paraphrase varies.",
+      "independence": "shared",
+      "scope": "One observer reported a close descent and apparent landing."
+    },
+    {
+      "claim_id": "UAP-0002-C001",
+      "evidence_id": "EV-0084",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Early description of parts from same interview.",
+      "independence": "shared",
+      "scope": "One observer reported a close descent and apparent landing."
+    },
+    {
+      "claim_id": "UAP-0002-C001",
+      "evidence_id": "EV-0056",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same witness mediated.",
+      "independence": "shared",
+      "scope": "One observer reported a close descent and apparent landing."
+    },
+    {
+      "claim_id": "UAP-0002-C001",
+      "evidence_id": "EV-0057",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Repeated after interviews.",
+      "independence": "shared",
+      "scope": "One observer reported a close descent and apparent landing."
+    },
+    {
+      "claim_id": "UAP-0002-C002",
+      "evidence_id": "EV-0054",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Officer observation at indicated patch.",
+      "independence": "shared",
+      "scope": "Scored patches were present at the reported site by the police visit."
+    },
+    {
+      "claim_id": "UAP-0002-C002",
+      "evidence_id": "EV-0055",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Photographs of that inspection.",
+      "independence": "shared",
+      "scope": "Scored patches were present at the reported site by the police visit."
+    },
+    {
+      "claim_id": "UAP-0002-C002",
+      "evidence_id": "EV-0059",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Later visit to same weathered ground.",
+      "independence": "shared",
+      "scope": "Scored patches were present at the reported site by the police visit."
+    },
+    {
+      "claim_id": "UAP-0002-C003",
+      "evidence_id": "EV-0052",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Perceived rest, one view.",
+      "independence": "shared",
+      "scope": "The reported object touched the ground."
+    },
+    {
+      "claim_id": "UAP-0002-C003",
+      "evidence_id": "EV-0053",
+      "basis": "T1b",
+      "effect": "T-1",
+      "reason": "Same event summarized as descent to about one metre and no dust.",
+      "independence": "shared",
+      "scope": "The reported object touched the ground."
+    },
+    {
+      "claim_id": "UAP-0002-C003",
+      "evidence_id": "EV-0057",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Same witness later recalls sound.",
+      "independence": "shared",
+      "scope": "The reported object touched the ground."
+    },
+    {
+      "claim_id": "UAP-0002-C003",
+      "evidence_id": "EV-0085",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Later chronology moves the observer after apparent stop.",
+      "independence": "shared",
+      "scope": "The reported object touched the ground."
+    },
+    {
+      "claim_id": "UAP-0002-C003",
+      "evidence_id": "EV-0058",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Reconstructed stations leave clearance uncertain.",
+      "independence": "shared",
+      "scope": "The reported object touched the ground."
+    },
+    {
+      "claim_id": "UAP-0002-C004",
+      "evidence_id": "EV-0052",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Dust and inspection reported by same observer.",
+      "independence": "shared",
+      "scope": "The reported object made the scuffs by direct contact."
+    },
+    {
+      "claim_id": "UAP-0002-C004",
+      "evidence_id": "EV-0054",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Police saw only aftermath.",
+      "independence": "shared",
+      "scope": "The reported object made the scuffs by direct contact."
+    },
+    {
+      "claim_id": "UAP-0002-C004",
+      "evidence_id": "EV-0056",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Prior absence asserted through same account.",
+      "independence": "shared",
+      "scope": "The reported object made the scuffs by direct contact."
+    },
+    {
+      "claim_id": "UAP-0002-C004",
+      "evidence_id": "EV-0079",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Alternative paths not dated.",
+      "independence": "unknown",
+      "scope": "The reported object made the scuffs by direct contact."
+    },
+    {
+      "claim_id": "UAP-0002-C005",
+      "evidence_id": "EV-0054",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Police field observation.",
+      "independence": "shared",
+      "scope": "The surfaces display directional scoring and apparent wear."
+    },
+    {
+      "claim_id": "UAP-0002-C005",
+      "evidence_id": "EV-0055",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Images same survey.",
+      "independence": "shared",
+      "scope": "The surfaces display directional scoring and apparent wear."
+    },
+    {
+      "claim_id": "UAP-0002-C005",
+      "evidence_id": "EV-0059",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Same patch at revisit.",
+      "independence": "shared",
+      "scope": "The surfaces display directional scoring and apparent wear."
+    },
+    {
+      "claim_id": "UAP-0002-C005",
+      "evidence_id": "EV-0061",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Selected material shows grooves and apparent levelling.",
+      "independence": "shared",
+      "scope": "The surfaces display directional scoring and apparent wear."
+    },
+    {
+      "claim_id": "UAP-0002-C006",
+      "evidence_id": "EV-0054",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Opposed sectors imply extra motion on a tilted rim.",
+      "independence": "shared",
+      "scope": "A painted steel rim made both arcs."
+    },
+    {
+      "claim_id": "UAP-0002-C006",
+      "evidence_id": "EV-0061",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Ferrous streaks do not distinguish a rim from other tools.",
+      "independence": "shared",
+      "scope": "A painted steel rim made both arcs."
+    },
+    {
+      "claim_id": "UAP-0002-C006",
+      "evidence_id": "EV-0064",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Particle chemistry lacks specific binder.",
+      "independence": "shared",
+      "scope": "A painted steel rim made both arcs."
+    },
+    {
+      "claim_id": "UAP-0002-C006",
+      "evidence_id": "EV-0065",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Analyst proposes a test only.",
+      "independence": "shared",
+      "scope": "A painted steel rim made both arcs."
+    },
+    {
+      "claim_id": "UAP-0002-C006",
+      "evidence_id": "EV-0078",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Unmapped later vials.",
+      "independence": "unknown",
+      "scope": "A painted steel rim made both arcs."
+    },
+    {
+      "claim_id": "UAP-0002-C007",
+      "evidence_id": "EV-0059",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Crust observed after exposure.",
+      "independence": "shared",
+      "scope": "The reported trace constrains a vehicle mass."
+    },
+    {
+      "claim_id": "UAP-0002-C007",
+      "evidence_id": "EV-0060",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Reference delayed.",
+      "independence": "shared",
+      "scope": "The reported trace constrains a vehicle mass."
+    },
+    {
+      "claim_id": "UAP-0002-C007",
+      "evidence_id": "EV-0061",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Wear in selected areas.",
+      "independence": "shared",
+      "scope": "The reported trace constrains a vehicle mass."
+    },
+    {
+      "claim_id": "UAP-0002-C007",
+      "evidence_id": "EV-0083",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Summary acknowledges quantitative limits.",
+      "independence": "shared",
+      "scope": "The reported trace constrains a vehicle mass."
+    },
+    {
+      "claim_id": "UAP-0002-C008",
+      "evidence_id": "EV-0062",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Conditional inference by analyst.",
+      "independence": "shared",
+      "scope": "The contact heated soil to 250–600 °C."
+    },
+    {
+      "claim_id": "UAP-0002-C008",
+      "evidence_id": "EV-0061",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Shared specimens lack secure phase identification.",
+      "independence": "shared",
+      "scope": "The contact heated soil to 250–600 °C."
+    },
+    {
+      "claim_id": "UAP-0002-C008",
+      "evidence_id": "EV-0080",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Later range reuses interpretation.",
+      "independence": "shared",
+      "scope": "The contact heated soil to 250–600 °C."
+    },
+    {
+      "claim_id": "UAP-0002-C008",
+      "evidence_id": "EV-0083",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Synthesis inherits assumptions.",
+      "independence": "shared",
+      "scope": "The contact heated soil to 250–600 °C."
+    },
+    {
+      "claim_id": "UAP-0002-C009",
+      "evidence_id": "EV-0063",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Specific reconstruction unsuccessful on comparator.",
+      "independence": "shared",
+      "scope": "A simple thermal treatment explains the diffraction result."
+    },
+    {
+      "claim_id": "UAP-0002-C009",
+      "evidence_id": "EV-0083",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Summary recycles diffraction result.",
+      "independence": "shared",
+      "scope": "A simple thermal treatment explains the diffraction result."
+    },
+    {
+      "claim_id": "UAP-0002-C010",
+      "evidence_id": "EV-0073",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Prose appears to group both despite separate table dates.",
+      "independence": "shared",
+      "scope": "The two January plant groups were collected together by day four."
+    },
+    {
+      "claim_id": "UAP-0002-C010",
+      "evidence_id": "EV-0069",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Dated schedule in same investigation.",
+      "independence": "shared",
+      "scope": "The two January plant groups were collected together by day four."
+    },
+    {
+      "claim_id": "UAP-0002-C010",
+      "evidence_id": "EV-0070",
+      "basis": "T1b",
+      "effect": "T-1",
+      "reason": "Analyst gives day fifteen.",
+      "independence": "shared",
+      "scope": "The two January plant groups were collected together by day four."
+    },
+    {
+      "claim_id": "UAP-0002-C010",
+      "evidence_id": "EV-0071",
+      "basis": "T1b",
+      "effect": "T-1",
+      "reason": "Request follows day four.",
+      "independence": "shared",
+      "scope": "The two January plant groups were collected together by day four."
+    },
+    {
+      "claim_id": "UAP-0002-C010",
+      "evidence_id": "EV-0081",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Retelling adds no harvest.",
+      "independence": "shared",
+      "scope": "The two January plant groups were collected together by day four."
+    },
+    {
+      "claim_id": "UAP-0002-C011",
+      "evidence_id": "EV-0074",
+      "basis": "T1c",
+      "effect": "supports",
+      "reason": "Single transect for both pigments.",
+      "independence": "shared",
+      "scope": "Published day-40 chlorophyll A and beta carotene means increase at every sampled distance."
+    },
+    {
+      "claim_id": "UAP-0002-C011",
+      "evidence_id": "EV-0072",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Two far lots for one column.",
+      "independence": "shared",
+      "scope": "Published day-40 chlorophyll A and beta carotene means increase at every sampled distance."
+    },
+    {
+      "claim_id": "UAP-0002-C012",
+      "evidence_id": "EV-0074",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Equality in one shared table defeats strict inequality.",
+      "independence": "shared",
+      "scope": "All listed day-40 chlorophyll means are lower at centre than 10 m."
+    },
+    {
+      "claim_id": "UAP-0002-C013",
+      "evidence_id": "EV-0074",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Same plants permit several stresses.",
+      "independence": "shared",
+      "scope": "A radial electromagnetic exposure caused the day-40 contrasts."
+    },
+    {
+      "claim_id": "UAP-0002-C013",
+      "evidence_id": "EV-0076",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Author suggests this mechanism from reused means.",
+      "independence": "shared",
+      "scope": "A radial electromagnetic exposure caused the day-40 contrasts."
+    },
+    {
+      "claim_id": "UAP-0002-C013",
+      "evidence_id": "EV-0075",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Different year and distances.",
+      "independence": "shared",
+      "scope": "A radial electromagnetic exposure caused the day-40 contrasts."
+    },
+    {
+      "claim_id": "UAP-0002-C013",
+      "evidence_id": "EV-0072",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Unequal leaves in same collections.",
+      "independence": "shared",
+      "scope": "A radial electromagnetic exposure caused the day-40 contrasts."
+    },
+    {
+      "claim_id": "UAP-0002-C013",
+      "evidence_id": "EV-0086",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Additional means leave control pairing and exposure unresolved.",
+      "independence": "shared",
+      "scope": "A radial electromagnetic exposure caused the day-40 contrasts."
+    },
+    {
+      "claim_id": "UAP-0002-C013",
+      "evidence_id": "EV-0082",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Different species and exposure.",
+      "independence": "unknown",
+      "scope": "A radial electromagnetic exposure caused the day-40 contrasts."
+    },
+    {
+      "claim_id": "UAP-0002-C014",
+      "evidence_id": "EV-0052",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Witness links place and report.",
+      "independence": "shared",
+      "scope": "A single January event caused both scoring and plant changes."
+    },
+    {
+      "claim_id": "UAP-0002-C014",
+      "evidence_id": "EV-0054",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Mark only dated by inspection.",
+      "independence": "shared",
+      "scope": "A single January event caused both scoring and plant changes."
+    },
+    {
+      "claim_id": "UAP-0002-C014",
+      "evidence_id": "EV-0069",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Sampling followed the trace.",
+      "independence": "shared",
+      "scope": "A single January event caused both scoring and plant changes."
+    },
+    {
+      "claim_id": "UAP-0002-C014",
+      "evidence_id": "EV-0074",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Axis selected relative to same mark.",
+      "independence": "shared",
+      "scope": "A single January event caused both scoring and plant changes."
+    },
+    {
+      "claim_id": "UAP-0002-C015",
+      "evidence_id": "EV-0066",
+      "basis": "T1b",
+      "effect": "supports",
+      "reason": "Regional operation independently reported by military.",
+      "independence": "independent",
+      "scope": "The reported regional helicopter was the sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C015",
+      "evidence_id": "EV-0052",
+      "basis": "T1a",
+      "effect": "T-1",
+      "reason": "Close apparent rest differs from reported altitude and time if clocks agree.",
+      "independence": "unknown",
+      "scope": "The reported regional helicopter was the sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C015",
+      "evidence_id": "EV-0058",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Reconstructed viewing geometry.",
+      "independence": "shared",
+      "scope": "The reported regional helicopter was the sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C016",
+      "evidence_id": "EV-0052",
+      "basis": "T1a",
+      "effect": "supports",
+      "reason": "Description of openings.",
+      "independence": "shared",
+      "scope": "A manufactured flying device produced the reported sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C016",
+      "evidence_id": "EV-0057",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Same observer speculates military origin.",
+      "independence": "shared",
+      "scope": "A manufactured flying device produced the reported sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C016",
+      "evidence_id": "EV-0084",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Ambiguous underside parts support no specific model.",
+      "independence": "shared",
+      "scope": "A manufactured flying device produced the reported sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C016",
+      "evidence_id": "EV-0066",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Independent regional operation does not identify this form.",
+      "independence": "independent",
+      "scope": "A manufactured flying device produced the reported sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C017",
+      "evidence_id": "EV-0052",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Apparent shape from one observer.",
+      "independence": "shared",
+      "scope": "Non-human technology operated in this sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C017",
+      "evidence_id": "EV-0061",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Selected soil has no established link to a device.",
+      "independence": "shared",
+      "scope": "Non-human technology operated in this sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C017",
+      "evidence_id": "EV-0074",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Selected plant axis measures no agency.",
+      "independence": "shared",
+      "scope": "Non-human technology operated in this sighting."
+    },
+    {
+      "claim_id": "UAP-0002-C018",
+      "evidence_id": "EV-0052",
+      "basis": "T1a",
+      "effect": "neutral",
+      "reason": "Report supplies no origin history.",
+      "independence": "unknown",
+      "scope": "The proposed non-human device was extraterrestrial."
+    },
+    {
+      "claim_id": "UAP-0002-C018",
+      "evidence_id": "EV-0065",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Soil comparison cannot provide provenance.",
+      "independence": "shared",
+      "scope": "The proposed non-human device was extraterrestrial."
+    },
+    {
+      "claim_id": "UAP-0002-C019",
+      "evidence_id": "EV-0053",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Differences within one reporting chain.",
+      "independence": "shared",
+      "scope": "Someone deliberately staged the trace."
+    },
+    {
+      "claim_id": "UAP-0002-C019",
+      "evidence_id": "EV-0058",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Access opportunity alone.",
+      "independence": "shared",
+      "scope": "Someone deliberately staged the trace."
+    },
+    {
+      "claim_id": "UAP-0002-C019",
+      "evidence_id": "EV-0079",
+      "basis": "T1b",
+      "effect": "neutral",
+      "reason": "Secondary reporting on site use.",
+      "independence": "unknown",
+      "scope": "Someone deliberately staged the trace."
+    },
+    {
+      "claim_id": "UAP-0002-C020",
+      "evidence_id": "EV-0074",
+      "basis": "T1c",
+      "effect": "neutral",
+      "reason": "Contrasts on one axis.",
+      "independence": "shared",
+      "scope": "Drought of the type in the comparison study explains the central glucose excess."
+    },
+    {
+      "claim_id": "UAP-0002-C020",
+      "evidence_id": "EV-0082",
+      "basis": "T1c",
+      "effect": "T-1",
+      "reason": "Separate experiment weakens simple transfer of its response to central stress.",
+      "independence": "independent",
+      "scope": "Drought of the type in the comparison study explains the central glucose excess."
+    }
+  ],
+  "dependencies": [
+    {
+      "claim_id": "UAP-0002-C004",
+      "requires": "UAP-0002-C002",
+      "reason": "The marks must exist."
+    },
+    {
+      "claim_id": "UAP-0002-C004",
+      "requires": "UAP-0002-C003",
+      "reason": "Direct contact is part of the proposed creation mechanism here."
+    },
+    {
+      "claim_id": "UAP-0002-C006",
+      "requires": "UAP-0002-C005",
+      "reason": "The proposed rim would abrade the patches."
+    },
+    {
+      "claim_id": "UAP-0002-C014",
+      "requires": "UAP-0002-C002",
+      "reason": "Shared causation requires the marks."
+    },
+    {
+      "claim_id": "UAP-0002-C017",
+      "requires": "UAP-0002-C016",
+      "reason": "This account posits a manufactured flying device."
+    },
+    {
+      "claim_id": "UAP-0002-C018",
+      "requires": "UAP-0002-C017",
+      "reason": "This attribution concerns the proposed non-human technology."
+    }
+  ]
+}

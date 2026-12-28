@@ -1,0 +1,15 @@
+# What each observer could see
+
+The [ledger](01_CHRONOLOGY.md) preserves the clock estimates. November times are local. No instrument synchronizes the farm account to any distant observation. The earliest accessible texts below are reproductions. A visit date does not authenticate the date of a surviving transcript.
+
+| Observer | Earliest chain examined | Direct content and exposure | Limits or changes |
+|---|---|---|---|
+| W1, son | Next-day reports via Smith and Enlow, then Phillips and Tull, EV-0001, 0003–4, 0009 | Alone for nearby form, sound, brightening and reported vision interruption. Told parents before their observations. | Phillips gives about 75 ft and two feet of clearance. Tull gives roughly 90 ft, a foot and an uncertain view of ground level. The dinner interval cannot time the sighting. |
+| W2–3, parents | F31–33, 37, EV-0002, 0004 | Alerted by son. Southern light seen after leaving house. Ground and trees reportedly glowing on approach. Cool crust and numbness. | No separate close view. The gap under the light and a recognizable glowing annulus are different observations in the sequence. The 1972 narrative places touch before photography and reports no doctor. F81 later mentions a needle test. F5 changes the order and account of newspaper contact. No clinical inference. |
+| W4, reporter | Statement to sheriff as reproduced by Phillips, later signed account obtained in January, EV-0003, 0006 | Saw the dry band in daylight after speaking to family. Describes it as glowing on a second visit that evening with them. | An additional observer on a different night. No controlled illumination. Her account of the earlier encounter comes from the family. |
+| W5, officers | Undersheriff report via F32–33 and F37, EV-0004–5, 0007–8, 0051 | Saw dry band amid mud, damaged trees, received photograph and collected soil on 3 November. | No direct encounter. Different renderings assign opposite motion to a distant light. The photograph does not date the tree damage. |
+| W6, distant observer | Via deputy and undersheriff, EV-0007–8 | Bright light toward Delphos around 19:30 attributed to observer south of town. | No original bearing series or time match. Do not merge with near form. |
+| W7, investigator | F33–35, EV-0010–11 | Knew accounts before visiting. Tested wetting in December and January. | Repeated inspections add time coverage. They cannot establish what the soil looked like before 2 November. |
+| W8, later visitor | Stewart via F41, EV-0014, 0050 | Reports three days of numbness after digging in November 1972. | Different activity and date. Prior knowledge and exposure unmeasured. No diagnosis. |
+
+The strongest external observation of a glow is W4's second visit. Her statement that the group approached without lights leaves ambient light unmeasured. The family's photograph has no verified flash history, development record, exposure calibration or matched reference surface in this review. The later no-flash assertion cannot settle the emission question (EV-0027, 0045).

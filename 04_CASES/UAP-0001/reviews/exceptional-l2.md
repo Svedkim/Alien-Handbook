@@ -1,0 +1,3 @@
+## L2 reassessment · 26 December 2026
+
+EV-0050 adds a second report of numb fingers, this time lasting three days after digging a year later. A coating explanation for both episodes would require a persistent contact effect distinct from the proposed brief glow. Prior publicity, unmeasured exposure and lack of clinical assessment leave ordinary digging effects and a human-applied substance viable alternatives. EV-0051 clarifies the reported early collection and storage. It repeats EV-0005 and cannot independently connect the vault specimen to tested lots. Neither entry changes my assessment of common cause or origin. I reviewed only the L2 supplement for this correction.

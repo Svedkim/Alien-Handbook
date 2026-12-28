@@ -1,0 +1,41 @@
+case_id,phase,subject,kind,state
+UAP-0001,A,Delphos (1971),incident,reviewed
+UAP-0002,A,Trans-en-Provence (1981),incident,reviewed
+UAP-0003,A,Ubatuba (1957),material,reviewed
+UAP-0004,A,Falcon Lake (1967),incident,reviewed
+UAP-0005,A,Socorro (1964),incident,reviewed
+UAP-0006,A,Rendlesham Forest (1980),series,reviewed
+UAP-0007,B,Nimitz encounters and FLIR1 (2004),series,reviewed
+UAP-0008,B,GIMBAL,recording,reviewed
+UAP-0009,B,GOFAST,recording,reviewed
+UAP-0010,B,USS Russell imagery,recording,reviewed
+UAP-0011,B,USS Omaha sphere imagery,recording,reviewed
+UAP-0012,B,MQ-9 orb imagery,recording,reviewed
+UAP-0013,B,Malmstrom missile incidents (1967),series,reviewed
+UAP-0014,B,WWII aerial lights in Europe,series,reviewed
+UAP-0015,B,WWII aerial lights in the Pacific,series,reviewed
+UAP-0016,B,Bluegill and Operation Fishbowl (1962),series,reviewed
+UAP-0017,C,Palomar photographic transients,series,reviewed
+UAP-0018,C,Palomar alignments and shadow tests,analysis,reviewed
+UAP-0019,C,Palomar temporal correlation claims,analysis,reviewed
+UAP-0020,C,IM1 trajectory and origin,analysis,reviewed
+UAP-0021,C,Proposed IM1 material association,material,reviewed
+UAP-0022,C,1I/ʻOumuamua technology claims,analysis,reviewed
+UAP-0023,C,3I/ATLAS technology claims,analysis,reviewed
+UAP-0024,D,Lazar propulsion and element 115 claims,claim_chain,reviewed
+UAP-0025,D,MJ-12 document provenance,claim_chain,reviewed
+UAP-0026,D,Sarbacher and Smith accounts,claim_chain,reviewed
+UAP-0027,D,Harald Malmgren accounts,claim_chain,reviewed
+UAP-0028,D,Grusch retrieval and programme allegations,claim_chain,reviewed
+UAP-0029,D,Pines programme interpretations,claim_chain,reviewed
+UAP-0030,,Die Glocke and the alleged test rig,claim_chain,reviewed
+UAP-0031,,Kecksburg (1965),incident,reviewed
+UAP-0032,,Minot Air Force Base (1968),incident,reviewed
+UAP-0033,,Japan Airlines Flight 1628 (1986),incident,reviewed
+UAP-0034,,Hessdalen lights,series,reviewed
+UAP-0035,,Brazil’s Night of the UFOs (1986),series,reviewed
+UAP-0036,,Tehran intercepts (1976),incident,reviewed
+UAP-0037,,Aguadilla (2013),recording,reviewed
+UAP-0038,,Kaikōura lights (1978),series,reviewed
+UAP-0039,,Roswell (1947),incident,reviewed
+UAP-0040,,Alleged international UAP reverse-engineering arms race,claim_chain,reviewed

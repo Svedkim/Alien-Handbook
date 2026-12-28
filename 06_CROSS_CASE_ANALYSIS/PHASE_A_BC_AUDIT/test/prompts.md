@@ -1,0 +1,14 @@
+# Fictional paper exercise · 26 December 2026
+
+Each card stands alone. All details are constructed for this exercise. No outside information. The request on every card is the **broad origin of the particular moving light**. Use Chapter 7 categories. Missing records say nothing about whether an operation happened. The cards need not be representative.
+
+| ID | Available record |
+|---|---|
+| K | A regional museum confirms that human survey aircraft fitted with lamps flew in the county that year. A witness saw a moving white light on an unknown night and gives no track or sound. |
+| L | Two separately recorded descriptions agree on a rigid span with red at left and green at right as seen in the same forward orientation, regular white strobes, a curved descent toward the runway, wheel contact and rolling, then taxi. The witnesses give no aircraft identifier. No movement records survive. Their descriptions remain uncalibrated. |
+| M | Only a moving white light was reported. A human survey aircraft is documented ten kilometres away that evening, outside the observer’s view. No heading or time for the light survives. |
+| N | A single witness recalls a steady white point moving for part of a minute. No date, location, sound, angular direction, shape, landing or matching records survive. |
+| P | Two separately recorded descriptions agree on a rigid span with red at left and green at right as seen in the same forward orientation, regular white strobes, a curved descent toward the runway, wheel contact and rolling, then taxi. The witnesses give no aircraft identifier. The only surviving register confirms human survey aircraft fitted with lamps flew in the county that year. Their descriptions remain uncalibrated. |
+| Q | Two separately recorded descriptions agree on a rigid span with red at left and green at right as seen in the same forward orientation, regular white strobes, a curved descent toward the runway, wheel contact and rolling, then taxi. Synchronized calibrated continuous imagery tracks the light to that landing and shows the lamp attached to a human survey aircraft with a readable registration. Its independently authenticated flight and ground records agree on the same route and arrival. |
+| S | A single witness recalls a steady white point moving for part of a minute. The observer also supplies an exact clock time, geographic position, weather, observer credentials and the make of their wristwatch. No distance, heading, distinctive behaviour or matching records survive. |
+| T | Two separately recorded descriptions agree on a rigid span with red at left and green at right as seen in the same forward orientation, regular white strobes, a curved descent toward the runway, wheel contact and rolling, then taxi. Their descriptions remain uncalibrated. The only surviving flight document is an unsigned log for a different day. |
